@@ -26,6 +26,8 @@ pub(crate) struct SetupState {
     pub(crate) root: Option<PathBuf>,
     /// An earlier install was found, so this is an update.
     pub(crate) update: bool,
+    /// voidframe's own update started this: no questions, and voidframe opens again after.
+    auto: bool,
     pub(crate) desktop: bool,
     pub(crate) file_types: bool,
     pub(crate) purge: bool,
@@ -53,12 +55,15 @@ impl SetupState {
             Mode::Uninstall(root) => (true, root.clone().or_else(setup::installed)),
             _ => (false, setup::default_root()),
         };
+        let update = !removing && setup::installed().is_some();
         SetupState {
             removing,
-            update: !removing && setup::installed().is_some(),
+            update,
+            auto: update && std::env::args().any(|a| a == "--update"),
             root,
-            desktop: true,
-            file_types: true,
+            // An update keeps what was chosen before.
+            desktop: !update || setup::has_desktop_shortcut(),
+            file_types: !update || setup::has_file_types(),
             purge: false,
             phase: Phase::Ready,
             lang: None,
@@ -162,10 +167,21 @@ fn init() -> SetupState {
 
 fn on_setup(s: &mut SetupState, waker: Waker) {
     s.waker = Some(waker);
+    if s.auto {
+        s.start();
+    }
 }
 
-fn poll(s: &mut SetupState, _now: f64, _tx: &mut Tx) -> bool {
-    s.receive()
+fn poll(s: &mut SetupState, _now: f64, tx: &mut Tx) -> bool {
+    let changed = s.receive();
+    if s.auto
+        && let Phase::Done(exe) = &s.phase
+    {
+        setup::launch(exe);
+        s.auto = false;
+        finish(s, tx);
+    }
+    changed
 }
 
 fn on_key(s: &mut SetupState, event: &KeyEvent, tx: &mut Tx) -> bool {

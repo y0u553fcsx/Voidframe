@@ -26,6 +26,14 @@ pub(super) const AR: &[(&str, &str)] = &[
     ),
     ("Couldn't save the picture: {why}", "تعذّر حفظ الصورة: {why}"),
     ("Saved {name}", "حُفظ {name}"),
+    (
+        "Save or discard your changes first.",
+        "احفظ تغييراتك أو تجاهلها أولاً.",
+    ),
+    (
+        "Couldn't start the installer.",
+        "تعذر تشغيل برنامج التثبيت.",
+    ),
     ("Copied", "تم النسخ"),
     ("Couldn't copy the picture", "تعذّر نسخ الصورة"),
     (
@@ -217,7 +225,7 @@ pub(super) const AR: &[(&str, &str)] = &[
         "المجلدات التي يراقبها voidframe بحثًا عن الصور",
     ),
     ("Every keyboard shortcut", "كل اختصارات لوحة المفاتيح"),
-    ("Version and credits", "الإصدار والشكر"),
+    ("Version, updates and credits", "الإصدار والتحديثات والشكر"),
     ("Settings sections", "أقسام الإعدادات"),
     ("No settings match", "لا توجد إعدادات مطابقة"),
     ("Back to app", "العودة إلى التطبيق"),
@@ -284,6 +292,21 @@ pub(super) const AR: &[(&str, &str)] = &[
     ("{n} pictures in the library", "عدد الصور في المكتبة: {n}"),
     ("Scan the folders again", "فحص المجلدات مجددًا"),
     ("Keyboard", "لوحة المفاتيح"),
+    ("Check for updates", "التحقق من وجود تحديثات"),
+    ("Checking for updates…", "جارٍ التحقق من وجود تحديثات…"),
+    ("You have the latest version.", "لديك أحدث إصدار."),
+    ("Check again", "التحقق مجددًا"),
+    ("Version {v} is available.", "الإصدار {v} متاح."),
+    ("Update now", "التحديث الآن"),
+    ("Open the download page", "فتح صفحة التنزيل"),
+    ("Downloading… {n}%", "جارٍ التنزيل… {n}%"),
+    ("Installing the update…", "جارٍ تثبيت التحديث…"),
+    (
+        "Couldn't check for updates. Is this PC online?",
+        "تعذر التحقق من التحديثات. هل هذا الكمبيوتر متصل بالإنترنت؟",
+    ),
+    ("Try again", "إعادة المحاولة"),
+    ("Couldn't download the update.", "تعذر تنزيل التحديث."),
     ("Version {v}", "الإصدار {v}"),
     ("Made with Rust", "صُنع بلغة Rust"),
     (
@@ -360,7 +383,6 @@ pub(super) const AR: &[(&str, &str)] = &[
     ("Thanks for trying it.", "شكرًا لتجربته."),
     ("voidframe couldn't be removed", "تعذّرت إزالة voidframe"),
     ("Setup couldn't finish", "تعذّر إكمال الإعداد"),
-    ("Try again", "أعد المحاولة"),
     ("Closing voidframe…", "جارٍ إغلاق voidframe…"),
     (
         "Adding voidframe to the Start menu…",
@@ -415,6 +437,11 @@ pub(super) const ZH: &[(&str, &str)] = &[
     ),
     ("Couldn't save the picture: {why}", "无法保存图片：{why}"),
     ("Saved {name}", "已保存 {name}"),
+    (
+        "Save or discard your changes first.",
+        "请先保存或放弃更改。",
+    ),
+    ("Couldn't start the installer.", "无法启动安装程序。"),
     ("Copied", "已复制"),
     ("Couldn't copy the picture", "无法复制图片"),
     (
@@ -597,7 +624,7 @@ pub(super) const ZH: &[(&str, &str)] = &[
         "voidframe 查找图片的文件夹",
     ),
     ("Every keyboard shortcut", "所有键盘快捷键"),
-    ("Version and credits", "版本和致谢"),
+    ("Version, updates and credits", "版本、更新和致谢"),
     ("Settings sections", "设置分区"),
     ("No settings match", "没有匹配的设置"),
     ("Back to app", "返回应用"),
@@ -664,6 +691,21 @@ pub(super) const ZH: &[(&str, &str)] = &[
     ("{n} pictures in the library", "图库中有 {n} 张图片"),
     ("Scan the folders again", "重新扫描文件夹"),
     ("Keyboard", "键盘"),
+    ("Check for updates", "检查更新"),
+    ("Checking for updates…", "正在检查更新…"),
+    ("You have the latest version.", "你使用的是最新版本。"),
+    ("Check again", "再次检查"),
+    ("Version {v} is available.", "版本 {v} 可用。"),
+    ("Update now", "立即更新"),
+    ("Open the download page", "打开下载页面"),
+    ("Downloading… {n}%", "正在下载… {n}%"),
+    ("Installing the update…", "正在安装更新…"),
+    (
+        "Couldn't check for updates. Is this PC online?",
+        "无法检查更新。此电脑是否已联网？",
+    ),
+    ("Try again", "重试"),
+    ("Couldn't download the update.", "无法下载更新。"),
     ("Version {v}", "版本 {v}"),
     ("Made with Rust", "使用 Rust 打造"),
     (
@@ -737,7 +779,6 @@ pub(super) const ZH: &[(&str, &str)] = &[
     ("Thanks for trying it.", "感谢您的试用。"),
     ("voidframe couldn't be removed", "无法移除 voidframe"),
     ("Setup couldn't finish", "安装未能完成"),
-    ("Try again", "重试"),
     ("Closing voidframe…", "正在关闭 voidframe…"),
     (
         "Adding voidframe to the Start menu…",
@@ -795,6 +836,14 @@ pub(super) const ES: &[(&str, &str)] = &[
         "No se pudo guardar la imagen: {why}",
     ),
     ("Saved {name}", "Guardado {name}"),
+    (
+        "Save or discard your changes first.",
+        "Primero guarda o descarta los cambios.",
+    ),
+    (
+        "Couldn't start the installer.",
+        "No se pudo iniciar el instalador.",
+    ),
     ("Copied", "Copiada"),
     ("Couldn't copy the picture", "No se pudo copiar la imagen"),
     (
@@ -998,7 +1047,10 @@ pub(super) const ES: &[(&str, &str)] = &[
         "Las carpetas donde voidframe busca imágenes",
     ),
     ("Every keyboard shortcut", "Todos los atajos de teclado"),
-    ("Version and credits", "Versión y créditos"),
+    (
+        "Version, updates and credits",
+        "Versión, actualizaciones y créditos",
+    ),
     ("Settings sections", "Secciones de ajustes"),
     ("No settings match", "Ningún ajuste coincide"),
     ("Back to app", "Volver a la app"),
@@ -1068,6 +1120,27 @@ pub(super) const ES: &[(&str, &str)] = &[
     ),
     ("Scan the folders again", "Volver a buscar en las carpetas"),
     ("Keyboard", "Teclado"),
+    ("Check for updates", "Buscar actualizaciones"),
+    ("Checking for updates…", "Buscando actualizaciones…"),
+    ("You have the latest version.", "Tienes la última versión."),
+    ("Check again", "Buscar de nuevo"),
+    (
+        "Version {v} is available.",
+        "La versión {v} está disponible.",
+    ),
+    ("Update now", "Actualizar ahora"),
+    ("Open the download page", "Abrir la página de descarga"),
+    ("Downloading… {n}%", "Descargando… {n} %"),
+    ("Installing the update…", "Instalando la actualización…"),
+    (
+        "Couldn't check for updates. Is this PC online?",
+        "No se pudo buscar actualizaciones. ¿Está este PC conectado a Internet?",
+    ),
+    ("Try again", "Reintentar"),
+    (
+        "Couldn't download the update.",
+        "No se pudo descargar la actualización.",
+    ),
     ("Version {v}", "Versión {v}"),
     ("Made with Rust", "Hecho con Rust"),
     (
@@ -1156,7 +1229,6 @@ pub(super) const ES: &[(&str, &str)] = &[
         "No se pudo quitar voidframe",
     ),
     ("Setup couldn't finish", "La instalación no pudo terminar"),
-    ("Try again", "Reintentar"),
     ("Closing voidframe…", "Cerrando voidframe…"),
     (
         "Adding voidframe to the Start menu…",
@@ -1214,6 +1286,14 @@ pub(super) const FR: &[(&str, &str)] = &[
         "Impossible d'enregistrer l'image : {why}",
     ),
     ("Saved {name}", "{name} enregistré"),
+    (
+        "Save or discard your changes first.",
+        "Enregistrez ou annulez d'abord vos modifications.",
+    ),
+    (
+        "Couldn't start the installer.",
+        "Impossible de lancer le programme d'installation.",
+    ),
     ("Copied", "Copiée"),
     ("Couldn't copy the picture", "Impossible de copier l'image"),
     (
@@ -1414,7 +1494,10 @@ pub(super) const FR: &[(&str, &str)] = &[
         "Les dossiers où voidframe cherche des images",
     ),
     ("Every keyboard shortcut", "Tous les raccourcis clavier"),
-    ("Version and credits", "Version et crédits"),
+    (
+        "Version, updates and credits",
+        "Version, mises à jour et crédits",
+    ),
     ("Settings sections", "Sections des réglages"),
     ("No settings match", "Aucun réglage ne correspond"),
     ("Back to app", "Retour à l’app"),
@@ -1490,6 +1573,30 @@ pub(super) const FR: &[(&str, &str)] = &[
     ),
     ("Scan the folders again", "Analyser à nouveau les dossiers"),
     ("Keyboard", "Clavier"),
+    ("Check for updates", "Rechercher des mises à jour"),
+    ("Checking for updates…", "Recherche de mises à jour…"),
+    (
+        "You have the latest version.",
+        "Vous avez la dernière version.",
+    ),
+    ("Check again", "Vérifier à nouveau"),
+    (
+        "Version {v} is available.",
+        "La version {v} est disponible.",
+    ),
+    ("Update now", "Mettre à jour"),
+    ("Open the download page", "Ouvrir la page de téléchargement"),
+    ("Downloading… {n}%", "Téléchargement… {n} %"),
+    ("Installing the update…", "Installation de la mise à jour…"),
+    (
+        "Couldn't check for updates. Is this PC online?",
+        "Impossible de rechercher des mises à jour. Ce PC est-il connecté à Internet ?",
+    ),
+    ("Try again", "Réessayer"),
+    (
+        "Couldn't download the update.",
+        "Impossible de télécharger la mise à jour.",
+    ),
     ("Version {v}", "Version {v}"),
     ("Made with Rust", "Fait avec Rust"),
     (
@@ -1575,7 +1682,6 @@ pub(super) const FR: &[(&str, &str)] = &[
         "voidframe n'a pas pu être supprimé",
     ),
     ("Setup couldn't finish", "L'installation n'a pas pu aboutir"),
-    ("Try again", "Réessayer"),
     ("Closing voidframe…", "Fermeture de voidframe…"),
     (
         "Adding voidframe to the Start menu…",
@@ -1633,6 +1739,14 @@ pub(super) const DE: &[(&str, &str)] = &[
         "Das Bild konnte nicht gespeichert werden: {why}",
     ),
     ("Saved {name}", "{name} gespeichert"),
+    (
+        "Save or discard your changes first.",
+        "Speichere oder verwirf zuerst deine Änderungen.",
+    ),
+    (
+        "Couldn't start the installer.",
+        "Das Installationsprogramm konnte nicht gestartet werden.",
+    ),
     ("Copied", "Kopiert"),
     (
         "Couldn't copy the picture",
@@ -1842,7 +1956,10 @@ pub(super) const DE: &[(&str, &str)] = &[
         "Die Ordner, in denen voidframe nach Bildern sucht",
     ),
     ("Every keyboard shortcut", "Alle Tastenkürzel"),
-    ("Version and credits", "Version und Mitwirkende"),
+    (
+        "Version, updates and credits",
+        "Version, Updates und Mitwirkende",
+    ),
     ("Settings sections", "Einstellungsbereiche"),
     ("No settings match", "Keine passenden Einstellungen"),
     ("Back to app", "Zurück zur App"),
@@ -1915,6 +2032,27 @@ pub(super) const DE: &[(&str, &str)] = &[
     ),
     ("Scan the folders again", "Ordner erneut durchsuchen"),
     ("Keyboard", "Tastatur"),
+    ("Check for updates", "Nach Updates suchen"),
+    ("Checking for updates…", "Suche nach Updates…"),
+    (
+        "You have the latest version.",
+        "Du hast die neueste Version.",
+    ),
+    ("Check again", "Erneut suchen"),
+    ("Version {v} is available.", "Version {v} ist verfügbar."),
+    ("Update now", "Jetzt aktualisieren"),
+    ("Open the download page", "Download-Seite öffnen"),
+    ("Downloading… {n}%", "Wird heruntergeladen… {n} %"),
+    ("Installing the update…", "Update wird installiert…"),
+    (
+        "Couldn't check for updates. Is this PC online?",
+        "Suche nach Updates fehlgeschlagen. Ist dieser PC online?",
+    ),
+    ("Try again", "Erneut versuchen"),
+    (
+        "Couldn't download the update.",
+        "Das Update konnte nicht heruntergeladen werden.",
+    ),
     ("Version {v}", "Version {v}"),
     ("Made with Rust", "Mit Rust gemacht"),
     (
@@ -2009,7 +2147,6 @@ pub(super) const DE: &[(&str, &str)] = &[
         "Setup couldn't finish",
         "Die Einrichtung konnte nicht abgeschlossen werden",
     ),
-    ("Try again", "Erneut versuchen"),
     ("Closing voidframe…", "voidframe wird geschlossen…"),
     (
         "Adding voidframe to the Start menu…",
@@ -2067,6 +2204,14 @@ pub(super) const PT: &[(&str, &str)] = &[
         "Não foi possível salvar a imagem: {why}",
     ),
     ("Saved {name}", "{name} salvo"),
+    (
+        "Save or discard your changes first.",
+        "Salve ou descarte suas alterações primeiro.",
+    ),
+    (
+        "Couldn't start the installer.",
+        "Não foi possível iniciar o instalador.",
+    ),
     ("Copied", "Copiada"),
     (
         "Couldn't copy the picture",
@@ -2273,7 +2418,10 @@ pub(super) const PT: &[(&str, &str)] = &[
         "As pastas onde o voidframe procura imagens",
     ),
     ("Every keyboard shortcut", "Todos os atalhos de teclado"),
-    ("Version and credits", "Versão e créditos"),
+    (
+        "Version, updates and credits",
+        "Versão, atualizações e créditos",
+    ),
     ("Settings sections", "Seções das configurações"),
     ("No settings match", "Nenhuma configuração corresponde"),
     ("Back to app", "Voltar ao app"),
@@ -2343,6 +2491,27 @@ pub(super) const PT: &[(&str, &str)] = &[
     ("{n} pictures in the library", "{n} imagens na biblioteca"),
     ("Scan the folders again", "Verificar as pastas de novo"),
     ("Keyboard", "Teclado"),
+    ("Check for updates", "Verificar atualizações"),
+    ("Checking for updates…", "Verificando atualizações…"),
+    (
+        "You have the latest version.",
+        "Você tem a versão mais recente.",
+    ),
+    ("Check again", "Verificar novamente"),
+    ("Version {v} is available.", "A versão {v} está disponível."),
+    ("Update now", "Atualizar agora"),
+    ("Open the download page", "Abrir a página de download"),
+    ("Downloading… {n}%", "Baixando… {n}%"),
+    ("Installing the update…", "Instalando a atualização…"),
+    (
+        "Couldn't check for updates. Is this PC online?",
+        "Não foi possível verificar atualizações. Este PC está conectado à Internet?",
+    ),
+    ("Try again", "Tentar novamente"),
+    (
+        "Couldn't download the update.",
+        "Não foi possível baixar a atualização.",
+    ),
     ("Version {v}", "Versão {v}"),
     ("Made with Rust", "Feito com Rust"),
     (
@@ -2434,7 +2603,6 @@ pub(super) const PT: &[(&str, &str)] = &[
         "Não foi possível remover o voidframe",
     ),
     ("Setup couldn't finish", "A instalação não pôde terminar"),
-    ("Try again", "Tentar de novo"),
     ("Closing voidframe…", "Fechando o voidframe…"),
     (
         "Adding voidframe to the Start menu…",
@@ -2492,6 +2660,14 @@ pub(super) const RU: &[(&str, &str)] = &[
         "Не удалось сохранить изображение: {why}",
     ),
     ("Saved {name}", "Сохранено: {name}"),
+    (
+        "Save or discard your changes first.",
+        "Сначала сохраните или отмените изменения.",
+    ),
+    (
+        "Couldn't start the installer.",
+        "Не удалось запустить установщик.",
+    ),
     ("Copied", "Скопировано"),
     (
         "Couldn't copy the picture",
@@ -2689,7 +2865,10 @@ pub(super) const RU: &[(&str, &str)] = &[
         "Папки, в которых voidframe ищет изображения",
     ),
     ("Every keyboard shortcut", "Все сочетания клавиш"),
-    ("Version and credits", "Версия и авторы"),
+    (
+        "Version, updates and credits",
+        "Версия, обновления и авторы",
+    ),
     ("Settings sections", "Разделы настроек"),
     ("No settings match", "Нет подходящих настроек"),
     ("Back to app", "Назад в приложение"),
@@ -2762,6 +2941,24 @@ pub(super) const RU: &[(&str, &str)] = &[
     ),
     ("Scan the folders again", "Снова просканировать папки"),
     ("Keyboard", "Клавиатура"),
+    ("Check for updates", "Проверить обновления"),
+    ("Checking for updates…", "Проверка обновлений…"),
+    ("You have the latest version.", "У вас последняя версия."),
+    ("Check again", "Проверить снова"),
+    ("Version {v} is available.", "Доступна версия {v}."),
+    ("Update now", "Обновить"),
+    ("Open the download page", "Открыть страницу загрузки"),
+    ("Downloading… {n}%", "Загрузка… {n}%"),
+    ("Installing the update…", "Установка обновления…"),
+    (
+        "Couldn't check for updates. Is this PC online?",
+        "Не удалось проверить обновления. Компьютер подключён к интернету?",
+    ),
+    ("Try again", "Повторить"),
+    (
+        "Couldn't download the update.",
+        "Не удалось загрузить обновление.",
+    ),
     ("Version {v}", "Версия {v}"),
     ("Made with Rust", "Сделано на Rust"),
     (
@@ -2847,7 +3044,6 @@ pub(super) const RU: &[(&str, &str)] = &[
         "Не удалось удалить voidframe",
     ),
     ("Setup couldn't finish", "Установка не завершилась"),
-    ("Try again", "Повторить"),
     ("Closing voidframe…", "Закрытие voidframe…"),
     (
         "Adding voidframe to the Start menu…",
@@ -2908,6 +3104,14 @@ pub(super) const JA: &[(&str, &str)] = &[
         "画像を保存できませんでした: {why}",
     ),
     ("Saved {name}", "{name} を保存しました"),
+    (
+        "Save or discard your changes first.",
+        "先に変更を保存または破棄してください。",
+    ),
+    (
+        "Couldn't start the installer.",
+        "インストーラーを起動できませんでした。",
+    ),
     ("Copied", "コピーしました"),
     ("Couldn't copy the picture", "画像をコピーできませんでした"),
     (
@@ -3111,7 +3315,10 @@ pub(super) const JA: &[(&str, &str)] = &[
         "Every keyboard shortcut",
         "すべてのキーボード ショートカット",
     ),
-    ("Version and credits", "バージョンとクレジット"),
+    (
+        "Version, updates and credits",
+        "バージョン、更新、クレジット",
+    ),
     ("Settings sections", "設定のセクション"),
     ("No settings match", "一致する設定がありません"),
     ("Back to app", "アプリに戻る"),
@@ -3178,6 +3385,27 @@ pub(super) const JA: &[(&str, &str)] = &[
     ("{n} pictures in the library", "ライブラリに {n} 枚の画像"),
     ("Scan the folders again", "フォルダーを再スキャン"),
     ("Keyboard", "キーボード"),
+    ("Check for updates", "更新を確認"),
+    ("Checking for updates…", "更新を確認しています…"),
+    ("You have the latest version.", "最新バージョンです。"),
+    ("Check again", "もう一度確認"),
+    (
+        "Version {v} is available.",
+        "バージョン {v} が利用できます。",
+    ),
+    ("Update now", "今すぐ更新"),
+    ("Open the download page", "ダウンロードページを開く"),
+    ("Downloading… {n}%", "ダウンロード中… {n}%"),
+    ("Installing the update…", "更新をインストールしています…"),
+    (
+        "Couldn't check for updates. Is this PC online?",
+        "更新を確認できませんでした。この PC はオンラインですか？",
+    ),
+    ("Try again", "再試行"),
+    (
+        "Couldn't download the update.",
+        "更新をダウンロードできませんでした。",
+    ),
     ("Version {v}", "バージョン {v}"),
     ("Made with Rust", "Rust で作りました"),
     (
@@ -3266,7 +3494,6 @@ pub(super) const JA: &[(&str, &str)] = &[
         "Setup couldn't finish",
         "セットアップを完了できませんでした",
     ),
-    ("Try again", "再試行"),
     ("Closing voidframe…", "voidframe を閉じています…"),
     (
         "Adding voidframe to the Start menu…",
@@ -3324,6 +3551,11 @@ pub(super) const TR: &[(&str, &str)] = &[
         "Resim kaydedilemedi: {why}",
     ),
     ("Saved {name}", "{name} kaydedildi"),
+    (
+        "Save or discard your changes first.",
+        "Önce değişikliklerini kaydet veya at.",
+    ),
+    ("Couldn't start the installer.", "Yükleyici başlatılamadı."),
     ("Copied", "Kopyalandı"),
     ("Couldn't copy the picture", "Resim kopyalanamadı"),
     (
@@ -3518,7 +3750,10 @@ pub(super) const TR: &[(&str, &str)] = &[
         "voidframe'in resim aradığı klasörler",
     ),
     ("Every keyboard shortcut", "Tüm klavye kısayolları"),
-    ("Version and credits", "Sürüm ve emeği geçenler"),
+    (
+        "Version, updates and credits",
+        "Sürüm, güncellemeler ve katkıda bulunanlar",
+    ),
     ("Settings sections", "Ayar bölümleri"),
     ("No settings match", "Eşleşen ayar yok"),
     ("Back to app", "Uygulamaya dön"),
@@ -3588,6 +3823,24 @@ pub(super) const TR: &[(&str, &str)] = &[
     ("{n} pictures in the library", "Kitaplıkta {n} resim"),
     ("Scan the folders again", "Klasörleri yeniden tara"),
     ("Keyboard", "Klavye"),
+    ("Check for updates", "Güncellemeleri denetle"),
+    ("Checking for updates…", "Güncellemeler denetleniyor…"),
+    (
+        "You have the latest version.",
+        "En son sürümü kullanıyorsun.",
+    ),
+    ("Check again", "Yeniden denetle"),
+    ("Version {v} is available.", "{v} sürümü kullanılabilir."),
+    ("Update now", "Şimdi güncelle"),
+    ("Open the download page", "İndirme sayfasını aç"),
+    ("Downloading… {n}%", "İndiriliyor… %{n}"),
+    ("Installing the update…", "Güncelleme yükleniyor…"),
+    (
+        "Couldn't check for updates. Is this PC online?",
+        "Güncellemeler denetlenemedi. Bu bilgisayar çevrimiçi mi?",
+    ),
+    ("Try again", "Yeniden dene"),
+    ("Couldn't download the update.", "Güncelleme indirilemedi."),
     ("Version {v}", "Sürüm {v}"),
     ("Made with Rust", "Rust ile yapıldı"),
     (
@@ -3664,7 +3917,6 @@ pub(super) const TR: &[(&str, &str)] = &[
     ("Thanks for trying it.", "Denediğiniz için teşekkürler."),
     ("voidframe couldn't be removed", "voidframe kaldırılamadı"),
     ("Setup couldn't finish", "Kurulum tamamlanamadı"),
-    ("Try again", "Tekrar dene"),
     ("Closing voidframe…", "voidframe kapatılıyor…"),
     (
         "Adding voidframe to the Start menu…",

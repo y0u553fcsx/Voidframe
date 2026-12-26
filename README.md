@@ -23,7 +23,7 @@
 
 ## Overview
 
-voidframe opens your pictures quickly and stays out of the way. It covers everyday viewing, light editing and browsing a photo library, in a single executable that makes no network connections. It is written in Rust with the [Rune](https://github.com/anomalyco/rune) UI toolkit, and leaves decoding to the codecs already in Windows.
+voidframe opens your pictures quickly and stays out of the way. It covers everyday viewing, light editing and browsing a photo library, in a single executable that never goes online unless you ask it to check for updates. It is written in Rust with the [Rune](https://github.com/anomalyco/rune) UI toolkit, and leaves decoding to the codecs already in Windows.
 
 | At a glance | |
 | --- | --- |
@@ -71,6 +71,10 @@ In voidframe, open **Settings › Viewing** and choose **Make default**. Windows
 > [!NOTE]
 > The files are not code-signed, so Windows SmartScreen may show a warning the first time. Choose **More info › Run anyway** to continue. You can check a download against `SHA256SUMS.txt` in the release with `Get-FileHash <file>`.
 
+### Updates
+
+Open **Settings › About** and choose **Check for updates**. If there is a newer release, **Update now** downloads its installer from GitHub, checks it against the published SHA-256, installs it and opens voidframe again. Your settings stay as they are. The portable version opens the download page instead.
+
 ## Supported formats
 
 | Format | View | Save edits |
@@ -117,7 +121,7 @@ If a format needs an extension, voidframe tells you which one. Copies are saved 
 
 ## Privacy
 
-voidframe makes no network connections and collects nothing. Settings, library folders, favorites and the last eight opened pictures are kept in `%APPDATA%\voidframe\prefs.json`. If the app crashes, it writes a report to its local logs folder and tells you at the next start.
+voidframe collects nothing. Its only network connection is to GitHub, and only when you press **Check for updates** or **Update now**. Settings, library folders, favorites and the last eight opened pictures are kept in `%APPDATA%\voidframe\prefs.json`. If the app crashes, it writes a report to its local logs folder and tells you at the next start.
 
 ## Building from source
 
@@ -140,6 +144,16 @@ cargo test --locked
 
 `python -P tools/release.py` builds the release files into `dist\`.
 
+### Releasing an update
+
+```powershell
+python -P tools/bump.py
+git commit -am "Release a new version"
+git push
+```
+
+When `main` has a version that hasn't been released, GitHub Actions tests it, builds it and publishes the release. **Check for updates** finds it from then on.
+
 <details>
 <summary>Project layout</summary>
 
@@ -155,6 +169,7 @@ src/
   win.rs          clipboard, desktop background, always on top
   setup.rs        installer and uninstaller
   defaults.rs     the default photo viewer option
+  update.rs       checking for and fetching updates
   ui.rs, ui/      viewer, editor, library, settings and setup windows
   i18n/, themes.rs  generated translations and themes
 tools/            release, icon and translation scripts

@@ -13,6 +13,7 @@ mod theme;
 mod themes;
 mod thumbs;
 mod ui;
+mod update;
 mod viewer;
 mod wic;
 mod win;
@@ -172,6 +173,7 @@ struct State {
     editing: Option<Editing>,
     saving: Option<mpsc::Receiver<Saved>>,
     copying: Option<mpsc::Receiver<bool>>,
+    updates: update::Updates,
     ask: Option<Ask>,
     /// While a slideshow runs: when the next picture is due.
     slideshow: Option<f64>,
@@ -237,6 +239,7 @@ impl Default for State {
             editing: None,
             saving: None,
             copying: None,
+            updates: update::Updates::default(),
             ask: None,
             slideshow: None,
             slide_paused: false,
@@ -730,6 +733,42 @@ impl State {
                 wake();
             }
         });
+    }
+
+    /// The update button: checks, then downloads what was found, or opens its page for a
+    /// portable copy.
+    pub(crate) fn next_update_step(&mut self, tx: &mut Tx) {
+        use update::Stage;
+        match &self.updates.stage {
+            Stage::Found(_) if !update::can_install() => {
+                let _ = tx.open_url(concat!(env!("CARGO_PKG_REPOSITORY"), "/releases/latest"));
+            }
+            Stage::Found(_) | Stage::DownloadFailed(_) => {
+                if self.edits.is_empty() && self.saving.is_none() {
+                    self.updates.download(self.waker.clone());
+                } else {
+                    self.toast(t("Save or discard your changes first."));
+                }
+            }
+            _ => self.updates.check(self.waker.clone()),
+        }
+    }
+
+    /// Runs a downloaded installer and makes way for it.
+    fn install_update(&mut self, tx: &mut Tx) {
+        let update::Stage::Ready(setup) = &self.updates.stage else {
+            return;
+        };
+        if !self.edits.is_empty() || self.saving.is_some() {
+            // A picture changed while it downloaded: keep that, and offer the update again.
+            self.updates.stage = update::Stage::Idle;
+            self.toast(t("Save or discard your changes first."));
+        } else if update::install(setup) {
+            tx.quit();
+        } else {
+            self.updates.stage = update::Stage::Idle;
+            self.toast(t("Couldn't start the installer."));
+        }
     }
 
     fn receive_copied(&mut self) -> bool {
@@ -1226,6 +1265,10 @@ fn poll(s: &mut State, now: f64, tx: &mut Tx) -> bool {
     changed |= s.loader.receive() | s.loader.drop_lost();
     changed |= s.receive_saved();
     changed |= s.receive_copied();
+    if s.updates.receive() {
+        changed = true;
+        s.install_update(tx);
+    }
     if s.search.text != s.library.query {
         let query = s.search.text.clone();
         s.library.set_query(&query);
@@ -1294,6 +1337,7 @@ fn main() {
             return;
         }
     }
+    update::clean();
     rune::set_app_icon_resource(1);
     let spec = AppSpec {
         min_size: Some((380.0, 300.0)),

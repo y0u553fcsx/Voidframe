@@ -154,6 +154,17 @@ pub(crate) fn default_root() -> Option<PathBuf> {
     installed().or_else(|| rune_update::win_install::default_root(&product(false)))
 }
 
+/// Whether voidframe has a shortcut on the desktop.
+pub(crate) fn has_desktop_shortcut() -> bool {
+    rune_update::win_install::folders::desktop().is_some_and(|d| d.join("voidframe.lnk").exists())
+}
+
+/// Whether voidframe is under "Open with" for pictures.
+pub(crate) fn has_file_types() -> bool {
+    use rune_update::win_install as wi;
+    wi::assoc::prog_id_command_under(wi::CLASSES_KEY, "voidframe.jpg").is_some()
+}
+
 /// What the install or removal reports while it works.
 #[derive(Clone, Debug, PartialEq)]
 pub(crate) enum Event {

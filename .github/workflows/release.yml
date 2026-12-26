@@ -1,0 +1,64 @@
+name: Release
+
+# Publishes a release whenever main has a version that hasn't been released yet.
+# Raise it with `python -P tools/bump.py`.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+
+jobs:
+  release:
+    runs-on: windows-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Look for a new version
+        id: version
+        run: |
+          version=$(sed -n 's/^version = "\(.*\)"$/\1/p' Cargo.toml | head -n 1 | tr -d '\r')
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if [ -n "$(git ls-remote --tags origin "refs/tags/v$version")" ]; then
+            echo "Version $version is already released."
+            echo "new=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "new=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install Rust
+        if: steps.version.outputs.new == 'true'
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+
+      - uses: Swatinem/rust-cache@v2
+        if: steps.version.outputs.new == 'true'
+
+      - name: Tests
+        if: steps.version.outputs.new == 'true'
+        run: cargo test --locked
+
+      - name: Build
+        if: steps.version.outputs.new == 'true'
+        run: python -P tools/release.py
+
+      - name: Publish
+        if: steps.version.outputs.new == 'true'
+        run: |
+          gh release create "v${{ steps.version.outputs.version }}" \
+            --target "$GITHUB_SHA" \
+            --title "voidframe ${{ steps.version.outputs.version }}" \
+            --generate-notes \
+            dist/voidframe-*-setup.exe dist/voidframe-*-portable.zip dist/SHA256SUMS.txt

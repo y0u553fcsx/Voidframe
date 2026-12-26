@@ -14,6 +14,8 @@ Animated and multi-page pictures can't be edited.
 This picture can only be saved as a copy.
 Couldn't save the picture: {why}
 Saved {name}
+Save or discard your changes first.
+Couldn't start the installer.
 Copied
 Couldn't copy the picture
 Windows couldn't delete the picture.
@@ -136,7 +138,7 @@ Choose the color theme and whether it is light or dark
 The default viewer, mouse wheel, filmstrip, slideshow and deleting
 The folders voidframe watches for pictures
 Every keyboard shortcut
-Version and credits
+Version, updates and credits
 Settings sections
 No settings match
 Back to app
@@ -170,6 +172,18 @@ No folders yet. Add the folders where you keep pictures.
 {n} pictures in the library
 Scan the folders again
 Keyboard
+Check for updates
+Checking for updates…
+You have the latest version.
+Check again
+Version {v} is available.
+Update now
+Open the download page
+Downloading… {n}%
+Installing the update…
+Couldn't check for updates. Is this PC online?
+Try again
+Couldn't download the update.
 Version {v}
 Made with Rust
 A small, fast photo viewer for Windows, built with Rust and Rune.
@@ -210,7 +224,6 @@ voidframe was removed
 Thanks for trying it.
 voidframe couldn't be removed
 Setup couldn't finish
-Try again
 Closing voidframe…
 Adding voidframe to the Start menu…
 Copying voidframe…

@@ -14,217 +14,230 @@
 14|Dieses Bild kann nur als Kopie gespeichert werden.
 15|Das Bild konnte nicht gespeichert werden: {why}
 16|{name} gespeichert
-17|Kopiert
-18|Das Bild konnte nicht kopiert werden
-19|Windows konnte das Bild nicht löschen.
-20|In den Papierkorb verschoben
-21|Als Desktophintergrund festgelegt
-22|Windows konnte dieses Bild nicht als Hintergrund verwenden.
-23|Immer im Vordergrund
-24|Nicht mehr im Vordergrund
-25|Dieser Ordner ist nicht verfügbar
-26|{name} wird beobachtet
-27|voidframe speichert JPEG-, PNG-, BMP- und TIFF-Bilder.
-28|Bilder
-29|Alle Dateien
-30|Bild öffnen
-31|Die Dateiauswahl konnte nicht geöffnet werden. Zieh stattdessen ein Bild hierher.
-32|Ordner öffnen
-33|Ordner zur Mediathek hinzufügen
-34|Kopie speichern
-35|voidframe wurde beim letzten Mal unerwartet beendet. Einstellungen › Info enthält das Absturzprotokoll.
-36|Wird noch gespeichert…
-37|RAW
-38|{name} öffnen
-39|Zuletzt
-40|Strg
-41|Nichts anzuzeigen
-42|Öffne ein Bild, um zu beginnen
-43|Ziehe Dateien oder einen Ordner irgendwo ins Fenster oder wähle sie auf deinem Computer aus.
-44|Füge deiner Mediathek einen Ordner hinzu
-45|Zum Hinzufügen ablegen
-46|Ordner kommen in die Bibliothek. Bilder werden geöffnet.
-47|Zum Öffnen ablegen
-48|Lege Bilder ab oder einen Ordner zum Durchblättern.
-49|Dieses Bild löschen?
-50|{name} wird in den Papierkorb verschoben.
-51|Löschen
-52|Ohne Speichern schließen?
-53|Ein Bild hat nicht gespeicherte Änderungen.
-54|{n} Bilder haben nicht gespeicherte Änderungen.
-55|Schließen
-56|Abbrechen
-57|Einstellungen
-58|Start
-59|Bild wird geöffnet
-60|Wird geöffnet…
-61|Vorheriges Bild
-62|Nächstes Bild
-63|Es wurde verschoben, umbenannt oder gelöscht.
-64|Windows öffnet diesen Typ mit „{name}“ aus dem Microsoft Store.
-65|Die Datei ist beschädigt oder kein Typ, den Windows öffnen kann ({code}).
-66|Dieses Bild kann nicht geöffnet werden
-67|Microsoft Store öffnen
-68|Nicht gespeicherte Änderungen
-69|Wird gespeichert…
-70|Verwerfen
-71|Speichern
-72|Filmstreifen
-73|Aus Favoriten entfernen
-74|Zu Favoriten hinzufügen
-75|Details
-76|Verkleinern
-77|Originalgröße oder an Fenster anpassen
-78|Vergrößern
-79|Nach rechts drehen
-80|Bearbeiten
-81|Entf
-82|Mehr
-83|Vollbild beenden
-84|Vollbild
-85|Nach links drehen
-86|Horizontal spiegeln
-87|Vertikal spiegeln
-88|Kopieren
-89|Kopie speichern…
-90|Im Ordner anzeigen
-91|Als Hintergrund festlegen
-92|Diashow
-93|Datei
-94|Ordner
-95|Typ
-96|Abmessungen
-97|Einzelbilder
-98|Größe
-99|Geändert
-100|Aufgenommen
-101|Kamera
-102|Objektiv
-103|Belichtung
-104|Helligkeit
-105|Kontrast
-106|Farbe
-107|Wärme
-108|Zuschneiden
-109|Form
-110|Anpassen
-111|Zurücksetzen
-112|Mediathek durchsuchen
-113|Suchen
-114|Sortieren nach
-115|1 Bild
-116|{n} Bilder
-117|Nur Favoriten
-118|Beobachtete Ordner
-119|Zurück zum Bild
-120|Esc
-121|Diesen Ordner nicht mehr beobachten
-122|Nicht mehr beobachten
-123|Ordner hinzufügen…
-124|Erneut durchsuchen
-125|Ordner hinzufügen
-126|Baue deine Mediathek auf
-127|Füge die Ordner hinzu, in denen deine Bilder liegen. voidframe findet bei jedem Start alle Bilder darin.
-128|Bilder werden gesucht…
-129|Keine Bilder gefunden
-130|Diese Ordner enthalten keine Bilder, die voidframe öffnen kann. Füge einen anderen Ordner hinzu oder suche erneut.
-131|Keine Treffer
-132|Nichts in der Mediathek passt zu „{query}“.
-133|Noch keine Favoriten
-134|Drücke beim Ansehen eines Bildes L, um es hinzuzufügen.
-135|Wähle das Farbthema und ob es hell oder dunkel ist
-136|Standardanzeige, Mausrad, Filmstreifen, Diashow und Löschen
-137|Die Ordner, in denen voidframe nach Bildern sucht
-138|Alle Tastenkürzel
-139|Version und Mitwirkende
-140|Einstellungsbereiche
-141|Keine passenden Einstellungen
-142|Zurück zur App
-143|Einstellungen durchsuchen
-144|Wie Windows
-145|Sprache
-146|Farbschema
-147|Modus
-148|Windows folgen oder immer die helle bzw. dunkle Version des Themas verwenden.
-149|Thema
-150|{name} · {n} Themen von OpenCode, jeweils in Hell und Dunkel
-151|Deine Bilder werden mit voidframe geöffnet.
-152|Ändern…
-153|Öffnet die Standard-Apps von Windows, wo du es auswählst.
-154|Als Standard
-155|Standard-Fotoanzeige
-156|voidframe als Standard-Fotobetrachter festlegen
-157|Die Standard-Apps von Windows konnten nicht geöffnet werden.
-158|Zoom
-159|Allgemein
-160|Mausrad
-161|Was Scrollen über einem Bild bewirkt. Strg+Mausrad zoomt immer.
-162|Die anderen Bilder des Ordners unter dem geöffneten zeigen.
-163|Wie lange jedes Bild zu sehen ist.
-164|Vor dem Löschen fragen
-165|Gelöschte Bilder landen in jedem Fall im Papierkorb.
-166|Fenster im Vordergrund halten
-167|Über anderen Fenstern bleiben. Strg+T schaltet um.
-168|Entfernen
-169|Noch keine Ordner. Füge die Ordner hinzu, in denen deine Bilder liegen.
-170|{n} Bilder in der Bibliothek
-171|Ordner erneut durchsuchen
-172|Tastatur
-173|Version {v}
-174|Mit Rust gemacht
-175|Ein kleiner, schneller Fotobetrachter für Windows, gebaut mit Rust und Rune.
-176|Themen von OpenCode, MIT-Lizenz, © 2025 opencode
-177|Oberfläche mit Rune, MIT-Lizenz
-178|Bilder werden von Windows dekodiert
-179|Gesetzt in Inter
-180|Gemacht zum Schauen, nicht zum Warten.
-181|voidframe auf GitHub
-182|Letztes Absturzprotokoll öffnen
-183|Windows hat nicht angegeben, wohin Programme gehören.
-184|voidframe installieren in
-185|Installieren in
-186|Einrichtung
-187|voidframe aktualisieren
-188|Aktualisieren
-189|voidframe installieren
-190|Installieren
-191|Ein kleiner, schneller Fotobetrachter.
-192|Desktop-Verknüpfung
-193|voidframe zusätzlich zum Startmenü auf den Desktop legen.
-194|Bilder mit voidframe öffnen
-195|voidframe zu „Öffnen mit“ für JPEG, PNG, WebP, HEIF, RAW und andere Bilder hinzufügen.
-196|Wird nur für dich installiert. Keine Administratorrechte nötig.
-197|voidframe entfernen?
-198|Das entfernt voidframe, seine Verknüpfungen und seinen Eintrag in „Öffnen mit“. Deine Bilder bleiben, wo sie sind.
-199|Auch meine Einstellungen löschen
-200|Dein Design, Bibliotheksordner, Favoriten und zuletzt geöffnete Bilder.
-201|Behalten
-202|voidframe wird entfernt…
-203|voidframe wird aktualisiert…
-204|voidframe wird installiert…
-205|Das dauert nur ein paar Sekunden.
-206|voidframe ist bereit
-207|Du findest es im Startmenü – oder öffne es jetzt.
-208|voidframe öffnen
-209|voidframe wurde entfernt
-210|Danke fürs Ausprobieren.
-211|voidframe konnte nicht entfernt werden
-212|Die Einrichtung konnte nicht abgeschlossen werden
-213|Erneut versuchen
-214|voidframe wird geschlossen…
-215|voidframe wird zum Startmenü hinzugefügt…
-216|voidframe wird kopiert…
-217|voidframe ist noch geöffnet. Schließe es und versuche es erneut.
-218|Windows hat das Entfernen von voidframe verhindert. Schließe voidframe und versuche es erneut.
-219|Vorheriges / nächstes Bild
-220|Erstes / letztes Bild
-221|Vergrößern / verkleinern
-222|An Fenster anpassen
-223|Originalgröße
-224|Anpassen oder Originalgröße
-225|Änderungen speichern
-226|Diashow anhalten
-227|Bilder öffnen
-228|System
-229|Hell
-230|Dunkel
+17|Speichere oder verwirf zuerst deine Änderungen.
+18|Das Installationsprogramm konnte nicht gestartet werden.
+19|Kopiert
+20|Das Bild konnte nicht kopiert werden
+21|Windows konnte das Bild nicht löschen.
+22|In den Papierkorb verschoben
+23|Als Desktophintergrund festgelegt
+24|Windows konnte dieses Bild nicht als Hintergrund verwenden.
+25|Immer im Vordergrund
+26|Nicht mehr im Vordergrund
+27|Dieser Ordner ist nicht verfügbar
+28|{name} wird beobachtet
+29|voidframe speichert JPEG-, PNG-, BMP- und TIFF-Bilder.
+30|Bilder
+31|Alle Dateien
+32|Bild öffnen
+33|Die Dateiauswahl konnte nicht geöffnet werden. Zieh stattdessen ein Bild hierher.
+34|Ordner öffnen
+35|Ordner zur Mediathek hinzufügen
+36|Kopie speichern
+37|voidframe wurde beim letzten Mal unerwartet beendet. Einstellungen › Info enthält das Absturzprotokoll.
+38|Wird noch gespeichert…
+39|RAW
+40|{name} öffnen
+41|Zuletzt
+42|Strg
+43|Nichts anzuzeigen
+44|Öffne ein Bild, um zu beginnen
+45|Ziehe Dateien oder einen Ordner irgendwo ins Fenster oder wähle sie auf deinem Computer aus.
+46|Füge deiner Mediathek einen Ordner hinzu
+47|Zum Hinzufügen ablegen
+48|Ordner kommen in die Bibliothek. Bilder werden geöffnet.
+49|Zum Öffnen ablegen
+50|Lege Bilder ab oder einen Ordner zum Durchblättern.
+51|Dieses Bild löschen?
+52|{name} wird in den Papierkorb verschoben.
+53|Löschen
+54|Ohne Speichern schließen?
+55|Ein Bild hat nicht gespeicherte Änderungen.
+56|{n} Bilder haben nicht gespeicherte Änderungen.
+57|Schließen
+58|Abbrechen
+59|Einstellungen
+60|Start
+61|Bild wird geöffnet
+62|Wird geöffnet…
+63|Vorheriges Bild
+64|Nächstes Bild
+65|Es wurde verschoben, umbenannt oder gelöscht.
+66|Windows öffnet diesen Typ mit „{name}“ aus dem Microsoft Store.
+67|Die Datei ist beschädigt oder kein Typ, den Windows öffnen kann ({code}).
+68|Dieses Bild kann nicht geöffnet werden
+69|Microsoft Store öffnen
+70|Nicht gespeicherte Änderungen
+71|Wird gespeichert…
+72|Verwerfen
+73|Speichern
+74|Filmstreifen
+75|Aus Favoriten entfernen
+76|Zu Favoriten hinzufügen
+77|Details
+78|Verkleinern
+79|Originalgröße oder an Fenster anpassen
+80|Vergrößern
+81|Nach rechts drehen
+82|Bearbeiten
+83|Entf
+84|Mehr
+85|Vollbild beenden
+86|Vollbild
+87|Nach links drehen
+88|Horizontal spiegeln
+89|Vertikal spiegeln
+90|Kopieren
+91|Kopie speichern…
+92|Im Ordner anzeigen
+93|Als Hintergrund festlegen
+94|Diashow
+95|Datei
+96|Ordner
+97|Typ
+98|Abmessungen
+99|Einzelbilder
+100|Größe
+101|Geändert
+102|Aufgenommen
+103|Kamera
+104|Objektiv
+105|Belichtung
+106|Helligkeit
+107|Kontrast
+108|Farbe
+109|Wärme
+110|Zuschneiden
+111|Form
+112|Anpassen
+113|Zurücksetzen
+114|Mediathek durchsuchen
+115|Suchen
+116|Sortieren nach
+117|1 Bild
+118|{n} Bilder
+119|Nur Favoriten
+120|Beobachtete Ordner
+121|Zurück zum Bild
+122|Esc
+123|Diesen Ordner nicht mehr beobachten
+124|Nicht mehr beobachten
+125|Ordner hinzufügen…
+126|Erneut durchsuchen
+127|Ordner hinzufügen
+128|Baue deine Mediathek auf
+129|Füge die Ordner hinzu, in denen deine Bilder liegen. voidframe findet bei jedem Start alle Bilder darin.
+130|Bilder werden gesucht…
+131|Keine Bilder gefunden
+132|Diese Ordner enthalten keine Bilder, die voidframe öffnen kann. Füge einen anderen Ordner hinzu oder suche erneut.
+133|Keine Treffer
+134|Nichts in der Mediathek passt zu „{query}“.
+135|Noch keine Favoriten
+136|Drücke beim Ansehen eines Bildes L, um es hinzuzufügen.
+137|Wähle das Farbthema und ob es hell oder dunkel ist
+138|Standardanzeige, Mausrad, Filmstreifen, Diashow und Löschen
+139|Die Ordner, in denen voidframe nach Bildern sucht
+140|Alle Tastenkürzel
+141|Version, Updates und Mitwirkende
+142|Einstellungsbereiche
+143|Keine passenden Einstellungen
+144|Zurück zur App
+145|Einstellungen durchsuchen
+146|Wie Windows
+147|Sprache
+148|Farbschema
+149|Modus
+150|Windows folgen oder immer die helle bzw. dunkle Version des Themas verwenden.
+151|Thema
+152|{name} · {n} Themen von OpenCode, jeweils in Hell und Dunkel
+153|Deine Bilder werden mit voidframe geöffnet.
+154|Ändern…
+155|Öffnet die Standard-Apps von Windows, wo du es auswählst.
+156|Als Standard
+157|Standard-Fotoanzeige
+158|voidframe als Standard-Fotobetrachter festlegen
+159|Die Standard-Apps von Windows konnten nicht geöffnet werden.
+160|Zoom
+161|Allgemein
+162|Mausrad
+163|Was Scrollen über einem Bild bewirkt. Strg+Mausrad zoomt immer.
+164|Die anderen Bilder des Ordners unter dem geöffneten zeigen.
+165|Wie lange jedes Bild zu sehen ist.
+166|Vor dem Löschen fragen
+167|Gelöschte Bilder landen in jedem Fall im Papierkorb.
+168|Fenster im Vordergrund halten
+169|Über anderen Fenstern bleiben. Strg+T schaltet um.
+170|Entfernen
+171|Noch keine Ordner. Füge die Ordner hinzu, in denen deine Bilder liegen.
+172|{n} Bilder in der Bibliothek
+173|Ordner erneut durchsuchen
+174|Tastatur
+175|Nach Updates suchen
+176|Suche nach Updates…
+177|Du hast die neueste Version.
+178|Erneut suchen
+179|Version {v} ist verfügbar.
+180|Jetzt aktualisieren
+181|Download-Seite öffnen
+182|Wird heruntergeladen… {n} %
+183|Update wird installiert…
+184|Suche nach Updates fehlgeschlagen. Ist dieser PC online?
+185|Erneut versuchen
+186|Das Update konnte nicht heruntergeladen werden.
+187|Version {v}
+188|Mit Rust gemacht
+189|Ein kleiner, schneller Fotobetrachter für Windows, gebaut mit Rust und Rune.
+190|Themen von OpenCode, MIT-Lizenz, © 2025 opencode
+191|Oberfläche mit Rune, MIT-Lizenz
+192|Bilder werden von Windows dekodiert
+193|Gesetzt in Inter
+194|Gemacht zum Schauen, nicht zum Warten.
+195|voidframe auf GitHub
+196|Letztes Absturzprotokoll öffnen
+197|Windows hat nicht angegeben, wohin Programme gehören.
+198|voidframe installieren in
+199|Installieren in
+200|Einrichtung
+201|voidframe aktualisieren
+202|Aktualisieren
+203|voidframe installieren
+204|Installieren
+205|Ein kleiner, schneller Fotobetrachter.
+206|Desktop-Verknüpfung
+207|voidframe zusätzlich zum Startmenü auf den Desktop legen.
+208|Bilder mit voidframe öffnen
+209|voidframe zu „Öffnen mit“ für JPEG, PNG, WebP, HEIF, RAW und andere Bilder hinzufügen.
+210|Wird nur für dich installiert. Keine Administratorrechte nötig.
+211|voidframe entfernen?
+212|Das entfernt voidframe, seine Verknüpfungen und seinen Eintrag in „Öffnen mit“. Deine Bilder bleiben, wo sie sind.
+213|Auch meine Einstellungen löschen
+214|Dein Design, Bibliotheksordner, Favoriten und zuletzt geöffnete Bilder.
+215|Behalten
+216|voidframe wird entfernt…
+217|voidframe wird aktualisiert…
+218|voidframe wird installiert…
+219|Das dauert nur ein paar Sekunden.
+220|voidframe ist bereit
+221|Du findest es im Startmenü – oder öffne es jetzt.
+222|voidframe öffnen
+223|voidframe wurde entfernt
+224|Danke fürs Ausprobieren.
+225|voidframe konnte nicht entfernt werden
+226|Die Einrichtung konnte nicht abgeschlossen werden
+227|voidframe wird geschlossen…
+228|voidframe wird zum Startmenü hinzugefügt…
+229|voidframe wird kopiert…
+230|voidframe ist noch geöffnet. Schließe es und versuche es erneut.
+231|Windows hat das Entfernen von voidframe verhindert. Schließe voidframe und versuche es erneut.
+232|Vorheriges / nächstes Bild
+233|Erstes / letztes Bild
+234|Vergrößern / verkleinern
+235|An Fenster anpassen
+236|Originalgröße
+237|Anpassen oder Originalgröße
+238|Änderungen speichern
+239|Diashow anhalten
+240|Bilder öffnen
+241|System
+242|Hell
+243|Dunkel

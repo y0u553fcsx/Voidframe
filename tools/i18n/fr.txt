@@ -14,217 +14,230 @@
 14|Cette image ne peut être enregistrée que comme copie.
 15|Impossible d'enregistrer l'image : {why}
 16|{name} enregistré
-17|Copiée
-18|Impossible de copier l'image
-19|Windows n'a pas pu supprimer l'image.
-20|Placée dans la Corbeille
-21|Définie comme arrière-plan du bureau
-22|Windows n'a pas pu utiliser cette image comme arrière-plan.
-23|Toujours au premier plan
-24|N’est plus au premier plan
-25|Ce dossier n’est pas disponible
-26|Surveillance de {name}
-27|voidframe enregistre les images JPEG, PNG, BMP et TIFF.
-28|Images
-29|Tous les fichiers
-30|Ouvrir une image
-31|Le sélecteur de fichiers n'a pas pu s'ouvrir. Déposez plutôt une image ici.
-32|Ouvrir un dossier
-33|Ajouter un dossier à la bibliothèque
-34|Enregistrer une copie
-35|voidframe s’est fermé de façon inattendue la dernière fois. Réglages › À propos contient le rapport.
-36|Enregistrement encore en cours…
-37|RAW
-38|Ouvrir {name}
-39|Récents
-40|Ctrl
-41|Rien à afficher
-42|Ouvrez une image pour commencer
-43|Déposez des fichiers ou un dossier n’importe où dans la fenêtre, ou choisissez-les sur votre ordinateur.
-44|Ajoutez un dossier à votre bibliothèque
-45|Déposez pour ajouter
-46|Les dossiers rejoignent la bibliothèque. Les images s'ouvrent.
-47|Déposez pour ouvrir
-48|Déposez des images, ou un dossier à parcourir.
-49|Supprimer cette image ?
-50|{name} ira dans la Corbeille.
-51|Supprimer
-52|Fermer sans enregistrer ?
-53|Une image a des modifications non enregistrées.
-54|{n} images ont des modifications non enregistrées.
-55|Fermer
-56|Annuler
-57|Réglages
-58|Accueil
-59|Ouverture de l'image
-60|Ouverture…
-61|Image précédente
-62|Image suivante
-63|Elle a été déplacée, renommée ou supprimée.
-64|Windows ouvre ce type avec « {name} » du Microsoft Store.
-65|Le fichier est endommagé ou d'un type que Windows ne peut pas ouvrir ({code}).
-66|Impossible d'ouvrir cette image
-67|Ouvrir le Microsoft Store
-68|Modifications non enregistrées
-69|Enregistrement…
-70|Abandonner
-71|Enregistrer
-72|Pellicule
-73|Retirer des favoris
-74|Ajouter aux favoris
-75|Détails
-76|Zoom arrière
-77|Taille réelle ou ajuster à la fenêtre
-78|Zoom avant
-79|Pivoter à droite
-80|Modifier
-81|Suppr
-82|Plus
-83|Quitter le plein écran
-84|Plein écran
-85|Pivoter à gauche
-86|Retourner horizontalement
-87|Retourner verticalement
-88|Copier
-89|Enregistrer une copie…
-90|Afficher dans le dossier
-91|Définir comme arrière-plan
-92|Diaporama
-93|Fichier
-94|Dossier
-95|Type
-96|Dimensions
-97|Images
-98|Taille
-99|Modifiée
-100|Prise le
-101|Appareil
-102|Objectif
-103|Exposition
-104|Luminosité
-105|Contraste
-106|Couleur
-107|Chaleur
-108|Rogner
-109|Forme
-110|Régler
-111|Réinitialiser
-112|Rechercher dans la bibliothèque
-113|Rechercher
-114|Trier par
-115|1 image
-116|{n} images
-117|Favoris uniquement
-118|Dossiers surveillés
-119|Retour à l'image
-120|Échap
-121|Ne plus surveiller ce dossier
-122|Ne plus surveiller
-123|Ajouter un dossier…
-124|Analyser à nouveau
-125|Ajouter un dossier
-126|Créez votre bibliothèque
-127|Ajoutez les dossiers où vous gardez vos images. voidframe y retrouve toutes les images à chaque démarrage.
-128|Recherche d'images…
-129|Aucune image trouvée
-130|Ces dossiers ne contiennent aucune image que voidframe puisse ouvrir. Ajoutez un autre dossier ou relancez l'analyse.
-131|Aucun résultat
-132|Rien dans la bibliothèque ne correspond à « {query} ».
-133|Pas encore de favoris
-134|Appuyez sur L en regardant une image pour l'ajouter.
-135|Choisissez le thème de couleurs, clair ou sombre
-136|La visionneuse par défaut, la molette, la pellicule, le diaporama et la suppression
-137|Les dossiers où voidframe cherche des images
-138|Tous les raccourcis clavier
-139|Version et crédits
-140|Sections des réglages
-141|Aucun réglage ne correspond
-142|Retour à l’app
-143|Rechercher dans les réglages
-144|Comme Windows
-145|Langue
-146|Jeu de couleurs
-147|Mode
-148|Suivre Windows, ou toujours utiliser la version claire ou sombre du thème.
-149|Thème
-150|{name} · {n} thèmes d’OpenCode, chacun en version claire et sombre
-151|Vos images s'ouvrent avec voidframe.
-152|Modifier…
-153|Ouvre les Applications par défaut de Windows, où vous le choisissez.
-154|Définir par défaut
-155|Visionneuse de photos par défaut
-156|Faire de voidframe votre visionneuse par défaut
-157|Impossible d'ouvrir les applications par défaut de Windows.
-158|Zoom
-159|Général
-160|Molette de la souris
-161|Ce que fait la molette sur une image. Ctrl+molette zoome toujours.
-162|Afficher les autres images du dossier sous l'image ouverte.
-163|Durée d'affichage de chaque image.
-164|Demander avant de supprimer
-165|Dans tous les cas, les images supprimées vont dans la Corbeille.
-166|Garder la fenêtre au premier plan
-167|Rester au-dessus des autres fenêtres. Ctrl+T pour basculer.
-168|Retirer
-169|Pas encore de dossiers. Ajoutez ceux où vous gardez vos images.
-170|{n} images dans la bibliothèque
-171|Analyser à nouveau les dossiers
-172|Clavier
-173|Version {v}
-174|Fait avec Rust
-175|Une petite visionneuse de photos rapide pour Windows, créée avec Rust et Rune.
-176|Thèmes d’OpenCode, licence MIT, © 2025 opencode
-177|Interface par Rune, licence MIT
-178|Images décodées par Windows
-179|Composé en Inter
-180|Fait pour regarder, pas pour attendre.
-181|voidframe sur GitHub
-182|Ouvrir le dernier rapport de plantage
-183|Windows n'a pas indiqué où vont les programmes.
-184|Installer voidframe dans
-185|Installer dans
-186|Installation
-187|Mettre à jour voidframe
-188|Mettre à jour
-189|Installer voidframe
-190|Installer
-191|Une petite visionneuse de photos rapide.
-192|Raccourci sur le bureau
-193|Place voidframe sur le bureau en plus du menu Démarrer.
-194|Ouvrir les images avec voidframe
-195|Ajouter voidframe à « Ouvrir avec » pour les images JPEG, PNG, WebP, HEIF, RAW et autres.
-196|S'installe pour vous seul. Aucun droit d'administrateur requis.
-197|Supprimer voidframe ?
-198|Cela supprime voidframe, ses raccourcis et sa place dans « Ouvrir avec ». Vos images restent où elles sont.
-199|Supprimer aussi mes réglages
-200|Votre thème, les dossiers de la bibliothèque, vos favoris et images récentes.
-201|Le garder
-202|Suppression de voidframe…
-203|Mise à jour de voidframe…
-204|Installation de voidframe…
-205|Cela prend quelques secondes.
-206|voidframe est prêt
-207|Retrouvez-le dans le menu Démarrer, ou ouvrez-le maintenant.
-208|Ouvrir voidframe
-209|voidframe a été supprimé
-210|Merci de l'avoir essayé.
-211|voidframe n'a pas pu être supprimé
-212|L'installation n'a pas pu aboutir
-213|Réessayer
-214|Fermeture de voidframe…
-215|Ajout de voidframe au menu Démarrer…
-216|Copie de voidframe…
-217|voidframe est encore ouvert. Fermez-le et réessayez.
-218|Windows n'a pas permis de supprimer voidframe. Fermez voidframe et réessayez.
-219|Image précédente / suivante
-220|Première / dernière image
-221|Zoom avant / arrière
-222|Ajuster à la fenêtre
-223|Taille réelle
-224|Ajuster ou taille réelle
-225|Enregistrer les modifications
-226|Mettre le diaporama en pause
-227|Ouvrir des images
-228|Système
-229|Clair
-230|Sombre
+17|Enregistrez ou annulez d'abord vos modifications.
+18|Impossible de lancer le programme d'installation.
+19|Copiée
+20|Impossible de copier l'image
+21|Windows n'a pas pu supprimer l'image.
+22|Placée dans la Corbeille
+23|Définie comme arrière-plan du bureau
+24|Windows n'a pas pu utiliser cette image comme arrière-plan.
+25|Toujours au premier plan
+26|N’est plus au premier plan
+27|Ce dossier n’est pas disponible
+28|Surveillance de {name}
+29|voidframe enregistre les images JPEG, PNG, BMP et TIFF.
+30|Images
+31|Tous les fichiers
+32|Ouvrir une image
+33|Le sélecteur de fichiers n'a pas pu s'ouvrir. Déposez plutôt une image ici.
+34|Ouvrir un dossier
+35|Ajouter un dossier à la bibliothèque
+36|Enregistrer une copie
+37|voidframe s’est fermé de façon inattendue la dernière fois. Réglages › À propos contient le rapport.
+38|Enregistrement encore en cours…
+39|RAW
+40|Ouvrir {name}
+41|Récents
+42|Ctrl
+43|Rien à afficher
+44|Ouvrez une image pour commencer
+45|Déposez des fichiers ou un dossier n’importe où dans la fenêtre, ou choisissez-les sur votre ordinateur.
+46|Ajoutez un dossier à votre bibliothèque
+47|Déposez pour ajouter
+48|Les dossiers rejoignent la bibliothèque. Les images s'ouvrent.
+49|Déposez pour ouvrir
+50|Déposez des images, ou un dossier à parcourir.
+51|Supprimer cette image ?
+52|{name} ira dans la Corbeille.
+53|Supprimer
+54|Fermer sans enregistrer ?
+55|Une image a des modifications non enregistrées.
+56|{n} images ont des modifications non enregistrées.
+57|Fermer
+58|Annuler
+59|Réglages
+60|Accueil
+61|Ouverture de l'image
+62|Ouverture…
+63|Image précédente
+64|Image suivante
+65|Elle a été déplacée, renommée ou supprimée.
+66|Windows ouvre ce type avec « {name} » du Microsoft Store.
+67|Le fichier est endommagé ou d'un type que Windows ne peut pas ouvrir ({code}).
+68|Impossible d'ouvrir cette image
+69|Ouvrir le Microsoft Store
+70|Modifications non enregistrées
+71|Enregistrement…
+72|Abandonner
+73|Enregistrer
+74|Pellicule
+75|Retirer des favoris
+76|Ajouter aux favoris
+77|Détails
+78|Zoom arrière
+79|Taille réelle ou ajuster à la fenêtre
+80|Zoom avant
+81|Pivoter à droite
+82|Modifier
+83|Suppr
+84|Plus
+85|Quitter le plein écran
+86|Plein écran
+87|Pivoter à gauche
+88|Retourner horizontalement
+89|Retourner verticalement
+90|Copier
+91|Enregistrer une copie…
+92|Afficher dans le dossier
+93|Définir comme arrière-plan
+94|Diaporama
+95|Fichier
+96|Dossier
+97|Type
+98|Dimensions
+99|Images
+100|Taille
+101|Modifiée
+102|Prise le
+103|Appareil
+104|Objectif
+105|Exposition
+106|Luminosité
+107|Contraste
+108|Couleur
+109|Chaleur
+110|Rogner
+111|Forme
+112|Régler
+113|Réinitialiser
+114|Rechercher dans la bibliothèque
+115|Rechercher
+116|Trier par
+117|1 image
+118|{n} images
+119|Favoris uniquement
+120|Dossiers surveillés
+121|Retour à l'image
+122|Échap
+123|Ne plus surveiller ce dossier
+124|Ne plus surveiller
+125|Ajouter un dossier…
+126|Analyser à nouveau
+127|Ajouter un dossier
+128|Créez votre bibliothèque
+129|Ajoutez les dossiers où vous gardez vos images. voidframe y retrouve toutes les images à chaque démarrage.
+130|Recherche d'images…
+131|Aucune image trouvée
+132|Ces dossiers ne contiennent aucune image que voidframe puisse ouvrir. Ajoutez un autre dossier ou relancez l'analyse.
+133|Aucun résultat
+134|Rien dans la bibliothèque ne correspond à « {query} ».
+135|Pas encore de favoris
+136|Appuyez sur L en regardant une image pour l'ajouter.
+137|Choisissez le thème de couleurs, clair ou sombre
+138|La visionneuse par défaut, la molette, la pellicule, le diaporama et la suppression
+139|Les dossiers où voidframe cherche des images
+140|Tous les raccourcis clavier
+141|Version, mises à jour et crédits
+142|Sections des réglages
+143|Aucun réglage ne correspond
+144|Retour à l’app
+145|Rechercher dans les réglages
+146|Comme Windows
+147|Langue
+148|Jeu de couleurs
+149|Mode
+150|Suivre Windows, ou toujours utiliser la version claire ou sombre du thème.
+151|Thème
+152|{name} · {n} thèmes d’OpenCode, chacun en version claire et sombre
+153|Vos images s'ouvrent avec voidframe.
+154|Modifier…
+155|Ouvre les Applications par défaut de Windows, où vous le choisissez.
+156|Définir par défaut
+157|Visionneuse de photos par défaut
+158|Faire de voidframe votre visionneuse par défaut
+159|Impossible d'ouvrir les applications par défaut de Windows.
+160|Zoom
+161|Général
+162|Molette de la souris
+163|Ce que fait la molette sur une image. Ctrl+molette zoome toujours.
+164|Afficher les autres images du dossier sous l'image ouverte.
+165|Durée d'affichage de chaque image.
+166|Demander avant de supprimer
+167|Dans tous les cas, les images supprimées vont dans la Corbeille.
+168|Garder la fenêtre au premier plan
+169|Rester au-dessus des autres fenêtres. Ctrl+T pour basculer.
+170|Retirer
+171|Pas encore de dossiers. Ajoutez ceux où vous gardez vos images.
+172|{n} images dans la bibliothèque
+173|Analyser à nouveau les dossiers
+174|Clavier
+175|Rechercher des mises à jour
+176|Recherche de mises à jour…
+177|Vous avez la dernière version.
+178|Vérifier à nouveau
+179|La version {v} est disponible.
+180|Mettre à jour
+181|Ouvrir la page de téléchargement
+182|Téléchargement… {n} %
+183|Installation de la mise à jour…
+184|Impossible de rechercher des mises à jour. Ce PC est-il connecté à Internet ?
+185|Réessayer
+186|Impossible de télécharger la mise à jour.
+187|Version {v}
+188|Fait avec Rust
+189|Une petite visionneuse de photos rapide pour Windows, créée avec Rust et Rune.
+190|Thèmes d’OpenCode, licence MIT, © 2025 opencode
+191|Interface par Rune, licence MIT
+192|Images décodées par Windows
+193|Composé en Inter
+194|Fait pour regarder, pas pour attendre.
+195|voidframe sur GitHub
+196|Ouvrir le dernier rapport de plantage
+197|Windows n'a pas indiqué où vont les programmes.
+198|Installer voidframe dans
+199|Installer dans
+200|Installation
+201|Mettre à jour voidframe
+202|Mettre à jour
+203|Installer voidframe
+204|Installer
+205|Une petite visionneuse de photos rapide.
+206|Raccourci sur le bureau
+207|Place voidframe sur le bureau en plus du menu Démarrer.
+208|Ouvrir les images avec voidframe
+209|Ajouter voidframe à « Ouvrir avec » pour les images JPEG, PNG, WebP, HEIF, RAW et autres.
+210|S'installe pour vous seul. Aucun droit d'administrateur requis.
+211|Supprimer voidframe ?
+212|Cela supprime voidframe, ses raccourcis et sa place dans « Ouvrir avec ». Vos images restent où elles sont.
+213|Supprimer aussi mes réglages
+214|Votre thème, les dossiers de la bibliothèque, vos favoris et images récentes.
+215|Le garder
+216|Suppression de voidframe…
+217|Mise à jour de voidframe…
+218|Installation de voidframe…
+219|Cela prend quelques secondes.
+220|voidframe est prêt
+221|Retrouvez-le dans le menu Démarrer, ou ouvrez-le maintenant.
+222|Ouvrir voidframe
+223|voidframe a été supprimé
+224|Merci de l'avoir essayé.
+225|voidframe n'a pas pu être supprimé
+226|L'installation n'a pas pu aboutir
+227|Fermeture de voidframe…
+228|Ajout de voidframe au menu Démarrer…
+229|Copie de voidframe…
+230|voidframe est encore ouvert. Fermez-le et réessayez.
+231|Windows n'a pas permis de supprimer voidframe. Fermez voidframe et réessayez.
+232|Image précédente / suivante
+233|Première / dernière image
+234|Zoom avant / arrière
+235|Ajuster à la fenêtre
+236|Taille réelle
+237|Ajuster ou taille réelle
+238|Enregistrer les modifications
+239|Mettre le diaporama en pause
+240|Ouvrir des images
+241|Système
+242|Clair
+243|Sombre

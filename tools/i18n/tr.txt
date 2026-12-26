@@ -14,217 +14,230 @@
 14|Bu resim yalnızca kopya olarak kaydedilebilir.
 15|Resim kaydedilemedi: {why}
 16|{name} kaydedildi
-17|Kopyalandı
-18|Resim kopyalanamadı
-19|Windows resmi silemedi.
-20|Geri Dönüşüm Kutusu'na taşındı
-21|Masaüstü arka planı yapıldı
-22|Windows bu resmi arka plan olarak kullanamadı.
-23|Her zaman üstte
-24|Artık üstte değil
-25|O klasör kullanılamıyor
-26|{name} izleniyor
-27|voidframe JPEG, PNG, BMP ve TIFF resimleri kaydeder.
-28|Resimler
-29|Tüm dosyalar
-30|Resim aç
-31|Dosya seçici açılamadı. Bunun yerine buraya bir resim bırakın.
-32|Klasör aç
-33|Kitaplığa klasör ekle
-34|Kopyasını kaydet
-35|voidframe geçen sefer beklenmedik şekilde kapandı. Çökme kaydı Ayarlar › Hakkında'da.
-36|Hâlâ kaydediliyor…
-37|RAW
-38|{name} aç
-39|Son açılanlar
-40|Ctrl
-41|Gösterilecek bir şey yok
-42|Başlamak için bir resim açın
-43|Dosyaları ya da bir klasörü pencerenin herhangi bir yerine bırak veya bilgisayarından seç.
-44|Kitaplığına bir klasör ekle
-45|Eklemek için bırakın
-46|Klasörler kitaplığa eklenir. Resimler açılır.
-47|Açmak için bırakın
-48|Resimleri veya göz atılacak bir klasörü bırakın.
-49|Bu resim silinsin mi?
-50|{name} Geri Dönüşüm Kutusu'na taşınır.
-51|Sil
-52|Kaydetmeden kapatılsın mı?
-53|Bir resimde kaydedilmemiş değişiklikler var.
-54|{n} resimde kaydedilmemiş değişiklikler var.
-55|Kapat
-56|İptal
-57|Ayarlar
-58|Ana sayfa
-59|Resim açılıyor
-60|Açılıyor…
-61|Önceki resim
-62|Sonraki resim
-63|Taşınmış, yeniden adlandırılmış veya silinmiş.
-64|Windows bu türü Microsoft Store'daki “{name}” ile açar.
-65|Dosya bozuk veya Windows'un açamadığı bir tür ({code}).
-66|Bu resim açılamıyor
-67|Microsoft Store'u aç
-68|Kaydedilmemiş değişiklikler
-69|Kaydediliyor…
-70|Vazgeç
-71|Kaydet
-72|Film şeridi
-73|Favorilerden çıkar
-74|Favorilere ekle
-75|Ayrıntılar
-76|Uzaklaştır
-77|Gerçek boyut veya pencereye sığdır
-78|Yakınlaştır
-79|Sağa döndür
-80|Düzenle
-81|Del
-82|Diğer
-83|Tam ekrandan çık
-84|Tam ekran
-85|Sola döndür
-86|Yatay çevir
-87|Dikey çevir
-88|Kopyala
-89|Kopyasını kaydet…
-90|Klasörde göster
-91|Arka plan yap
-92|Slayt gösterisi
-93|Dosya
-94|Klasör
-95|Tür
-96|Boyutlar
-97|Kareler
-98|Boyut
-99|Değiştirilme
-100|Çekilme
-101|Kamera
-102|Lens
-103|Pozlama
-104|Parlaklık
-105|Kontrast
-106|Renk
-107|Sıcaklık
-108|Kırp
-109|Şekil
-110|Ayarla
-111|Sıfırla
-112|Kitaplıkta ara
-113|Ara
-114|Sırala
-115|1 resim
-116|{n} resim
-117|Yalnızca favoriler
-118|İzlenen klasörler
-119|Resme dön
-120|Esc
-121|Bu klasörü izlemeyi bırak
-122|İzlemeyi bırak
-123|Klasör ekle…
-124|Yeniden tara
-125|Klasör ekle
-126|Kitaplığını oluştur
-127|Resimlerinizi tuttuğunuz klasörleri ekleyin. voidframe her açılışta içlerindeki tüm resimleri bulur.
-128|Resimler aranıyor…
-129|Resim bulunamadı
-130|Bu klasörlerde voidframe'in açabileceği resim yok. Başka bir klasör ekleyin veya yeniden tarayın.
-131|Eşleşme yok
-132|Kitaplıkta “{query}” ile eşleşen bir şey yok.
-133|Henüz favori yok
-134|Eklemek için bir resme bakarken L tuşuna basın.
-135|Renk temasını ve açık mı koyu mu olacağını seç
-136|Varsayılan görüntüleyici, fare tekerleği, film şeridi, slayt gösterisi ve silme
-137|voidframe'in resim aradığı klasörler
-138|Tüm klavye kısayolları
-139|Sürüm ve emeği geçenler
-140|Ayar bölümleri
-141|Eşleşen ayar yok
-142|Uygulamaya dön
-143|Ayarlarda ara
-144|Windows ile aynı
-145|Dil
-146|Renk düzeni
-147|Mod
-148|Windows'u izle ya da temanın her zaman açık veya koyu sürümünü kullan.
-149|Tema
-150|{name} · OpenCode'dan {n} tema, her birinin açık ve koyu sürümü var
-151|Resimlerin voidframe ile açılıyor.
-152|Değiştir…
-153|Windows'un Varsayılan uygulamalar sayfasını açar, orada seçersin.
-154|Varsayılan yap
-155|Varsayılan fotoğraf görüntüleyici
-156|voidframe'i varsayılan fotoğraf görüntüleyiciniz yapın
-157|Windows varsayılan uygulamaları açılamadı.
-158|Yakınlaştırma
-159|Genel
-160|Fare tekerleği
-161|Resim üzerinde kaydırmanın ne yaptığı. Ctrl+tekerlek her zaman yakınlaştırır.
-162|Klasördeki diğer resimleri açık olanın altında göster.
-163|Her resmin ne kadar kalacağı.
-164|Silmeden önce sor
-165|Silinen resimler her durumda Geri Dönüşüm Kutusu'na gider.
-166|Pencereyi üstte tut
-167|Diğer pencerelerin üstünde kalır. Ctrl+T ile değişir.
-168|Kaldır
-169|Henüz klasör yok. Resimlerinizi tuttuğunuz klasörleri ekleyin.
-170|Kitaplıkta {n} resim
-171|Klasörleri yeniden tara
-172|Klavye
-173|Sürüm {v}
-174|Rust ile yapıldı
-175|Rust ve Rune ile yapılmış, Windows için küçük ve hızlı bir fotoğraf görüntüleyici.
-176|Temalar OpenCode'dan, MIT Lisansı, © 2025 opencode
-177|Arayüz Rune ile, MIT Lisansı
-178|Resimleri Windows çözer
-179|Yazı tipi Inter
-180|Beklemek için değil, bakmak için.
-181|GitHub'da voidframe
-182|Son çökme kaydını aç
-183|Windows programların nereye kurulacağını bildirmedi.
-184|voidframe'in yükleneceği yer
-185|Yükleme konumu
-186|Kurulum
-187|voidframe'i güncelle
-188|Güncelle
-189|voidframe'i yükle
-190|Yükle
-191|Küçük ve hızlı bir fotoğraf görüntüleyici.
-192|Masaüstü kısayolu
-193|voidframe'i Başlat menüsünün yanı sıra masaüstüne de koyar.
-194|Resimleri voidframe ile aç
-195|JPEG, PNG, WebP, HEIF, RAW ve diğer resimler için voidframe'i Birlikte aç'a ekler.
-196|Yalnızca senin için yüklenir. Yönetici izni gerekmez.
-197|voidframe kaldırılsın mı?
-198|Bu, voidframe'i, kısayollarını ve Birlikte aç'taki yerini kaldırır. Resimleriniz oldukları yerde kalır.
-199|Ayarlarımı da sil
-200|Temanız, kitaplık klasörleriniz, favorileriniz ve son resimleriniz.
-201|Kalsın
-202|voidframe kaldırılıyor…
-203|voidframe güncelleniyor…
-204|voidframe yükleniyor…
-205|Birkaç saniye sürer.
-206|voidframe hazır
-207|Başlat menüsünde bulabilir ya da şimdi açabilirsin.
-208|voidframe'i aç
-209|voidframe kaldırıldı
-210|Denediğiniz için teşekkürler.
-211|voidframe kaldırılamadı
-212|Kurulum tamamlanamadı
-213|Tekrar dene
-214|voidframe kapatılıyor…
-215|voidframe Başlat menüsüne ekleniyor…
-216|voidframe kopyalanıyor…
-217|voidframe hâlâ açık. Kapatıp tekrar dene.
-218|Windows voidframe'in kaldırılmasına izin vermedi. voidframe'i kapatıp tekrar dene.
-219|Önceki / sonraki resim
-220|İlk / son resim
-221|Yakınlaştır / uzaklaştır
-222|Pencereye sığdır
-223|Gerçek boyut
-224|Sığdır veya gerçek boyut
-225|Değişiklikleri kaydet
-226|Slayt gösterisini duraklat
-227|Resim aç
-228|Sistem
-229|Açık
-230|Koyu
+17|Önce değişikliklerini kaydet veya at.
+18|Yükleyici başlatılamadı.
+19|Kopyalandı
+20|Resim kopyalanamadı
+21|Windows resmi silemedi.
+22|Geri Dönüşüm Kutusu'na taşındı
+23|Masaüstü arka planı yapıldı
+24|Windows bu resmi arka plan olarak kullanamadı.
+25|Her zaman üstte
+26|Artık üstte değil
+27|O klasör kullanılamıyor
+28|{name} izleniyor
+29|voidframe JPEG, PNG, BMP ve TIFF resimleri kaydeder.
+30|Resimler
+31|Tüm dosyalar
+32|Resim aç
+33|Dosya seçici açılamadı. Bunun yerine buraya bir resim bırakın.
+34|Klasör aç
+35|Kitaplığa klasör ekle
+36|Kopyasını kaydet
+37|voidframe geçen sefer beklenmedik şekilde kapandı. Çökme kaydı Ayarlar › Hakkında'da.
+38|Hâlâ kaydediliyor…
+39|RAW
+40|{name} aç
+41|Son açılanlar
+42|Ctrl
+43|Gösterilecek bir şey yok
+44|Başlamak için bir resim açın
+45|Dosyaları ya da bir klasörü pencerenin herhangi bir yerine bırak veya bilgisayarından seç.
+46|Kitaplığına bir klasör ekle
+47|Eklemek için bırakın
+48|Klasörler kitaplığa eklenir. Resimler açılır.
+49|Açmak için bırakın
+50|Resimleri veya göz atılacak bir klasörü bırakın.
+51|Bu resim silinsin mi?
+52|{name} Geri Dönüşüm Kutusu'na taşınır.
+53|Sil
+54|Kaydetmeden kapatılsın mı?
+55|Bir resimde kaydedilmemiş değişiklikler var.
+56|{n} resimde kaydedilmemiş değişiklikler var.
+57|Kapat
+58|İptal
+59|Ayarlar
+60|Ana sayfa
+61|Resim açılıyor
+62|Açılıyor…
+63|Önceki resim
+64|Sonraki resim
+65|Taşınmış, yeniden adlandırılmış veya silinmiş.
+66|Windows bu türü Microsoft Store'daki “{name}” ile açar.
+67|Dosya bozuk veya Windows'un açamadığı bir tür ({code}).
+68|Bu resim açılamıyor
+69|Microsoft Store'u aç
+70|Kaydedilmemiş değişiklikler
+71|Kaydediliyor…
+72|Vazgeç
+73|Kaydet
+74|Film şeridi
+75|Favorilerden çıkar
+76|Favorilere ekle
+77|Ayrıntılar
+78|Uzaklaştır
+79|Gerçek boyut veya pencereye sığdır
+80|Yakınlaştır
+81|Sağa döndür
+82|Düzenle
+83|Del
+84|Diğer
+85|Tam ekrandan çık
+86|Tam ekran
+87|Sola döndür
+88|Yatay çevir
+89|Dikey çevir
+90|Kopyala
+91|Kopyasını kaydet…
+92|Klasörde göster
+93|Arka plan yap
+94|Slayt gösterisi
+95|Dosya
+96|Klasör
+97|Tür
+98|Boyutlar
+99|Kareler
+100|Boyut
+101|Değiştirilme
+102|Çekilme
+103|Kamera
+104|Lens
+105|Pozlama
+106|Parlaklık
+107|Kontrast
+108|Renk
+109|Sıcaklık
+110|Kırp
+111|Şekil
+112|Ayarla
+113|Sıfırla
+114|Kitaplıkta ara
+115|Ara
+116|Sırala
+117|1 resim
+118|{n} resim
+119|Yalnızca favoriler
+120|İzlenen klasörler
+121|Resme dön
+122|Esc
+123|Bu klasörü izlemeyi bırak
+124|İzlemeyi bırak
+125|Klasör ekle…
+126|Yeniden tara
+127|Klasör ekle
+128|Kitaplığını oluştur
+129|Resimlerinizi tuttuğunuz klasörleri ekleyin. voidframe her açılışta içlerindeki tüm resimleri bulur.
+130|Resimler aranıyor…
+131|Resim bulunamadı
+132|Bu klasörlerde voidframe'in açabileceği resim yok. Başka bir klasör ekleyin veya yeniden tarayın.
+133|Eşleşme yok
+134|Kitaplıkta “{query}” ile eşleşen bir şey yok.
+135|Henüz favori yok
+136|Eklemek için bir resme bakarken L tuşuna basın.
+137|Renk temasını ve açık mı koyu mu olacağını seç
+138|Varsayılan görüntüleyici, fare tekerleği, film şeridi, slayt gösterisi ve silme
+139|voidframe'in resim aradığı klasörler
+140|Tüm klavye kısayolları
+141|Sürüm, güncellemeler ve katkıda bulunanlar
+142|Ayar bölümleri
+143|Eşleşen ayar yok
+144|Uygulamaya dön
+145|Ayarlarda ara
+146|Windows ile aynı
+147|Dil
+148|Renk düzeni
+149|Mod
+150|Windows'u izle ya da temanın her zaman açık veya koyu sürümünü kullan.
+151|Tema
+152|{name} · OpenCode'dan {n} tema, her birinin açık ve koyu sürümü var
+153|Resimlerin voidframe ile açılıyor.
+154|Değiştir…
+155|Windows'un Varsayılan uygulamalar sayfasını açar, orada seçersin.
+156|Varsayılan yap
+157|Varsayılan fotoğraf görüntüleyici
+158|voidframe'i varsayılan fotoğraf görüntüleyiciniz yapın
+159|Windows varsayılan uygulamaları açılamadı.
+160|Yakınlaştırma
+161|Genel
+162|Fare tekerleği
+163|Resim üzerinde kaydırmanın ne yaptığı. Ctrl+tekerlek her zaman yakınlaştırır.
+164|Klasördeki diğer resimleri açık olanın altında göster.
+165|Her resmin ne kadar kalacağı.
+166|Silmeden önce sor
+167|Silinen resimler her durumda Geri Dönüşüm Kutusu'na gider.
+168|Pencereyi üstte tut
+169|Diğer pencerelerin üstünde kalır. Ctrl+T ile değişir.
+170|Kaldır
+171|Henüz klasör yok. Resimlerinizi tuttuğunuz klasörleri ekleyin.
+172|Kitaplıkta {n} resim
+173|Klasörleri yeniden tara
+174|Klavye
+175|Güncellemeleri denetle
+176|Güncellemeler denetleniyor…
+177|En son sürümü kullanıyorsun.
+178|Yeniden denetle
+179|{v} sürümü kullanılabilir.
+180|Şimdi güncelle
+181|İndirme sayfasını aç
+182|İndiriliyor… %{n}
+183|Güncelleme yükleniyor…
+184|Güncellemeler denetlenemedi. Bu bilgisayar çevrimiçi mi?
+185|Yeniden dene
+186|Güncelleme indirilemedi.
+187|Sürüm {v}
+188|Rust ile yapıldı
+189|Rust ve Rune ile yapılmış, Windows için küçük ve hızlı bir fotoğraf görüntüleyici.
+190|Temalar OpenCode'dan, MIT Lisansı, © 2025 opencode
+191|Arayüz Rune ile, MIT Lisansı
+192|Resimleri Windows çözer
+193|Yazı tipi Inter
+194|Beklemek için değil, bakmak için.
+195|GitHub'da voidframe
+196|Son çökme kaydını aç
+197|Windows programların nereye kurulacağını bildirmedi.
+198|voidframe'in yükleneceği yer
+199|Yükleme konumu
+200|Kurulum
+201|voidframe'i güncelle
+202|Güncelle
+203|voidframe'i yükle
+204|Yükle
+205|Küçük ve hızlı bir fotoğraf görüntüleyici.
+206|Masaüstü kısayolu
+207|voidframe'i Başlat menüsünün yanı sıra masaüstüne de koyar.
+208|Resimleri voidframe ile aç
+209|JPEG, PNG, WebP, HEIF, RAW ve diğer resimler için voidframe'i Birlikte aç'a ekler.
+210|Yalnızca senin için yüklenir. Yönetici izni gerekmez.
+211|voidframe kaldırılsın mı?
+212|Bu, voidframe'i, kısayollarını ve Birlikte aç'taki yerini kaldırır. Resimleriniz oldukları yerde kalır.
+213|Ayarlarımı da sil
+214|Temanız, kitaplık klasörleriniz, favorileriniz ve son resimleriniz.
+215|Kalsın
+216|voidframe kaldırılıyor…
+217|voidframe güncelleniyor…
+218|voidframe yükleniyor…
+219|Birkaç saniye sürer.
+220|voidframe hazır
+221|Başlat menüsünde bulabilir ya da şimdi açabilirsin.
+222|voidframe'i aç
+223|voidframe kaldırıldı
+224|Denediğiniz için teşekkürler.
+225|voidframe kaldırılamadı
+226|Kurulum tamamlanamadı
+227|voidframe kapatılıyor…
+228|voidframe Başlat menüsüne ekleniyor…
+229|voidframe kopyalanıyor…
+230|voidframe hâlâ açık. Kapatıp tekrar dene.
+231|Windows voidframe'in kaldırılmasına izin vermedi. voidframe'i kapatıp tekrar dene.
+232|Önceki / sonraki resim
+233|İlk / son resim
+234|Yakınlaştır / uzaklaştır
+235|Pencereye sığdır
+236|Gerçek boyut
+237|Sığdır veya gerçek boyut
+238|Değişiklikleri kaydet
+239|Slayt gösterisini duraklat
+240|Resim aç
+241|Sistem
+242|Açık
+243|Koyu

@@ -35,7 +35,7 @@ fn tab_about(tab: SettingsTab) -> &'static str {
         }
         SettingsTab::Library => t("The folders voidframe watches for pictures"),
         SettingsTab::Shortcuts => t("Every keyboard shortcut"),
-        SettingsTab::About => t("Version and credits"),
+        SettingsTab::About => t("Version, updates and credits"),
     }
 }
 
@@ -50,7 +50,7 @@ fn tab_words(tab: SettingsTab) -> &'static str {
         }
         SettingsTab::Library => "folders watch scan rescan pictures photos add remove",
         SettingsTab::Shortcuts => "keys keyboard hotkeys",
-        SettingsTab::About => "version license credits opencode rune fonts",
+        SettingsTab::About => "version update upgrade license credits opencode rune fonts",
     }
 }
 
@@ -752,7 +752,47 @@ fn shortcuts() -> El {
     )
 }
 
-fn about() -> El {
+/// The update check: what it found, and the button for the next step.
+fn updates(s: &State) -> El {
+    use crate::update::Stage;
+    let (words, action) = match &s.updates.stage {
+        Stage::Idle => (String::new(), Some(t("Check for updates"))),
+        Stage::Checking => (t("Checking for updates…").into(), None),
+        Stage::Latest => (
+            t("You have the latest version.").into(),
+            Some(t("Check again")),
+        ),
+        Stage::Found(r) => (
+            tf("Version {v} is available.", &[("v", &r.version)]),
+            Some(if crate::update::can_install() {
+                t("Update now")
+            } else {
+                t("Open the download page")
+            }),
+        ),
+        Stage::Downloading(n) => (tf("Downloading… {n}%", &[("n", n)]), None),
+        Stage::Ready(_) => (t("Installing the update…").into(), None),
+        Stage::CheckFailed => (
+            t("Couldn't check for updates. Is this PC online?").into(),
+            Some(t("Try again")),
+        ),
+        Stage::DownloadFailed(_) => (
+            t("Couldn't download the update.").into(),
+            Some(t("Try again")),
+        ),
+    };
+    let mut out = row().key("updates").min_h(24.0).gap(10.0).center();
+    if !words.is_empty() {
+        out = out.child(text(words).font(BODY).color(rgb(TEXT_SOFT)));
+    }
+    if let Some(action) = action {
+        out = out
+            .child(small_button("check-updates", action, action).on_press(State::next_update_step));
+    }
+    out
+}
+
+fn about(s: &State) -> El {
     let line = |words: String, color: Tok| {
         text(words)
             .font(BODY)
@@ -773,6 +813,7 @@ fn about() -> El {
             tf("Version {v}", &[("v", &env!("CARGO_PKG_VERSION"))]),
             TEXT,
         ))
+        .child(updates(s))
         .child(line(t("Made with Rust").into(), TEXT_SOFT))
         .child(
             row()
@@ -844,7 +885,7 @@ pub(super) fn page(s: &State, w: f32, h: f32, dark: bool) -> El {
         SettingsTab::Viewing => viewing(s),
         SettingsTab::Library => library(s),
         SettingsTab::Shortcuts => shortcuts(),
-        SettingsTab::About => about(),
+        SettingsTab::About => about(s),
     };
     let mut header = col().key("settings-header").w_full().gap(4.0).mb(28.0);
     if s.settings_tab != SettingsTab::About {
