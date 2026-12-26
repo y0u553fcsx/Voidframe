@@ -313,7 +313,7 @@ pub(crate) fn hop_out_of(root: &Path) -> bool {
     if !inside {
         return false;
     }
-    let copy = std::env::temp_dir().join(format!("voidframe-uninstall-{}.exe", std::process::id()));
+    let copy = std::env::temp_dir().join(format!("{TEMP_COPY}{}.exe", std::process::id()));
     if std::fs::copy(&me, &copy).is_err() {
         return false;
     }
@@ -324,13 +324,18 @@ pub(crate) fn hop_out_of(root: &Path) -> bool {
         .is_ok()
 }
 
-/// Once this temporary uninstaller exits, deletes it.
+/// What the removal window's temporary copy is called, before its process id.
+const TEMP_COPY: &str = "voidframe-uninstall-";
+
+/// Once this temporary uninstaller exits, deletes it. Does nothing in any other copy.
 pub(crate) fn delete_self_later() {
     let Ok(me) = std::env::current_exe() else {
         return;
     };
-    let temp = std::env::temp_dir();
-    if !me.starts_with(&temp) {
+    let ours = me
+        .file_name()
+        .is_some_and(|n| n.to_string_lossy().starts_with(TEMP_COPY));
+    if !ours || !me.starts_with(std::env::temp_dir()) {
         return;
     }
     use std::os::windows::process::CommandExt;

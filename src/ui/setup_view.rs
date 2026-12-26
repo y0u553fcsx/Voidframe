@@ -40,6 +40,14 @@ pub(crate) struct SetupState {
 }
 
 impl SetupState {
+    /// The window is about to close. The removal window runs from a temporary copy, which goes
+    /// away with it.
+    fn leave(&self) {
+        if self.removing {
+            setup::delete_self_later();
+        }
+    }
+
     pub(crate) fn new(mode: &Mode) -> Self {
         let (removing, root) = match mode {
             Mode::Uninstall(root) => (true, root.clone().or_else(setup::installed)),
@@ -122,11 +130,6 @@ impl SetupState {
                     }
                 }
                 Event::Done(path) => {
-                    // Removed: this temporary copy deletes itself once its window closes,
-                    // however that happens.
-                    if self.removing {
-                        setup::delete_self_later();
-                    }
                     self.phase = Phase::Done(path);
                 }
                 Event::Failed(why) => self.phase = Phase::Failed(why),
@@ -173,8 +176,9 @@ fn on_key(s: &mut SetupState, event: &KeyEvent, tx: &mut Tx) -> bool {
     false
 }
 
-/// Closes the window; a finished removal also deletes this temporary uninstaller.
-fn finish(_: &mut SetupState, tx: &mut Tx) {
+/// Closes the window.
+fn finish(s: &mut SetupState, tx: &mut Tx) {
+    s.leave();
     tx.quit();
 }
 
@@ -245,11 +249,18 @@ pub(crate) fn run(mode: Mode) {
     };
     App::new(spec)
         .color_scheme(ColorScheme::System)
+        // Setup is one still page: drawn without the GPU it shows at once, where preparing the
+        // GPU the first time takes seconds.
+        .cpu_first(rune::CpuFirst::Only)
         .titlebar(rune::Titlebar::new(BAR_H))
         .script_fallback(*b"Arab", "Segoe UI")
         .script_fallback(*b"Hani", "Microsoft YaHei UI, Yu Gothic UI")
         .script_fallback(*b"Hira", "Yu Gothic UI, Meiryo UI")
         .script_fallback(*b"Kana", "Yu Gothic UI, Meiryo UI")
+        .on_close_request(|s: &mut SetupState, _: &mut rune::Tx| {
+            s.leave();
+            rune::CloseResponse::Close
+        })
         .run();
 }
 
@@ -409,11 +420,16 @@ fn hero_icon(done: bool) -> El {
     let mut wrap = el()
         .size(size, size)
         .child(
-            el().size(size * 1.9, size * 1.9)
-                .absolute(-size * 0.45, -size * 0.45)
-                .radius(size)
-                .fill(rgb(AMBER).alpha(0.22))
-                .blur(36.0)
+            // A shadow rather than a blurred layer, which only the GPU can draw.
+            el().size(size, size)
+                .absolute(0.0, 0.0)
+                .radius(size / 2.0)
+                .box_shadow(Shadow {
+                    blur: 90.0,
+                    spread: 26.0,
+                    color: rgb(AMBER).alpha(0.3),
+                    ..Shadow::default()
+                })
                 .a11y_hidden(),
         )
         .child(slot.absolute(0.0, 0.0));
