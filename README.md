@@ -1,82 +1,129 @@
+<div align="center">
+
+<img src="docs/icon.png" width="112" alt="voidframe logo">
+
 # voidframe
 
-<p align="center"><img src="docs/icon.png" width="128" alt="voidframe logo"></p>
+**A small, fast photo viewer for Windows.**
 
-<p align="center">
-  A small, fast photo viewer for Windows, built with Rust and <a href="https://github.com/anomalyco/rune">Rune</a>.<br>
-  <a href="https://github.com/y0u553fcsx/voidframe/releases/latest"><b>Download the latest release</b></a>
-</p>
+[![Release](https://img.shields.io/github/v/release/y0u553fcsx/voidframe?label=release&color=1f5eff)](https://github.com/y0u553fcsx/voidframe/releases/latest)
+[![CI](https://github.com/y0u553fcsx/voidframe/actions/workflows/ci.yml/badge.svg)](https://github.com/y0u553fcsx/voidframe/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-1f5eff)](LICENSE)
+![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-1f5eff)
 
-![voidframe showing a picture](docs/screenshots/viewer.png)
+[**Download**](https://github.com/y0u553fcsx/voidframe/releases/latest) ·
+[Features](#features) ·
+[Formats](#supported-formats) ·
+[Shortcuts](#keyboard-shortcuts) ·
+[Building](#building-from-source)
+
+<img src="docs/screenshots/viewer.png" width="860" alt="voidframe showing a picture with the filmstrip below it">
+
+</div>
+
+## Overview
+
+voidframe opens your pictures quickly and stays out of the way. It covers everyday viewing, light editing and browsing a photo library, in a single executable that makes no network connections. It is written in Rust with the [Rune](https://github.com/anomalyco/rune) UI toolkit, and leaves decoding to the codecs already in Windows.
 
 | | |
 | --- | --- |
-| ![Start page](docs/screenshots/home.png) | ![Library](docs/screenshots/library.png) |
-| ![Cropping a picture](docs/screenshots/edit.png) | ![Settings](docs/screenshots/settings.png) |
-| ![A light theme](docs/screenshots/light.png) | ![Installer](docs/screenshots/setup.png) |
+| Download | 12.3 MB portable, 28.7 MB installer |
+| Window on screen | about 0.12 s |
+| Memory on the start page | about 45 MB |
+| CPU when idle | none |
 
-voidframe is the photo counterpart of [voidreel](https://github.com/m4hmvd/voidreel) and shares its look, themes and languages.
+<sub>Version 0.1.0 on an Intel Core i7-10850H with Windows 11, after the first launch. The first launch takes longer while Windows prepares the graphics shaders. Memory use grows with the size of the picture on screen.</sub>
 
-## Install
+## Features
 
-Download `voidframe-<version>-setup.exe` from [Releases](https://github.com/y0u553fcsx/voidframe/releases/latest) and run it. It installs for your user only, with no admin rights needed. Or take `voidframe-<version>-portable.zip`, unzip it and run `voidframe.exe`. The files aren't code-signed, so Windows SmartScreen may warn the first time: choose **More info → Run anyway**.
+- **Viewing.** Page through a folder with the arrow keys or the filmstrip, zoom at the pointer, pan by dragging, go fullscreen or run a slideshow. Large pictures open as a preview and load at full resolution as you zoom in.
+- **Editing.** Crop freely or to a fixed shape, rotate, flip, and adjust brightness, contrast, color and warmth. Nothing is written until you choose **Save** or **Save a copy**, and rotating a JPEG loses no quality.
+- **Library.** Add the folders where you keep pictures, then search, sort and mark favorites across all of them.
+- **Details.** See the camera, lens, exposure and date a picture was taken.
+- **Everyday actions.** Copy, delete to the Recycle Bin, set as desktop background, show in folder, keep the window on top.
+- **Appearance.** 47 color themes, each in light and dark, and an interface in ten languages: English, Arabic, Chinese, French, German, Japanese, Portuguese, Russian, Spanish and Turkish.
 
-It runs on 64-bit Windows 10 and 11, as one file with nothing else to install.
+## Screenshots
 
-## What it does
+| | |
+| :---: | :---: |
+| ![Library](docs/screenshots/library.png)<br>Library | ![Editor](docs/screenshots/edit.png)<br>Editor |
+| ![Settings](docs/screenshots/settings.png)<br>Settings | ![Light theme](docs/screenshots/light.png)<br>Light theme |
 
-- **Looks through folders.** Open a picture, or drop pictures or a folder on the window, and page through the rest of the folder with the arrow keys or the filmstrip.
-- **Zooms and pans.** The wheel zooms at the pointer, dragging moves the picture, and a double-click switches between fitting the window and actual size. Large pictures open as a preview and load every pixel when you zoom in.
-- **Edits.** Crop (free or to a shape), rotate, flip, and adjust brightness, contrast, color and warmth. Nothing is written until you choose **Save** or **Save a copy**. Turning a JPEG only changes its orientation tag, so it loses no quality.
-- **Keeps a library.** Add the folders where you keep pictures and voidframe shows everything inside them as a grid to search, sort and filter by favorites.
-- **The rest.** Slideshow, details with camera settings, copy, delete to the Recycle Bin, set as desktop background, show in folder, fullscreen, always on top.
-- **47 color themes** in light and dark, and ten languages.
+## Installation
 
-## Formats
+Download one of these from the [latest release](https://github.com/y0u553fcsx/voidframe/releases/latest):
 
-Windows decodes the pictures (Windows Imaging Component), which is why voidframe is small. Out of the box that means JPEG, PNG, GIF (animated), BMP, TIFF, ICO, JPEG XR and, on current Windows, WebP. HEIF/HEIC, AVIF, JPEG XL and camera raw files open once their free extension from the Microsoft Store is installed; voidframe says which one is missing. Embedded RGB color profiles are converted to sRGB.
+| File | Use it to |
+| --- | --- |
+| `voidframe-<version>-setup.exe` | Install for your user account, with a Start menu entry and **Open with** for pictures. No administrator rights needed. |
+| `voidframe-<version>-portable.zip` | Run voidframe without installing: unzip and open `voidframe.exe`. |
 
-Edits can be saved as JPEG, PNG, BMP or TIFF. A JPEG saved as a JPEG keeps its camera details. Animated and multi-page files can be viewed but not edited.
+voidframe needs 64-bit Windows 10 or 11 and no other software. To uninstall it, use **Settings › Apps** in Windows.
 
-## Keys
+> [!NOTE]
+> The files are not code-signed, so Windows SmartScreen may show a warning the first time. Choose **More info › Run anyway** to continue. You can check a download against `SHA256SUMS.txt` in the release with `Get-FileHash <file>`.
+
+## Supported formats
+
+| Format | View | Save edits |
+| --- | :---: | :---: |
+| JPEG, PNG, BMP | Yes | In place or as a copy |
+| TIFF, GIF, ICO, JPEG XR | Yes, GIFs animated | As a copy |
+| WebP | Yes, on current Windows | As a copy |
+| HEIC / HEIF, AVIF, JPEG XL, camera raw | With the free extension from the Microsoft Store | As a copy |
+
+If a format needs an extension, voidframe tells you which one. Copies are saved as JPEG, PNG, BMP or TIFF. Animated and multi-page files can be viewed but not edited. Embedded RGB color profiles are converted to sRGB, and a JPEG saved as a JPEG keeps its camera details.
+
+## Keyboard shortcuts
 
 | Action | Keys |
 | --- | --- |
-| Previous / next picture | Left / Right, Page Up / Page Down |
-| First / last picture | Home / End |
-| Zoom in / out | + / -, Up / Down |
-| Fit to window / actual size / switch | 0 / 1 / Z |
-| Rotate right / left | R / Shift+R |
-| Flip horizontally / vertically | H / V |
-| Edit | E |
-| Save / save a copy | Ctrl+S / Ctrl+Shift+S |
-| Copy | Ctrl+C |
-| Delete | Del |
-| Add to favorites | L |
-| Details | I |
-| Filmstrip | T |
-| Slideshow / pause it | F5 or S / Space |
-| Fullscreen | F or F11 |
-| Open pictures | Ctrl+O |
-| Start page / library | Ctrl+H / Ctrl+L |
-| Always on top | Ctrl+T |
-| Settings | Ctrl+, |
-| Close a menu, leave fullscreen, drop an edit | Esc |
+| Previous / next picture | <kbd>←</kbd> / <kbd>→</kbd>, <kbd>Page Up</kbd> / <kbd>Page Down</kbd> |
+| First / last picture | <kbd>Home</kbd> / <kbd>End</kbd> |
+| Zoom in / out | <kbd>+</kbd> / <kbd>-</kbd>, <kbd>↑</kbd> / <kbd>↓</kbd> |
+| Fit to window / actual size / switch | <kbd>0</kbd> / <kbd>1</kbd> / <kbd>Z</kbd> |
+| Fullscreen | <kbd>F</kbd> or <kbd>F11</kbd> |
+| Slideshow / pause | <kbd>F5</kbd> or <kbd>S</kbd> / <kbd>Space</kbd> |
+| Edit | <kbd>E</kbd> |
+| Rotate right / left | <kbd>R</kbd> / <kbd>Shift</kbd>+<kbd>R</kbd> |
+| Flip horizontally / vertically | <kbd>H</kbd> / <kbd>V</kbd> |
+| Save / save a copy | <kbd>Ctrl</kbd>+<kbd>S</kbd> / <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> |
 
-## What it stores
+<details>
+<summary>All other shortcuts</summary>
 
-Settings, library folders, favorites and the last eight opened pictures are in `%APPDATA%\voidframe\prefs.json`. Thumbnails come from Windows' own cache. If voidframe crashes it writes `crash.txt` to its logs folder and says so at the next start. voidframe makes no network connections.
+| Action | Keys |
+| --- | --- |
+| Open pictures | <kbd>Ctrl</kbd>+<kbd>O</kbd> |
+| Copy | <kbd>Ctrl</kbd>+<kbd>C</kbd> |
+| Delete to the Recycle Bin | <kbd>Del</kbd> |
+| Add to favorites | <kbd>L</kbd> |
+| Details | <kbd>I</kbd> |
+| Filmstrip | <kbd>T</kbd> |
+| Start page / library | <kbd>Ctrl</kbd>+<kbd>H</kbd> / <kbd>Ctrl</kbd>+<kbd>L</kbd> |
+| Always on top | <kbd>Ctrl</kbd>+<kbd>T</kbd> |
+| Settings | <kbd>Ctrl</kbd>+<kbd>,</kbd> |
+| Close a menu, leave fullscreen, cancel an edit | <kbd>Esc</kbd> |
 
-## Build and test
+</details>
 
-Install stable Rust for `x86_64-pc-windows-msvc`, the Visual Studio C++ Build Tools and the Windows SDK. Cargo downloads the pinned Rune revision on the first build.
+## Privacy
+
+voidframe makes no network connections and collects nothing. Settings, library folders, favorites and the last eight opened pictures are kept in `%APPDATA%\voidframe\prefs.json`. If the app crashes, it writes a report to its local logs folder and tells you at the next start.
+
+## Building from source
+
+You need stable Rust for `x86_64-pc-windows-msvc`, the Visual Studio C++ Build Tools and the Windows SDK. The first build downloads the pinned Rune revision.
 
 ```powershell
+git clone https://github.com/y0u553fcsx/voidframe.git
+cd voidframe
 cargo build --release --locked
-.\target\release\voidframe.exe "C:\Pictures\photo.jpg"
+.\target\release\voidframe.exe
 ```
 
-The checks CI runs:
+Run the same checks as CI before opening a pull request:
 
 ```powershell
 cargo fmt --check
@@ -84,9 +131,33 @@ cargo clippy --locked --all-targets -- -D warnings
 cargo test --locked
 ```
 
-`python -P tools/release.py` builds the size-optimised executable and puts the installer, the portable zip and `SHA256SUMS.txt` in `dist\`. The installer is voidframe itself with a short footer; it uses Rune's per-user installer and removes itself from Settings › Apps.
+`python -P tools/release.py` builds the release files into `dist\`.
 
-The images in `docs/screenshots` are rendered by voidframe without a window:
+<details>
+<summary>Project layout</summary>
+
+```text
+src/
+  main.rs         state, startup and keys
+  wic.rs          decoding, saving and thumbnails through Windows
+  loader.rs       background decoding
+  thumbs.rs       background thumbnails
+  edit.rs         rotating, cropping and adjusting pixels
+  viewer.rs       zoom and pan
+  library.rs      library folders
+  win.rs          clipboard, desktop background, always on top
+  setup.rs        installer and uninstaller
+  ui.rs, ui/      viewer, editor, library, settings and setup windows
+  i18n/, themes.rs  generated translations and themes
+tools/            release, icon and translation scripts
+```
+
+To change a translation, edit `tools/i18n/<language>.txt` (one line per string in `tools/i18n/en.txt`) and run `python -P tools/gen_i18n.py`.
+
+</details>
+
+<details>
+<summary>Rendering the screenshots</summary>
 
 ```powershell
 $env:VOIDFRAME_CLEAN = "1"
@@ -96,32 +167,16 @@ cargo run --features tooling -- --snap edit.png --size 1100x700 --at 2 --scene e
 
 Scenes are listed in `src/main.rs`. `VOIDFRAME_LIBRARY=<folder>` fills the library, and `VOIDFRAME_SETUP=install` shows the installer.
 
-## Project layout
+</details>
 
-```text
-src/
-  main.rs         state, startup, keys
-  wic.rs          decoding, saving and thumbnails through Windows
-  loader.rs       background decoding; thumbs.rs does the thumbnails
-  edit.rs         turning, cropping and adjusting pixels
-  viewer.rs       zoom and pan
-  library.rs      the watched folders
-  win.rs          clipboard, wallpaper, always on top
-  ui.rs, ui/      the window: viewer, editor, library, settings, setup
-  setup.rs        installer and uninstaller logic
-  i18n/tables.rs  translations (generated)
-  themes.rs       themes (generated)
-tools/            release, icon and translation scripts
-```
-
-To change a translation, edit `tools/i18n/<language>.txt` (one numbered line per English string in `tools/i18n/en.txt`) and run `python -P tools/gen_i18n.py`.
-
-## Credits
+## Acknowledgements
 
 - [Rune](https://github.com/anomalyco/rune), the UI toolkit.
-- [voidreel](https://github.com/m4hmvd/voidreel) (MIT), whose interface code voidframe started from.
-- Color themes from [OpenCode](https://github.com/anomalyco/opencode), MIT License, Copyright (c) 2025 opencode.
-- The settings and home icons from [Lucide](https://lucide.dev), ISC License.
-- [Inter](https://rsms.me/inter/), SIL Open Font License 1.1 (`assets/fonts/Inter-OFL.txt`).
+- [voidreel](https://github.com/m4hmvd/voidreel), the companion video player whose interface code voidframe started from (MIT).
+- [OpenCode](https://github.com/anomalyco/opencode) for the color themes (MIT, Copyright (c) 2025 opencode).
+- [Lucide](https://lucide.dev) for the settings and home icons (ISC).
+- [Inter](https://rsms.me/inter/) by Rasmus Andersson (SIL Open Font License 1.1, see `assets/fonts/Inter-OFL.txt`).
 
-voidframe itself is under the [MIT License](LICENSE).
+## License
+
+[MIT](LICENSE)
