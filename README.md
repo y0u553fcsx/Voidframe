@@ -25,7 +25,7 @@
 
 voidframe opens your pictures quickly and stays out of the way. It covers everyday viewing, light editing and browsing a photo library, in a single executable that makes no network connections. It is written in Rust with the [Rune](https://github.com/anomalyco/rune) UI toolkit, and leaves decoding to the codecs already in Windows.
 
-| | |
+| At a glance | |
 | --- | --- |
 | Download | 12.3 MB portable, 28.7 MB installer |
 | Window on screen | about 0.12 s |
@@ -45,10 +45,13 @@ voidframe opens your pictures quickly and stays out of the way. It covers everyd
 
 ## Screenshots
 
-| | |
+| Library | Editor |
 | :---: | :---: |
-| ![Library](docs/screenshots/library.png)<br>Library | ![Editor](docs/screenshots/edit.png)<br>Editor |
-| ![Settings](docs/screenshots/settings.png)<br>Settings | ![Light theme](docs/screenshots/light.png)<br>Light theme |
+| ![Library](docs/screenshots/library.png) | ![Editor](docs/screenshots/edit.png) |
+
+| Settings | Light theme |
+| :---: | :---: |
+| ![Settings](docs/screenshots/settings.png) | ![Light theme](docs/screenshots/light.png) |
 
 ## Installation
 
