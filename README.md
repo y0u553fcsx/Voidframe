@@ -64,6 +64,10 @@ Download one of these from the [latest release](https://github.com/y0u553fcsx/vo
 
 voidframe needs 64-bit Windows 10 or 11 and no other software. To uninstall it, use **Settings › Apps** in Windows.
 
+### Make it your default photo viewer
+
+In voidframe, open **Settings › Viewing** and choose **Make default**. Windows only lets you pick default apps yourself, so this opens voidframe's page in Windows' Default apps, where you choose it for each picture type. The installer offers the same link when it finishes.
+
 > [!NOTE]
 > The files are not code-signed, so Windows SmartScreen may show a warning the first time. Choose **More info › Run anyway** to continue. You can check a download against `SHA256SUMS.txt` in the release with `Get-FileHash <file>`.
 
@@ -150,6 +154,7 @@ src/
   library.rs      library folders
   win.rs          clipboard, desktop background, always on top
   setup.rs        installer and uninstaller
+  defaults.rs     the default photo viewer option
   ui.rs, ui/      viewer, editor, library, settings and setup windows
   i18n/, themes.rs  generated translations and themes
 tools/            release, icon and translation scripts

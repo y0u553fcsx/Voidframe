@@ -245,7 +245,7 @@ fn small_button(key: &'static str, name: &'static str, legend: &'static str) -> 
             .help(name)
             .h(24.0)
             .min_w(28.0)
-            .px(6.0)
+            .px(9.0)
             .center()
             .radius(5.0)
             .continuous_corners()
@@ -253,7 +253,7 @@ fn small_button(key: &'static str, name: &'static str, legend: &'static str) -> 
             .hover_fill(ink(0.1))
             .press_fill(ink(0.14)),
     )
-    .child(text(legend).font(MONO).color(rgb(TEXT_SOFT)).a11y_hidden())
+    .child(text(legend).font(LABEL).color(rgb(TEXT_SOFT)).a11y_hidden())
 }
 
 /// A text button in a dialog; the primary one is filled.

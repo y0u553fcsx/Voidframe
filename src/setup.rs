@@ -19,7 +19,7 @@ pub(crate) const MAGIC: &[u8; 16] = b"VOIDFRAME-SETUP1";
 const FOOTER: u64 = 24;
 
 /// The picture types voidframe offers itself for under "Open with".
-const PICTURE_TYPES: &[(&str, &str)] = &[
+pub(crate) const PICTURE_TYPES: &[(&str, &str)] = &[
     ("jpg", "JPEG picture"),
     ("jpeg", "JPEG picture"),
     ("jfif", "JPEG picture"),
@@ -248,6 +248,10 @@ fn install_steps(
     wi::write_receipt(&spec, &root)?;
     send(Event::Progress(0.92));
     wi::register(&spec, &root, desktop)?;
+    if file_types {
+        // Not worth failing a finished install over: the settings page can add it later.
+        crate::defaults::register(&exe);
+    }
     send(Event::Progress(1.0));
     Ok(exe)
 }
@@ -294,6 +298,9 @@ pub(crate) fn uninstall(root: &Path, purge: bool, tx: &Sender<Event>) {
 
 /// Rune's quiet install and uninstall steps; exits when they're done.
 pub(crate) fn run_quiet() -> ! {
+    if std::env::args().any(|a| a == "--uninstall") {
+        crate::defaults::unregister();
+    }
     rune_update::win_install::run_if_asked_with_product(
         || Some(product(true)),
         || rune::dirs::AppDirs::new(crate::APP_ID).map(|d| d.data().to_path_buf()),
@@ -357,13 +364,6 @@ pub(crate) fn delete_later_command(path: &Path) -> String {
 /// Starts the installed voidframe on its own.
 pub(crate) fn launch(exe: &Path) {
     let _ = std::process::Command::new(exe).spawn();
-}
-
-/// Opens Windows' Default apps page, where people can make voidframe their viewer.
-pub(crate) fn open_default_apps() {
-    let _ = crate::win::quiet("cmd")
-        .args(["/c", "start", "", "ms-settings:defaultapps"])
-        .spawn();
 }
 
 #[cfg(test)]

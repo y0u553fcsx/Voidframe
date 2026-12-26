@@ -133,7 +133,7 @@
 133|Pas encore de favoris
 134|Appuyez sur L en regardant une image pour l'ajouter.
 135|Choisissez le thème de couleurs, clair ou sombre
-136|La molette, la pellicule, le diaporama et la suppression
+136|La visionneuse par défaut, la molette, la pellicule, le diaporama et la suppression
 137|Les dossiers où voidframe cherche des images
 138|Tous les raccourcis clavier
 139|Version et crédits
@@ -148,79 +148,83 @@
 148|Suivre Windows, ou toujours utiliser la version claire ou sombre du thème.
 149|Thème
 150|{name} · {n} thèmes d’OpenCode, chacun en version claire et sombre
-151|Zoom
-152|Général
-153|Molette de la souris
-154|Ce que fait la molette sur une image. Ctrl+molette zoome toujours.
-155|Afficher les autres images du dossier sous l'image ouverte.
-156|Durée d'affichage de chaque image.
-157|Demander avant de supprimer
-158|Dans tous les cas, les images supprimées vont dans la Corbeille.
-159|Garder la fenêtre au premier plan
-160|Rester au-dessus des autres fenêtres. Ctrl+T pour basculer.
-161|Retirer
-162|Pas encore de dossiers. Ajoutez ceux où vous gardez vos images.
-163|{n} images dans la bibliothèque
-164|Analyser à nouveau les dossiers
-165|Clavier
-166|Version {v}
-167|Fait avec Rust
-168|Une petite visionneuse de photos rapide pour Windows, créée avec Rust et Rune.
-169|Thèmes d’OpenCode, licence MIT, © 2025 opencode
-170|Interface par Rune, licence MIT
-171|Images décodées par Windows
-172|Composé en Inter
-173|Fait pour regarder, pas pour attendre.
-174|voidframe sur GitHub
-175|Ouvrir le dernier rapport de plantage
-176|Windows n'a pas indiqué où vont les programmes.
-177|Installer voidframe dans
-178|Installer dans
-179|Modifier…
-180|Installation
-181|Mettre à jour voidframe
-182|Mettre à jour
-183|Installer voidframe
-184|Installer
-185|Une petite visionneuse de photos rapide.
-186|Raccourci sur le bureau
-187|Place voidframe sur le bureau en plus du menu Démarrer.
-188|Ouvrir les images avec voidframe
-189|Ajouter voidframe à « Ouvrir avec » pour les images JPEG, PNG, WebP, HEIF, RAW et autres.
-190|S'installe pour vous seul. Aucun droit d'administrateur requis.
-191|Supprimer voidframe ?
-192|Cela supprime voidframe, ses raccourcis et sa place dans « Ouvrir avec ». Vos images restent où elles sont.
-193|Supprimer aussi mes réglages
-194|Votre thème, les dossiers de la bibliothèque, vos favoris et images récentes.
-195|Le garder
-196|Suppression de voidframe…
-197|Mise à jour de voidframe…
-198|Installation de voidframe…
-199|Cela prend quelques secondes.
-200|voidframe est prêt
-201|Retrouvez-le dans le menu Démarrer, ou ouvrez-le maintenant.
-202|Faire de voidframe votre visionneuse par défaut
-203|Ouvre les Applications par défaut de Windows, où vous le choisissez.
-204|Ouvrir voidframe
-205|voidframe a été supprimé
-206|Merci de l'avoir essayé.
-207|voidframe n'a pas pu être supprimé
-208|L'installation n'a pas pu aboutir
-209|Réessayer
-210|Fermeture de voidframe…
-211|Ajout de voidframe au menu Démarrer…
-212|Copie de voidframe…
-213|voidframe est encore ouvert. Fermez-le et réessayez.
-214|Windows n'a pas permis de supprimer voidframe. Fermez voidframe et réessayez.
-215|Image précédente / suivante
-216|Première / dernière image
-217|Zoom avant / arrière
-218|Ajuster à la fenêtre
-219|Taille réelle
-220|Ajuster ou taille réelle
-221|Enregistrer les modifications
-222|Mettre le diaporama en pause
-223|Ouvrir des images
-224|Système
-225|Clair
-226|Sombre
+151|Vos images s'ouvrent avec voidframe.
+152|Modifier…
+153|Ouvre les Applications par défaut de Windows, où vous le choisissez.
+154|Définir par défaut
+155|Visionneuse de photos par défaut
+156|Faire de voidframe votre visionneuse par défaut
+157|Impossible d'ouvrir les applications par défaut de Windows.
+158|Zoom
+159|Général
+160|Molette de la souris
+161|Ce que fait la molette sur une image. Ctrl+molette zoome toujours.
+162|Afficher les autres images du dossier sous l'image ouverte.
+163|Durée d'affichage de chaque image.
+164|Demander avant de supprimer
+165|Dans tous les cas, les images supprimées vont dans la Corbeille.
+166|Garder la fenêtre au premier plan
+167|Rester au-dessus des autres fenêtres. Ctrl+T pour basculer.
+168|Retirer
+169|Pas encore de dossiers. Ajoutez ceux où vous gardez vos images.
+170|{n} images dans la bibliothèque
+171|Analyser à nouveau les dossiers
+172|Clavier
+173|Version {v}
+174|Fait avec Rust
+175|Une petite visionneuse de photos rapide pour Windows, créée avec Rust et Rune.
+176|Thèmes d’OpenCode, licence MIT, © 2025 opencode
+177|Interface par Rune, licence MIT
+178|Images décodées par Windows
+179|Composé en Inter
+180|Fait pour regarder, pas pour attendre.
+181|voidframe sur GitHub
+182|Ouvrir le dernier rapport de plantage
+183|Windows n'a pas indiqué où vont les programmes.
+184|Installer voidframe dans
+185|Installer dans
+186|Installation
+187|Mettre à jour voidframe
+188|Mettre à jour
+189|Installer voidframe
+190|Installer
+191|Une petite visionneuse de photos rapide.
+192|Raccourci sur le bureau
+193|Place voidframe sur le bureau en plus du menu Démarrer.
+194|Ouvrir les images avec voidframe
+195|Ajouter voidframe à « Ouvrir avec » pour les images JPEG, PNG, WebP, HEIF, RAW et autres.
+196|S'installe pour vous seul. Aucun droit d'administrateur requis.
+197|Supprimer voidframe ?
+198|Cela supprime voidframe, ses raccourcis et sa place dans « Ouvrir avec ». Vos images restent où elles sont.
+199|Supprimer aussi mes réglages
+200|Votre thème, les dossiers de la bibliothèque, vos favoris et images récentes.
+201|Le garder
+202|Suppression de voidframe…
+203|Mise à jour de voidframe…
+204|Installation de voidframe…
+205|Cela prend quelques secondes.
+206|voidframe est prêt
+207|Retrouvez-le dans le menu Démarrer, ou ouvrez-le maintenant.
+208|Ouvrir voidframe
+209|voidframe a été supprimé
+210|Merci de l'avoir essayé.
+211|voidframe n'a pas pu être supprimé
+212|L'installation n'a pas pu aboutir
+213|Réessayer
+214|Fermeture de voidframe…
+215|Ajout de voidframe au menu Démarrer…
+216|Copie de voidframe…
+217|voidframe est encore ouvert. Fermez-le et réessayez.
+218|Windows n'a pas permis de supprimer voidframe. Fermez voidframe et réessayez.
+219|Image précédente / suivante
+220|Première / dernière image
+221|Zoom avant / arrière
+222|Ajuster à la fenêtre
+223|Taille réelle
+224|Ajuster ou taille réelle
+225|Enregistrer les modifications
+226|Mettre le diaporama en pause
+227|Ouvrir des images
+228|Système
+229|Clair
+230|Sombre

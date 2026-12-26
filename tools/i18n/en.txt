@@ -133,7 +133,7 @@ Nothing in the library matches “{query}”.
 No favorites yet
 Press L while looking at a picture to add it.
 Choose the color theme and whether it is light or dark
-The mouse wheel, filmstrip, slideshow and deleting
+The default viewer, mouse wheel, filmstrip, slideshow and deleting
 The folders voidframe watches for pictures
 Every keyboard shortcut
 Version and credits
@@ -148,6 +148,13 @@ Mode
 Follow Windows, or always use the light or dark version of the theme.
 Theme
 {name} · {n} themes from OpenCode, each with a light and dark version
+Your pictures open with voidframe.
+Change…
+Opens Windows' Default apps, where you choose it.
+Make default
+Default photo viewer
+Make voidframe your default photo viewer
+Couldn't open Windows' Default apps.
 Zoom
 General
 Mouse wheel
@@ -176,7 +183,6 @@ Open the last crash log
 Windows didn't say where programs go.
 Install voidframe in
 Install in
-Change…
 Setup
 Update voidframe
 Update
@@ -199,8 +205,6 @@ Installing voidframe…
 This takes a few seconds.
 voidframe is ready
 Find it in the Start menu, or open it now.
-Make voidframe your default photo viewer
-Opens Windows' Default apps, where you choose it.
 Open voidframe
 voidframe was removed
 Thanks for trying it.

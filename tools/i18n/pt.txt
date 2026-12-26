@@ -133,7 +133,7 @@
 133|Nenhum favorito ainda
 134|Pressione L ao ver uma imagem para adicioná-la.
 135|Escolha o tema de cores e se ele é claro ou escuro
-136|A roda do mouse, a tira de imagens, a apresentação e a exclusão
+136|O visualizador padrão, a roda do mouse, a tira de imagens, a apresentação e a exclusão
 137|As pastas onde o voidframe procura imagens
 138|Todos os atalhos de teclado
 139|Versão e créditos
@@ -148,79 +148,83 @@
 148|Seguir o Windows, ou usar sempre a versão clara ou escura do tema.
 149|Tema
 150|{name} · {n} temas do OpenCode, cada um com versão clara e escura
-151|Zoom
-152|Geral
-153|Roda do mouse
-154|O que a roda faz sobre uma imagem. Ctrl+roda sempre aplica zoom.
-155|Mostra as outras imagens da pasta abaixo da aberta.
-156|Quanto tempo cada imagem fica.
-157|Perguntar antes de excluir
-158|De qualquer forma, as imagens excluídas vão para a Lixeira.
-159|Manter a janela no topo
-160|Fica acima das outras janelas. Ctrl+T alterna.
-161|Remover
-162|Nenhuma pasta ainda. Adicione as pastas onde você guarda imagens.
-163|{n} imagens na biblioteca
-164|Verificar as pastas de novo
-165|Teclado
-166|Versão {v}
-167|Feito com Rust
-168|Um visualizador de fotos pequeno e rápido para Windows, feito com Rust e Rune.
-169|Temas do OpenCode, licença MIT, © 2025 opencode
-170|Interface com Rune, licença MIT
-171|Imagens decodificadas pelo Windows
-172|Tipografia Inter
-173|Feito para ver, não para esperar.
-174|voidframe no GitHub
-175|Abrir o último registro de falha
-176|O Windows não informou onde ficam os programas.
-177|Instalar o voidframe em
-178|Instalar em
-179|Alterar…
-180|Instalação
-181|Atualizar o voidframe
-182|Atualizar
-183|Instalar o voidframe
-184|Instalar
-185|Um visualizador de fotos pequeno e rápido.
-186|Atalho na área de trabalho
-187|Coloca o voidframe na área de trabalho, além do menu Iniciar.
-188|Abrir imagens com o voidframe
-189|Adiciona o voidframe a “Abrir com” para JPEG, PNG, WebP, HEIF, RAW e outras imagens.
-190|Instala só para você. Não precisa de permissão de administrador.
-191|Remover o voidframe?
-192|Isto remove o voidframe, seus atalhos e seu lugar em “Abrir com”. Suas imagens ficam onde estão.
-193|Excluir também minhas configurações
-194|Seu tema, pastas da biblioteca, favoritos e imagens recentes.
-195|Manter
-196|Removendo o voidframe…
-197|Atualizando o voidframe…
-198|Instalando o voidframe…
-199|Leva alguns segundos.
-200|O voidframe está pronto
-201|Ele está no menu Iniciar, ou abra agora.
-202|Tornar o voidframe seu visualizador padrão
-203|Abre os Aplicativos padrão do Windows, onde você o escolhe.
-204|Abrir o voidframe
-205|O voidframe foi removido
-206|Obrigado por experimentar.
-207|Não foi possível remover o voidframe
-208|A instalação não pôde terminar
-209|Tentar de novo
-210|Fechando o voidframe…
-211|Adicionando o voidframe ao menu Iniciar…
-212|Copiando o voidframe…
-213|O voidframe ainda está aberto. Feche-o e tente de novo.
-214|O Windows não deixou remover o voidframe. Feche o voidframe e tente de novo.
-215|Imagem anterior / próxima
-216|Primeira / última imagem
-217|Ampliar / reduzir
-218|Ajustar à janela
-219|Tamanho real
-220|Ajustar ou tamanho real
-221|Salvar alterações
-222|Pausar a apresentação
-223|Abrir imagens
-224|Sistema
-225|Claro
-226|Escuro
+151|Suas imagens abrem com o voidframe.
+152|Alterar…
+153|Abre os Aplicativos padrão do Windows, onde você o escolhe.
+154|Tornar padrão
+155|Visualizador de fotos padrão
+156|Tornar o voidframe seu visualizador padrão
+157|Não foi possível abrir os Aplicativos padrão do Windows.
+158|Zoom
+159|Geral
+160|Roda do mouse
+161|O que a roda faz sobre uma imagem. Ctrl+roda sempre aplica zoom.
+162|Mostra as outras imagens da pasta abaixo da aberta.
+163|Quanto tempo cada imagem fica.
+164|Perguntar antes de excluir
+165|De qualquer forma, as imagens excluídas vão para a Lixeira.
+166|Manter a janela no topo
+167|Fica acima das outras janelas. Ctrl+T alterna.
+168|Remover
+169|Nenhuma pasta ainda. Adicione as pastas onde você guarda imagens.
+170|{n} imagens na biblioteca
+171|Verificar as pastas de novo
+172|Teclado
+173|Versão {v}
+174|Feito com Rust
+175|Um visualizador de fotos pequeno e rápido para Windows, feito com Rust e Rune.
+176|Temas do OpenCode, licença MIT, © 2025 opencode
+177|Interface com Rune, licença MIT
+178|Imagens decodificadas pelo Windows
+179|Tipografia Inter
+180|Feito para ver, não para esperar.
+181|voidframe no GitHub
+182|Abrir o último registro de falha
+183|O Windows não informou onde ficam os programas.
+184|Instalar o voidframe em
+185|Instalar em
+186|Instalação
+187|Atualizar o voidframe
+188|Atualizar
+189|Instalar o voidframe
+190|Instalar
+191|Um visualizador de fotos pequeno e rápido.
+192|Atalho na área de trabalho
+193|Coloca o voidframe na área de trabalho, além do menu Iniciar.
+194|Abrir imagens com o voidframe
+195|Adiciona o voidframe a “Abrir com” para JPEG, PNG, WebP, HEIF, RAW e outras imagens.
+196|Instala só para você. Não precisa de permissão de administrador.
+197|Remover o voidframe?
+198|Isto remove o voidframe, seus atalhos e seu lugar em “Abrir com”. Suas imagens ficam onde estão.
+199|Excluir também minhas configurações
+200|Seu tema, pastas da biblioteca, favoritos e imagens recentes.
+201|Manter
+202|Removendo o voidframe…
+203|Atualizando o voidframe…
+204|Instalando o voidframe…
+205|Leva alguns segundos.
+206|O voidframe está pronto
+207|Ele está no menu Iniciar, ou abra agora.
+208|Abrir o voidframe
+209|O voidframe foi removido
+210|Obrigado por experimentar.
+211|Não foi possível remover o voidframe
+212|A instalação não pôde terminar
+213|Tentar de novo
+214|Fechando o voidframe…
+215|Adicionando o voidframe ao menu Iniciar…
+216|Copiando o voidframe…
+217|O voidframe ainda está aberto. Feche-o e tente de novo.
+218|O Windows não deixou remover o voidframe. Feche o voidframe e tente de novo.
+219|Imagem anterior / próxima
+220|Primeira / última imagem
+221|Ampliar / reduzir
+222|Ajustar à janela
+223|Tamanho real
+224|Ajustar ou tamanho real
+225|Salvar alterações
+226|Pausar a apresentação
+227|Abrir imagens
+228|Sistema
+229|Claro
+230|Escuro

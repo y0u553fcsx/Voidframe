@@ -133,7 +133,7 @@
 133|Noch keine Favoriten
 134|Drücke beim Ansehen eines Bildes L, um es hinzuzufügen.
 135|Wähle das Farbthema und ob es hell oder dunkel ist
-136|Mausrad, Filmstreifen, Diashow und Löschen
+136|Standardanzeige, Mausrad, Filmstreifen, Diashow und Löschen
 137|Die Ordner, in denen voidframe nach Bildern sucht
 138|Alle Tastenkürzel
 139|Version und Mitwirkende
@@ -148,79 +148,83 @@
 148|Windows folgen oder immer die helle bzw. dunkle Version des Themas verwenden.
 149|Thema
 150|{name} · {n} Themen von OpenCode, jeweils in Hell und Dunkel
-151|Zoom
-152|Allgemein
-153|Mausrad
-154|Was Scrollen über einem Bild bewirkt. Strg+Mausrad zoomt immer.
-155|Die anderen Bilder des Ordners unter dem geöffneten zeigen.
-156|Wie lange jedes Bild zu sehen ist.
-157|Vor dem Löschen fragen
-158|Gelöschte Bilder landen in jedem Fall im Papierkorb.
-159|Fenster im Vordergrund halten
-160|Über anderen Fenstern bleiben. Strg+T schaltet um.
-161|Entfernen
-162|Noch keine Ordner. Füge die Ordner hinzu, in denen deine Bilder liegen.
-163|{n} Bilder in der Bibliothek
-164|Ordner erneut durchsuchen
-165|Tastatur
-166|Version {v}
-167|Mit Rust gemacht
-168|Ein kleiner, schneller Fotobetrachter für Windows, gebaut mit Rust und Rune.
-169|Themen von OpenCode, MIT-Lizenz, © 2025 opencode
-170|Oberfläche mit Rune, MIT-Lizenz
-171|Bilder werden von Windows dekodiert
-172|Gesetzt in Inter
-173|Gemacht zum Schauen, nicht zum Warten.
-174|voidframe auf GitHub
-175|Letztes Absturzprotokoll öffnen
-176|Windows hat nicht angegeben, wohin Programme gehören.
-177|voidframe installieren in
-178|Installieren in
-179|Ändern…
-180|Einrichtung
-181|voidframe aktualisieren
-182|Aktualisieren
-183|voidframe installieren
-184|Installieren
-185|Ein kleiner, schneller Fotobetrachter.
-186|Desktop-Verknüpfung
-187|voidframe zusätzlich zum Startmenü auf den Desktop legen.
-188|Bilder mit voidframe öffnen
-189|voidframe zu „Öffnen mit“ für JPEG, PNG, WebP, HEIF, RAW und andere Bilder hinzufügen.
-190|Wird nur für dich installiert. Keine Administratorrechte nötig.
-191|voidframe entfernen?
-192|Das entfernt voidframe, seine Verknüpfungen und seinen Eintrag in „Öffnen mit“. Deine Bilder bleiben, wo sie sind.
-193|Auch meine Einstellungen löschen
-194|Dein Design, Bibliotheksordner, Favoriten und zuletzt geöffnete Bilder.
-195|Behalten
-196|voidframe wird entfernt…
-197|voidframe wird aktualisiert…
-198|voidframe wird installiert…
-199|Das dauert nur ein paar Sekunden.
-200|voidframe ist bereit
-201|Du findest es im Startmenü – oder öffne es jetzt.
-202|voidframe als Standard-Fotobetrachter festlegen
-203|Öffnet die Standard-Apps von Windows, wo du es auswählst.
-204|voidframe öffnen
-205|voidframe wurde entfernt
-206|Danke fürs Ausprobieren.
-207|voidframe konnte nicht entfernt werden
-208|Die Einrichtung konnte nicht abgeschlossen werden
-209|Erneut versuchen
-210|voidframe wird geschlossen…
-211|voidframe wird zum Startmenü hinzugefügt…
-212|voidframe wird kopiert…
-213|voidframe ist noch geöffnet. Schließe es und versuche es erneut.
-214|Windows hat das Entfernen von voidframe verhindert. Schließe voidframe und versuche es erneut.
-215|Vorheriges / nächstes Bild
-216|Erstes / letztes Bild
-217|Vergrößern / verkleinern
-218|An Fenster anpassen
-219|Originalgröße
-220|Anpassen oder Originalgröße
-221|Änderungen speichern
-222|Diashow anhalten
-223|Bilder öffnen
-224|System
-225|Hell
-226|Dunkel
+151|Deine Bilder werden mit voidframe geöffnet.
+152|Ändern…
+153|Öffnet die Standard-Apps von Windows, wo du es auswählst.
+154|Als Standard
+155|Standard-Fotoanzeige
+156|voidframe als Standard-Fotobetrachter festlegen
+157|Die Standard-Apps von Windows konnten nicht geöffnet werden.
+158|Zoom
+159|Allgemein
+160|Mausrad
+161|Was Scrollen über einem Bild bewirkt. Strg+Mausrad zoomt immer.
+162|Die anderen Bilder des Ordners unter dem geöffneten zeigen.
+163|Wie lange jedes Bild zu sehen ist.
+164|Vor dem Löschen fragen
+165|Gelöschte Bilder landen in jedem Fall im Papierkorb.
+166|Fenster im Vordergrund halten
+167|Über anderen Fenstern bleiben. Strg+T schaltet um.
+168|Entfernen
+169|Noch keine Ordner. Füge die Ordner hinzu, in denen deine Bilder liegen.
+170|{n} Bilder in der Bibliothek
+171|Ordner erneut durchsuchen
+172|Tastatur
+173|Version {v}
+174|Mit Rust gemacht
+175|Ein kleiner, schneller Fotobetrachter für Windows, gebaut mit Rust und Rune.
+176|Themen von OpenCode, MIT-Lizenz, © 2025 opencode
+177|Oberfläche mit Rune, MIT-Lizenz
+178|Bilder werden von Windows dekodiert
+179|Gesetzt in Inter
+180|Gemacht zum Schauen, nicht zum Warten.
+181|voidframe auf GitHub
+182|Letztes Absturzprotokoll öffnen
+183|Windows hat nicht angegeben, wohin Programme gehören.
+184|voidframe installieren in
+185|Installieren in
+186|Einrichtung
+187|voidframe aktualisieren
+188|Aktualisieren
+189|voidframe installieren
+190|Installieren
+191|Ein kleiner, schneller Fotobetrachter.
+192|Desktop-Verknüpfung
+193|voidframe zusätzlich zum Startmenü auf den Desktop legen.
+194|Bilder mit voidframe öffnen
+195|voidframe zu „Öffnen mit“ für JPEG, PNG, WebP, HEIF, RAW und andere Bilder hinzufügen.
+196|Wird nur für dich installiert. Keine Administratorrechte nötig.
+197|voidframe entfernen?
+198|Das entfernt voidframe, seine Verknüpfungen und seinen Eintrag in „Öffnen mit“. Deine Bilder bleiben, wo sie sind.
+199|Auch meine Einstellungen löschen
+200|Dein Design, Bibliotheksordner, Favoriten und zuletzt geöffnete Bilder.
+201|Behalten
+202|voidframe wird entfernt…
+203|voidframe wird aktualisiert…
+204|voidframe wird installiert…
+205|Das dauert nur ein paar Sekunden.
+206|voidframe ist bereit
+207|Du findest es im Startmenü – oder öffne es jetzt.
+208|voidframe öffnen
+209|voidframe wurde entfernt
+210|Danke fürs Ausprobieren.
+211|voidframe konnte nicht entfernt werden
+212|Die Einrichtung konnte nicht abgeschlossen werden
+213|Erneut versuchen
+214|voidframe wird geschlossen…
+215|voidframe wird zum Startmenü hinzugefügt…
+216|voidframe wird kopiert…
+217|voidframe ist noch geöffnet. Schließe es und versuche es erneut.
+218|Windows hat das Entfernen von voidframe verhindert. Schließe voidframe und versuche es erneut.
+219|Vorheriges / nächstes Bild
+220|Erstes / letztes Bild
+221|Vergrößern / verkleinern
+222|An Fenster anpassen
+223|Originalgröße
+224|Anpassen oder Originalgröße
+225|Änderungen speichern
+226|Diashow anhalten
+227|Bilder öffnen
+228|System
+229|Hell
+230|Dunkel

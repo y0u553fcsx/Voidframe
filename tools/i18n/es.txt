@@ -133,7 +133,7 @@
 133|Aún no hay favoritas
 134|Pulsa L mientras ves una imagen para añadirla.
 135|Elige el tema de color y si es claro u oscuro
-136|La rueda del ratón, la tira de imágenes, la presentación y la eliminación
+136|El visor predeterminado, la rueda del ratón, la tira de imágenes, la presentación y la eliminación
 137|Las carpetas donde voidframe busca imágenes
 138|Todos los atajos de teclado
 139|Versión y créditos
@@ -148,79 +148,83 @@
 148|Seguir a Windows, o usar siempre la versión clara u oscura del tema.
 149|Tema
 150|{name} · {n} temas de OpenCode, cada uno con versión clara y oscura
-151|Zoom
-152|General
-153|Rueda del ratón
-154|Qué hace la rueda sobre una imagen. Ctrl+rueda siempre hace zoom.
-155|Muestra las demás imágenes de la carpeta bajo la abierta.
-156|Cuánto dura cada imagen.
-157|Preguntar antes de eliminar
-158|En ambos casos, las imágenes eliminadas van a la Papelera de reciclaje.
-159|Mantener la ventana encima
-160|Permanece sobre las demás ventanas. Ctrl+T lo cambia.
-161|Quitar
-162|Aún no hay carpetas. Añade las carpetas donde guardas imágenes.
-163|{n} imágenes en la biblioteca
-164|Volver a buscar en las carpetas
-165|Teclado
-166|Versión {v}
-167|Hecho con Rust
-168|Un visor de fotos pequeño y rápido para Windows, hecho con Rust y Rune.
-169|Temas de OpenCode, licencia MIT, © 2025 opencode
-170|Interfaz con Rune, licencia MIT
-171|Imágenes descodificadas por Windows
-172|Tipografía Inter
-173|Hecho para mirar, no para esperar.
-174|voidframe en GitHub
-175|Abrir el último registro de error
-176|Windows no indicó dónde van los programas.
-177|Instalar voidframe en
-178|Instalar en
-179|Cambiar…
-180|Instalación
-181|Actualizar voidframe
-182|Actualizar
-183|Instalar voidframe
-184|Instalar
-185|Un visor de fotos pequeño y rápido.
-186|Acceso directo en el escritorio
-187|Pon voidframe en el escritorio además de en el menú Inicio.
-188|Abrir imágenes con voidframe
-189|Añade voidframe a «Abrir con» para JPEG, PNG, WebP, HEIF, RAW y otras imágenes.
-190|Se instala solo para ti. No hacen falta permisos de administrador.
-191|¿Quitar voidframe?
-192|Esto quita voidframe, sus accesos directos y su lugar en «Abrir con». Tus imágenes se quedan donde están.
-193|Eliminar también mis ajustes
-194|Tu tema, carpetas de la biblioteca, favoritas e imágenes recientes.
-195|Conservar
-196|Quitando voidframe…
-197|Actualizando voidframe…
-198|Instalando voidframe…
-199|Tarda unos segundos.
-200|voidframe está listo
-201|Lo encontrarás en el menú Inicio, o ábrelo ahora.
-202|Haz de voidframe tu visor de fotos predeterminado
-203|Abre Aplicaciones predeterminadas de Windows, donde puedes elegirlo.
-204|Abrir voidframe
-205|Se quitó voidframe
-206|Gracias por probarlo.
-207|No se pudo quitar voidframe
-208|La instalación no pudo terminar
-209|Reintentar
-210|Cerrando voidframe…
-211|Añadiendo voidframe al menú Inicio…
-212|Copiando voidframe…
-213|voidframe sigue abierto. Ciérralo e inténtalo de nuevo.
-214|Windows no dejó quitar voidframe. Cierra voidframe e inténtalo de nuevo.
-215|Imagen anterior / siguiente
-216|Primera / última imagen
-217|Acercar / alejar
-218|Ajustar a la ventana
-219|Tamaño real
-220|Ajustar o tamaño real
-221|Guardar cambios
-222|Pausar la presentación
-223|Abrir imágenes
-224|Sistema
-225|Claro
-226|Oscuro
+151|Tus imágenes se abren con voidframe.
+152|Cambiar…
+153|Abre Aplicaciones predeterminadas de Windows, donde puedes elegirlo.
+154|Predeterminar
+155|Visor de fotos predeterminado
+156|Haz de voidframe tu visor de fotos predeterminado
+157|No se pudieron abrir las aplicaciones predeterminadas de Windows.
+158|Zoom
+159|General
+160|Rueda del ratón
+161|Qué hace la rueda sobre una imagen. Ctrl+rueda siempre hace zoom.
+162|Muestra las demás imágenes de la carpeta bajo la abierta.
+163|Cuánto dura cada imagen.
+164|Preguntar antes de eliminar
+165|En ambos casos, las imágenes eliminadas van a la Papelera de reciclaje.
+166|Mantener la ventana encima
+167|Permanece sobre las demás ventanas. Ctrl+T lo cambia.
+168|Quitar
+169|Aún no hay carpetas. Añade las carpetas donde guardas imágenes.
+170|{n} imágenes en la biblioteca
+171|Volver a buscar en las carpetas
+172|Teclado
+173|Versión {v}
+174|Hecho con Rust
+175|Un visor de fotos pequeño y rápido para Windows, hecho con Rust y Rune.
+176|Temas de OpenCode, licencia MIT, © 2025 opencode
+177|Interfaz con Rune, licencia MIT
+178|Imágenes descodificadas por Windows
+179|Tipografía Inter
+180|Hecho para mirar, no para esperar.
+181|voidframe en GitHub
+182|Abrir el último registro de error
+183|Windows no indicó dónde van los programas.
+184|Instalar voidframe en
+185|Instalar en
+186|Instalación
+187|Actualizar voidframe
+188|Actualizar
+189|Instalar voidframe
+190|Instalar
+191|Un visor de fotos pequeño y rápido.
+192|Acceso directo en el escritorio
+193|Pon voidframe en el escritorio además de en el menú Inicio.
+194|Abrir imágenes con voidframe
+195|Añade voidframe a «Abrir con» para JPEG, PNG, WebP, HEIF, RAW y otras imágenes.
+196|Se instala solo para ti. No hacen falta permisos de administrador.
+197|¿Quitar voidframe?
+198|Esto quita voidframe, sus accesos directos y su lugar en «Abrir con». Tus imágenes se quedan donde están.
+199|Eliminar también mis ajustes
+200|Tu tema, carpetas de la biblioteca, favoritas e imágenes recientes.
+201|Conservar
+202|Quitando voidframe…
+203|Actualizando voidframe…
+204|Instalando voidframe…
+205|Tarda unos segundos.
+206|voidframe está listo
+207|Lo encontrarás en el menú Inicio, o ábrelo ahora.
+208|Abrir voidframe
+209|Se quitó voidframe
+210|Gracias por probarlo.
+211|No se pudo quitar voidframe
+212|La instalación no pudo terminar
+213|Reintentar
+214|Cerrando voidframe…
+215|Añadiendo voidframe al menú Inicio…
+216|Copiando voidframe…
+217|voidframe sigue abierto. Ciérralo e inténtalo de nuevo.
+218|Windows no dejó quitar voidframe. Cierra voidframe e inténtalo de nuevo.
+219|Imagen anterior / siguiente
+220|Primera / última imagen
+221|Acercar / alejar
+222|Ajustar a la ventana
+223|Tamaño real
+224|Ajustar o tamaño real
+225|Guardar cambios
+226|Pausar la presentación
+227|Abrir imágenes
+228|Sistema
+229|Claro
+230|Oscuro

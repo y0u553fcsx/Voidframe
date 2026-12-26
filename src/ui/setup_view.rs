@@ -680,7 +680,9 @@ fn body(s: &SetupState, w: f32) -> El {
                         .center_y()
                         .cursor(Cursor::Pointer)
                         .hover_fill(ink(0.04))
-                        .on_press(|_: &mut SetupState| setup::open_default_apps())
+                        .on_press(|_: &mut SetupState| {
+                            crate::defaults::choose();
+                        })
                         .child(icon(&IMAGE, 16.0).color(rgb(AMBER)).a11y_hidden())
                         .child(
                             col()

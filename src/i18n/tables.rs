@@ -209,8 +209,8 @@ pub(super) const AR: &[(&str, &str)] = &[
         "اختر سمة الألوان وهل تكون فاتحة أم داكنة",
     ),
     (
-        "The mouse wheel, filmstrip, slideshow and deleting",
-        "عجلة الفأرة وشريط الصور وعرض الشرائح والحذف",
+        "The default viewer, mouse wheel, filmstrip, slideshow and deleting",
+        "العارض الافتراضي وعجلة الفأرة وشريط الصور وعرض الشرائح والحذف",
     ),
     (
         "The folders voidframe watches for pictures",
@@ -234,6 +234,25 @@ pub(super) const AR: &[(&str, &str)] = &[
     (
         "{name} · {n} themes from OpenCode, each with a light and dark version",
         "{name} · {n} سمة من OpenCode، لكل منها نسخة فاتحة وداكنة",
+    ),
+    (
+        "Your pictures open with voidframe.",
+        "تُفتح صورك باستخدام voidframe.",
+    ),
+    ("Change…", "تغيير…"),
+    (
+        "Opens Windows' Default apps, where you choose it.",
+        "يفتح «التطبيقات الافتراضية» في Windows لتختاره هناك.",
+    ),
+    ("Make default", "تعيين كافتراضي"),
+    ("Default photo viewer", "عارض الصور الافتراضي"),
+    (
+        "Make voidframe your default photo viewer",
+        "اجعل voidframe عارض الصور الافتراضي",
+    ),
+    (
+        "Couldn't open Windows' Default apps.",
+        "تعذر فتح التطبيقات الافتراضية في Windows.",
     ),
     ("Zoom", "تكبير/تصغير"),
     ("General", "عام"),
@@ -293,7 +312,6 @@ pub(super) const AR: &[(&str, &str)] = &[
     ),
     ("Install voidframe in", "تثبيت voidframe في"),
     ("Install in", "التثبيت في"),
-    ("Change…", "تغيير…"),
     ("Setup", "الإعداد"),
     ("Update voidframe", "تحديث voidframe"),
     ("Update", "تحديث"),
@@ -336,14 +354,6 @@ pub(super) const AR: &[(&str, &str)] = &[
     (
         "Find it in the Start menu, or open it now.",
         "ستجده في قائمة ابدأ، أو افتحه الآن.",
-    ),
-    (
-        "Make voidframe your default photo viewer",
-        "اجعل voidframe عارض الصور الافتراضي",
-    ),
-    (
-        "Opens Windows' Default apps, where you choose it.",
-        "يفتح «التطبيقات الافتراضية» في Windows لتختاره هناك.",
     ),
     ("Open voidframe", "افتح voidframe"),
     ("voidframe was removed", "تمت إزالة voidframe"),
@@ -579,8 +589,8 @@ pub(super) const ZH: &[(&str, &str)] = &[
         "选择颜色主题，以及使用浅色还是深色",
     ),
     (
-        "The mouse wheel, filmstrip, slideshow and deleting",
-        "鼠标滚轮、缩略图栏、幻灯片放映和删除",
+        "The default viewer, mouse wheel, filmstrip, slideshow and deleting",
+        "默认查看器、鼠标滚轮、胶片栏、幻灯片放映和删除",
     ),
     (
         "The folders voidframe watches for pictures",
@@ -604,6 +614,25 @@ pub(super) const ZH: &[(&str, &str)] = &[
     (
         "{name} · {n} themes from OpenCode, each with a light and dark version",
         "{name} · 来自 OpenCode 的 {n} 个主题，每个都有浅色和深色版本",
+    ),
+    (
+        "Your pictures open with voidframe.",
+        "你的图片使用 voidframe 打开。",
+    ),
+    ("Change…", "更改…"),
+    (
+        "Opens Windows' Default apps, where you choose it.",
+        "打开 Windows 的“默认应用”，在那里选择它。",
+    ),
+    ("Make default", "设为默认"),
+    ("Default photo viewer", "默认照片查看器"),
+    (
+        "Make voidframe your default photo viewer",
+        "将 voidframe 设为默认图片查看器",
+    ),
+    (
+        "Couldn't open Windows' Default apps.",
+        "无法打开 Windows 的默认应用。",
     ),
     ("Zoom", "缩放"),
     ("General", "常规"),
@@ -663,7 +692,6 @@ pub(super) const ZH: &[(&str, &str)] = &[
     ),
     ("Install voidframe in", "将 voidframe 安装到"),
     ("Install in", "安装位置"),
-    ("Change…", "更改…"),
     ("Setup", "安装程序"),
     ("Update voidframe", "更新 voidframe"),
     ("Update", "更新"),
@@ -703,14 +731,6 @@ pub(super) const ZH: &[(&str, &str)] = &[
     (
         "Find it in the Start menu, or open it now.",
         "可在开始菜单中找到它，或者现在就打开。",
-    ),
-    (
-        "Make voidframe your default photo viewer",
-        "将 voidframe 设为默认图片查看器",
-    ),
-    (
-        "Opens Windows' Default apps, where you choose it.",
-        "打开 Windows 的“默认应用”，在那里选择它。",
     ),
     ("Open voidframe", "打开 voidframe"),
     ("voidframe was removed", "voidframe 已移除"),
@@ -970,8 +990,8 @@ pub(super) const ES: &[(&str, &str)] = &[
         "Elige el tema de color y si es claro u oscuro",
     ),
     (
-        "The mouse wheel, filmstrip, slideshow and deleting",
-        "La rueda del ratón, la tira de imágenes, la presentación y la eliminación",
+        "The default viewer, mouse wheel, filmstrip, slideshow and deleting",
+        "El visor predeterminado, la rueda del ratón, la tira de imágenes, la presentación y la eliminación",
     ),
     (
         "The folders voidframe watches for pictures",
@@ -995,6 +1015,25 @@ pub(super) const ES: &[(&str, &str)] = &[
     (
         "{name} · {n} themes from OpenCode, each with a light and dark version",
         "{name} · {n} temas de OpenCode, cada uno con versión clara y oscura",
+    ),
+    (
+        "Your pictures open with voidframe.",
+        "Tus imágenes se abren con voidframe.",
+    ),
+    ("Change…", "Cambiar…"),
+    (
+        "Opens Windows' Default apps, where you choose it.",
+        "Abre Aplicaciones predeterminadas de Windows, donde puedes elegirlo.",
+    ),
+    ("Make default", "Predeterminar"),
+    ("Default photo viewer", "Visor de fotos predeterminado"),
+    (
+        "Make voidframe your default photo viewer",
+        "Haz de voidframe tu visor de fotos predeterminado",
+    ),
+    (
+        "Couldn't open Windows' Default apps.",
+        "No se pudieron abrir las aplicaciones predeterminadas de Windows.",
     ),
     ("Zoom", "Zoom"),
     ("General", "General"),
@@ -1063,7 +1102,6 @@ pub(super) const ES: &[(&str, &str)] = &[
     ),
     ("Install voidframe in", "Instalar voidframe en"),
     ("Install in", "Instalar en"),
-    ("Change…", "Cambiar…"),
     ("Setup", "Instalación"),
     ("Update voidframe", "Actualizar voidframe"),
     ("Update", "Actualizar"),
@@ -1109,14 +1147,6 @@ pub(super) const ES: &[(&str, &str)] = &[
     (
         "Find it in the Start menu, or open it now.",
         "Lo encontrarás en el menú Inicio, o ábrelo ahora.",
-    ),
-    (
-        "Make voidframe your default photo viewer",
-        "Haz de voidframe tu visor de fotos predeterminado",
-    ),
-    (
-        "Opens Windows' Default apps, where you choose it.",
-        "Abre Aplicaciones predeterminadas de Windows, donde puedes elegirlo.",
     ),
     ("Open voidframe", "Abrir voidframe"),
     ("voidframe was removed", "Se quitó voidframe"),
@@ -1376,8 +1406,8 @@ pub(super) const FR: &[(&str, &str)] = &[
         "Choisissez le thème de couleurs, clair ou sombre",
     ),
     (
-        "The mouse wheel, filmstrip, slideshow and deleting",
-        "La molette, la pellicule, le diaporama et la suppression",
+        "The default viewer, mouse wheel, filmstrip, slideshow and deleting",
+        "La visionneuse par défaut, la molette, la pellicule, le diaporama et la suppression",
     ),
     (
         "The folders voidframe watches for pictures",
@@ -1401,6 +1431,25 @@ pub(super) const FR: &[(&str, &str)] = &[
     (
         "{name} · {n} themes from OpenCode, each with a light and dark version",
         "{name} · {n} thèmes d’OpenCode, chacun en version claire et sombre",
+    ),
+    (
+        "Your pictures open with voidframe.",
+        "Vos images s'ouvrent avec voidframe.",
+    ),
+    ("Change…", "Modifier…"),
+    (
+        "Opens Windows' Default apps, where you choose it.",
+        "Ouvre les Applications par défaut de Windows, où vous le choisissez.",
+    ),
+    ("Make default", "Définir par défaut"),
+    ("Default photo viewer", "Visionneuse de photos par défaut"),
+    (
+        "Make voidframe your default photo viewer",
+        "Faire de voidframe votre visionneuse par défaut",
+    ),
+    (
+        "Couldn't open Windows' Default apps.",
+        "Impossible d'ouvrir les applications par défaut de Windows.",
     ),
     ("Zoom", "Zoom"),
     ("General", "Général"),
@@ -1472,7 +1521,6 @@ pub(super) const FR: &[(&str, &str)] = &[
     ),
     ("Install voidframe in", "Installer voidframe dans"),
     ("Install in", "Installer dans"),
-    ("Change…", "Modifier…"),
     ("Setup", "Installation"),
     ("Update voidframe", "Mettre à jour voidframe"),
     ("Update", "Mettre à jour"),
@@ -1518,14 +1566,6 @@ pub(super) const FR: &[(&str, &str)] = &[
     (
         "Find it in the Start menu, or open it now.",
         "Retrouvez-le dans le menu Démarrer, ou ouvrez-le maintenant.",
-    ),
-    (
-        "Make voidframe your default photo viewer",
-        "Faire de voidframe votre visionneuse par défaut",
-    ),
-    (
-        "Opens Windows' Default apps, where you choose it.",
-        "Ouvre les Applications par défaut de Windows, où vous le choisissez.",
     ),
     ("Open voidframe", "Ouvrir voidframe"),
     ("voidframe was removed", "voidframe a été supprimé"),
@@ -1794,8 +1834,8 @@ pub(super) const DE: &[(&str, &str)] = &[
         "Wähle das Farbthema und ob es hell oder dunkel ist",
     ),
     (
-        "The mouse wheel, filmstrip, slideshow and deleting",
-        "Mausrad, Filmstreifen, Diashow und Löschen",
+        "The default viewer, mouse wheel, filmstrip, slideshow and deleting",
+        "Standardanzeige, Mausrad, Filmstreifen, Diashow und Löschen",
     ),
     (
         "The folders voidframe watches for pictures",
@@ -1819,6 +1859,25 @@ pub(super) const DE: &[(&str, &str)] = &[
     (
         "{name} · {n} themes from OpenCode, each with a light and dark version",
         "{name} · {n} Themen von OpenCode, jeweils in Hell und Dunkel",
+    ),
+    (
+        "Your pictures open with voidframe.",
+        "Deine Bilder werden mit voidframe geöffnet.",
+    ),
+    ("Change…", "Ändern…"),
+    (
+        "Opens Windows' Default apps, where you choose it.",
+        "Öffnet die Standard-Apps von Windows, wo du es auswählst.",
+    ),
+    ("Make default", "Als Standard"),
+    ("Default photo viewer", "Standard-Fotoanzeige"),
+    (
+        "Make voidframe your default photo viewer",
+        "voidframe als Standard-Fotobetrachter festlegen",
+    ),
+    (
+        "Couldn't open Windows' Default apps.",
+        "Die Standard-Apps von Windows konnten nicht geöffnet werden.",
     ),
     ("Zoom", "Zoom"),
     ("General", "Allgemein"),
@@ -1887,7 +1946,6 @@ pub(super) const DE: &[(&str, &str)] = &[
     ),
     ("Install voidframe in", "voidframe installieren in"),
     ("Install in", "Installieren in"),
-    ("Change…", "Ändern…"),
     ("Setup", "Einrichtung"),
     ("Update voidframe", "voidframe aktualisieren"),
     ("Update", "Aktualisieren"),
@@ -1939,14 +1997,6 @@ pub(super) const DE: &[(&str, &str)] = &[
     (
         "Find it in the Start menu, or open it now.",
         "Du findest es im Startmenü – oder öffne es jetzt.",
-    ),
-    (
-        "Make voidframe your default photo viewer",
-        "voidframe als Standard-Fotobetrachter festlegen",
-    ),
-    (
-        "Opens Windows' Default apps, where you choose it.",
-        "Öffnet die Standard-Apps von Windows, wo du es auswählst.",
     ),
     ("Open voidframe", "voidframe öffnen"),
     ("voidframe was removed", "voidframe wurde entfernt"),
@@ -2215,8 +2265,8 @@ pub(super) const PT: &[(&str, &str)] = &[
         "Escolha o tema de cores e se ele é claro ou escuro",
     ),
     (
-        "The mouse wheel, filmstrip, slideshow and deleting",
-        "A roda do mouse, a tira de imagens, a apresentação e a exclusão",
+        "The default viewer, mouse wheel, filmstrip, slideshow and deleting",
+        "O visualizador padrão, a roda do mouse, a tira de imagens, a apresentação e a exclusão",
     ),
     (
         "The folders voidframe watches for pictures",
@@ -2240,6 +2290,25 @@ pub(super) const PT: &[(&str, &str)] = &[
     (
         "{name} · {n} themes from OpenCode, each with a light and dark version",
         "{name} · {n} temas do OpenCode, cada um com versão clara e escura",
+    ),
+    (
+        "Your pictures open with voidframe.",
+        "Suas imagens abrem com o voidframe.",
+    ),
+    ("Change…", "Alterar…"),
+    (
+        "Opens Windows' Default apps, where you choose it.",
+        "Abre os Aplicativos padrão do Windows, onde você o escolhe.",
+    ),
+    ("Make default", "Tornar padrão"),
+    ("Default photo viewer", "Visualizador de fotos padrão"),
+    (
+        "Make voidframe your default photo viewer",
+        "Tornar o voidframe seu visualizador padrão",
+    ),
+    (
+        "Couldn't open Windows' Default apps.",
+        "Não foi possível abrir os Aplicativos padrão do Windows.",
     ),
     ("Zoom", "Zoom"),
     ("General", "Geral"),
@@ -2308,7 +2377,6 @@ pub(super) const PT: &[(&str, &str)] = &[
     ),
     ("Install voidframe in", "Instalar o voidframe em"),
     ("Install in", "Instalar em"),
-    ("Change…", "Alterar…"),
     ("Setup", "Instalação"),
     ("Update voidframe", "Atualizar o voidframe"),
     ("Update", "Atualizar"),
@@ -2357,14 +2425,6 @@ pub(super) const PT: &[(&str, &str)] = &[
     (
         "Find it in the Start menu, or open it now.",
         "Ele está no menu Iniciar, ou abra agora.",
-    ),
-    (
-        "Make voidframe your default photo viewer",
-        "Tornar o voidframe seu visualizador padrão",
-    ),
-    (
-        "Opens Windows' Default apps, where you choose it.",
-        "Abre os Aplicativos padrão do Windows, onde você o escolhe.",
     ),
     ("Open voidframe", "Abrir o voidframe"),
     ("voidframe was removed", "O voidframe foi removido"),
@@ -2621,8 +2681,8 @@ pub(super) const RU: &[(&str, &str)] = &[
         "Выберите цветовую тему и светлый или тёмный вариант",
     ),
     (
-        "The mouse wheel, filmstrip, slideshow and deleting",
-        "Колесо мыши, лента миниатюр, слайд-шоу и удаление",
+        "The default viewer, mouse wheel, filmstrip, slideshow and deleting",
+        "Просмотр по умолчанию, колесо мыши, лента, слайд-шоу и удаление",
     ),
     (
         "The folders voidframe watches for pictures",
@@ -2646,6 +2706,25 @@ pub(super) const RU: &[(&str, &str)] = &[
     (
         "{name} · {n} themes from OpenCode, each with a light and dark version",
         "{name} · тем из OpenCode: {n}, у каждой есть светлый и тёмный вариант",
+    ),
+    (
+        "Your pictures open with voidframe.",
+        "Ваши изображения открываются в voidframe.",
+    ),
+    ("Change…", "Изменить…"),
+    (
+        "Opens Windows' Default apps, where you choose it.",
+        "Откроет «Приложения по умолчанию» в Windows, где его можно выбрать.",
+    ),
+    ("Make default", "По умолчанию"),
+    ("Default photo viewer", "Просмотр фото по умолчанию"),
+    (
+        "Make voidframe your default photo viewer",
+        "Сделать voidframe просмотрщиком по умолчанию",
+    ),
+    (
+        "Couldn't open Windows' Default apps.",
+        "Не удалось открыть приложения по умолчанию Windows.",
     ),
     ("Zoom", "Масштаб"),
     ("General", "Общие"),
@@ -2714,7 +2793,6 @@ pub(super) const RU: &[(&str, &str)] = &[
     ),
     ("Install voidframe in", "Установить voidframe в"),
     ("Install in", "Папка установки"),
-    ("Change…", "Изменить…"),
     ("Setup", "Установка"),
     ("Update voidframe", "Обновление voidframe"),
     ("Update", "Обновить"),
@@ -2760,14 +2838,6 @@ pub(super) const RU: &[(&str, &str)] = &[
     (
         "Find it in the Start menu, or open it now.",
         "Он есть в меню «Пуск» — или откройте его сейчас.",
-    ),
-    (
-        "Make voidframe your default photo viewer",
-        "Сделать voidframe просмотрщиком по умолчанию",
-    ),
-    (
-        "Opens Windows' Default apps, where you choose it.",
-        "Откроет «Приложения по умолчанию» в Windows, где его можно выбрать.",
     ),
     ("Open voidframe", "Открыть voidframe"),
     ("voidframe was removed", "voidframe удалён"),
@@ -3030,8 +3100,8 @@ pub(super) const JA: &[(&str, &str)] = &[
         "カラーテーマと、ライトかダークかを選びます",
     ),
     (
-        "The mouse wheel, filmstrip, slideshow and deleting",
-        "マウスホイール、フィルムストリップ、スライドショー、削除",
+        "The default viewer, mouse wheel, filmstrip, slideshow and deleting",
+        "既定のビューアー、マウスホイール、フィルムストリップ、スライドショー、削除",
     ),
     (
         "The folders voidframe watches for pictures",
@@ -3058,6 +3128,25 @@ pub(super) const JA: &[(&str, &str)] = &[
     (
         "{name} · {n} themes from OpenCode, each with a light and dark version",
         "{name} · OpenCode の {n} 個のテーマ、それぞれライトとダーク付き",
+    ),
+    (
+        "Your pictures open with voidframe.",
+        "画像は voidframe で開きます。",
+    ),
+    ("Change…", "変更…"),
+    (
+        "Opens Windows' Default apps, where you choose it.",
+        "Windows の「既定のアプリ」を開きます。そこで選んでください。",
+    ),
+    ("Make default", "既定にする"),
+    ("Default photo viewer", "既定のフォトビューアー"),
+    (
+        "Make voidframe your default photo viewer",
+        "voidframe を既定のフォトビューアーにする",
+    ),
+    (
+        "Couldn't open Windows' Default apps.",
+        "Windows の既定のアプリを開けませんでした。",
     ),
     ("Zoom", "ズーム"),
     ("General", "全般"),
@@ -3117,7 +3206,6 @@ pub(super) const JA: &[(&str, &str)] = &[
     ),
     ("Install voidframe in", "voidframe のインストール先"),
     ("Install in", "インストール先"),
-    ("Change…", "変更…"),
     ("Setup", "セットアップ"),
     ("Update voidframe", "voidframe をアップデート"),
     ("Update", "アップデート"),
@@ -3163,14 +3251,6 @@ pub(super) const JA: &[(&str, &str)] = &[
     (
         "Find it in the Start menu, or open it now.",
         "スタート メニューから起動するか、今すぐ開けます。",
-    ),
-    (
-        "Make voidframe your default photo viewer",
-        "voidframe を既定のフォトビューアーにする",
-    ),
-    (
-        "Opens Windows' Default apps, where you choose it.",
-        "Windows の「既定のアプリ」を開きます。そこで選んでください。",
     ),
     ("Open voidframe", "voidframe を開く"),
     ("voidframe was removed", "voidframe を削除しました"),
@@ -3430,8 +3510,8 @@ pub(super) const TR: &[(&str, &str)] = &[
         "Renk temasını ve açık mı koyu mu olacağını seç",
     ),
     (
-        "The mouse wheel, filmstrip, slideshow and deleting",
-        "Fare tekerleği, film şeridi, slayt gösterisi ve silme",
+        "The default viewer, mouse wheel, filmstrip, slideshow and deleting",
+        "Varsayılan görüntüleyici, fare tekerleği, film şeridi, slayt gösterisi ve silme",
     ),
     (
         "The folders voidframe watches for pictures",
@@ -3455,6 +3535,25 @@ pub(super) const TR: &[(&str, &str)] = &[
     (
         "{name} · {n} themes from OpenCode, each with a light and dark version",
         "{name} · OpenCode'dan {n} tema, her birinin açık ve koyu sürümü var",
+    ),
+    (
+        "Your pictures open with voidframe.",
+        "Resimlerin voidframe ile açılıyor.",
+    ),
+    ("Change…", "Değiştir…"),
+    (
+        "Opens Windows' Default apps, where you choose it.",
+        "Windows'un Varsayılan uygulamalar sayfasını açar, orada seçersin.",
+    ),
+    ("Make default", "Varsayılan yap"),
+    ("Default photo viewer", "Varsayılan fotoğraf görüntüleyici"),
+    (
+        "Make voidframe your default photo viewer",
+        "voidframe'i varsayılan fotoğraf görüntüleyiciniz yapın",
+    ),
+    (
+        "Couldn't open Windows' Default apps.",
+        "Windows varsayılan uygulamaları açılamadı.",
     ),
     ("Zoom", "Yakınlaştırma"),
     ("General", "Genel"),
@@ -3517,7 +3616,6 @@ pub(super) const TR: &[(&str, &str)] = &[
     ),
     ("Install voidframe in", "voidframe'in yükleneceği yer"),
     ("Install in", "Yükleme konumu"),
-    ("Change…", "Değiştir…"),
     ("Setup", "Kurulum"),
     ("Update voidframe", "voidframe'i güncelle"),
     ("Update", "Güncelle"),
@@ -3560,14 +3658,6 @@ pub(super) const TR: &[(&str, &str)] = &[
     (
         "Find it in the Start menu, or open it now.",
         "Başlat menüsünde bulabilir ya da şimdi açabilirsin.",
-    ),
-    (
-        "Make voidframe your default photo viewer",
-        "voidframe'i varsayılan fotoğraf görüntüleyiciniz yapın",
-    ),
-    (
-        "Opens Windows' Default apps, where you choose it.",
-        "Windows'un Varsayılan uygulamalar sayfasını açar, orada seçersin.",
     ),
     ("Open voidframe", "voidframe'i aç"),
     ("voidframe was removed", "voidframe kaldırıldı"),

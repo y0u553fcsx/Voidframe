@@ -30,7 +30,9 @@ fn tab_icon(tab: SettingsTab) -> &'static Icon {
 fn tab_about(tab: SettingsTab) -> &'static str {
     match tab {
         SettingsTab::Appearance => t("Choose the color theme and whether it is light or dark"),
-        SettingsTab::Viewing => t("The mouse wheel, filmstrip, slideshow and deleting"),
+        SettingsTab::Viewing => {
+            t("The default viewer, mouse wheel, filmstrip, slideshow and deleting")
+        }
         SettingsTab::Library => t("The folders voidframe watches for pictures"),
         SettingsTab::Shortcuts => t("Every keyboard shortcut"),
         SettingsTab::About => t("Version and credits"),
@@ -44,7 +46,7 @@ fn tab_words(tab: SettingsTab) -> &'static str {
             "theme color colour mode dark light system palette dracula nord catppuccin"
         }
         SettingsTab::Viewing => {
-            "scroll zoom wheel filmstrip thumbnails slideshow seconds delete recycle confirm top pin"
+            "default viewer open with app scroll zoom wheel filmstrip thumbnails slideshow seconds delete recycle confirm top pin"
         }
         SettingsTab::Library => "folders watch scan rescan pictures photos add remove",
         SettingsTab::Shortcuts => "keys keyboard hotkeys",
@@ -528,6 +530,33 @@ fn appearance(s: &State, pane_w: f32, dark: bool) -> El {
         .child(grid)
 }
 
+/// Whether pictures open with voidframe, and the way to make them.
+fn default_viewer() -> El {
+    let (about, action) = if crate::defaults::is_default() {
+        (t("Your pictures open with voidframe."), t("Change…"))
+    } else {
+        (
+            t("Opens Windows' Default apps, where you choose it."),
+            t("Make default"),
+        )
+    };
+    setting(
+        "setting-default",
+        t("Default photo viewer"),
+        about,
+        small_button(
+            "make-default",
+            t("Make voidframe your default photo viewer"),
+            action,
+        )
+        .on_press(|s: &mut State| {
+            if !crate::defaults::choose() {
+                s.toast(t("Couldn't open Windows' Default apps."));
+            }
+        }),
+    )
+}
+
 fn viewing(s: &State) -> El {
     let seconds = SLIDE_CHOICES
         .iter()
@@ -543,6 +572,7 @@ fn viewing(s: &State) -> El {
         .w_full()
         .child(heading(t("General"), None))
         .child(group(vec![
+            default_viewer(),
             setting(
                 "setting-wheel",
                 t("Mouse wheel"),

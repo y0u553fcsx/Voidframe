@@ -1,6 +1,6 @@
 [package]
 name = "voidframe"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "A small, fast photo viewer for Windows, built with Rust and Rune."
 license = "MIT"
