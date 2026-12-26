@@ -6,6 +6,8 @@
 
 **A small, fast photo viewer for Windows.**
 
+Made by [@y0u553fcsx](https://github.com/y0u553fcsx)
+
 [![Release](https://img.shields.io/github/v/release/y0u553fcsx/voidframe?label=release&color=1f5eff)](https://github.com/y0u553fcsx/voidframe/releases/latest)
 [![CI](https://github.com/y0u553fcsx/voidframe/actions/workflows/ci.yml/badge.svg)](https://github.com/y0u553fcsx/voidframe/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1f5eff)](LICENSE)
@@ -13,6 +15,7 @@
 
 [**Download**](https://github.com/y0u553fcsx/voidframe/releases/latest) ·
 [Features](#features) ·
+[Space preview](#preview-with-the-space-key) ·
 [Formats](#supported-formats) ·
 [Shortcuts](#keyboard-shortcuts) ·
 [Building](#building-from-source)
@@ -37,12 +40,31 @@ voidframe opens your pictures quickly and stays out of the way. It covers everyd
 ## Features
 
 - **Viewing.** Page through a folder with the arrow keys or the filmstrip, zoom at the pointer, pan by dragging, go fullscreen or run a slideshow. Large pictures open as a preview and load at full resolution as you zoom in.
-- **Preview with Space.** Select a picture in File Explorer or on the desktop and press <kbd>Space</kbd> to see it without opening voidframe. Press it again to close.
+- **Preview with Space.** Select a picture in File Explorer or on the desktop and press <kbd>Space</kbd> to see it without opening voidframe. [How it works](#preview-with-the-space-key).
 - **Editing.** Crop freely or to a fixed shape, rotate, flip, and adjust brightness, contrast, color and warmth. Nothing is written until you choose **Save** or **Save a copy**, and rotating a JPEG loses no quality.
 - **Library.** Add the folders where you keep pictures, then search, sort and mark favorites across all of them.
 - **Details.** See the camera, lens, exposure and date a picture was taken.
 - **Everyday actions.** Copy, delete to the Recycle Bin, set as desktop background, show in folder, keep the window on top.
 - **Appearance.** 47 color themes, each in light and dark, and an interface in ten languages: English, Arabic, Chinese, French, German, Japanese, Portuguese, Russian, Spanish and Turkish.
+
+## Preview with the Space key
+
+Look at a picture without opening voidframe: select it in File Explorer or on the desktop and press <kbd>Space</kbd>. Press <kbd>Space</kbd> again and it's gone.
+
+<div align="center">
+<img src="docs/screenshots/preview.png" width="620" alt="The Space preview showing a picture, with its name and size below it">
+</div>
+
+**Turn it on** in **Settings › Viewing › Preview with Space** (version 0.1.2 or later). It's off until you do.
+
+| While the preview is open | Keys |
+| --- | --- |
+| Move to another picture | Arrow keys |
+| Close it | <kbd>Space</kbd>, <kbd>Esc</kbd> or a click |
+
+Animated GIFs play, and the preview uses your voidframe theme and language. <kbd>Space</kbd> works as usual while you rename a file, search, or type a name to jump to it.
+
+This keeps a small voidframe process running in the background, started when you sign in. It listens for keys only while File Explorer or the desktop is in front, stores and sends nothing, and stops when you switch the setting off.
 
 ## Screenshots
 
@@ -71,12 +93,6 @@ In voidframe, open **Settings › Viewing** and choose **Make default**. Windows
 
 > [!NOTE]
 > The files are not code-signed, so Windows SmartScreen may show a warning the first time. Choose **More info › Run anyway** to continue. You can check a download against `SHA256SUMS.txt` in the release with `Get-FileHash <file>`.
-
-### Preview with the Space key
-
-In voidframe, open **Settings › Viewing** and switch on **Preview with Space**. Then select a picture in File Explorer or on the desktop and press <kbd>Space</kbd>. The arrow keys move to other pictures while the preview is open; <kbd>Space</kbd>, <kbd>Esc</kbd> or a click closes it.
-
-This keeps a small voidframe process running in the background, started when you sign in. It listens for keys only while File Explorer or the desktop is in front, stores and sends nothing, and stops when you switch the setting off.
 
 ### Updates
 
@@ -211,4 +227,4 @@ Scenes are listed in `src/main.rs`. `VOIDFRAME_LIBRARY=<folder>` fills the libra
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) © 2026 [y0u553fcsx](https://github.com/y0u553fcsx). Parts from voidreel © 2026 [m4hmvd](https://github.com/m4hmvd).
