@@ -1,4 +1,4 @@
-#![deny(unsafe_code)] // allowed only in `wic.rs` and `win.rs`, for the Windows calls Rune lacks
+#![deny(unsafe_code)] // allowed only where a module calls Windows for what Rune lacks
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 mod crash;
@@ -8,6 +8,7 @@ mod i18n;
 mod library;
 mod loader;
 mod photos;
+mod preview;
 mod setup;
 mod theme;
 mod themes;
@@ -867,6 +868,12 @@ impl State {
 
     /// Flips one of the on/off settings, by its key in the settings file.
     pub(crate) fn flip_setting(&mut self, key: &'static str) {
+        if key == "space_preview" {
+            if !preview::set_on(!preview::is_on()) {
+                self.toast(t("Couldn't change the preview setting."));
+            }
+            return;
+        }
         let flag = match key {
             "filmstrip" => &mut self.filmstrip,
             "wheel_zooms" => &mut self.wheel_zooms,
@@ -1331,6 +1338,7 @@ fn main() {
     match setup::mode() {
         setup::Mode::App => {}
         setup::Mode::Quiet => setup::run_quiet(),
+        setup::Mode::Preview => return preview::run(),
         mode => {
             rune::set_app_icon_resource(1);
             ui::setup_view::run(mode);

@@ -241,3 +241,7 @@
 241|Système
 242|Clair
 243|Sombre
+244|Aperçu avec Espace
+245|Sélectionnez une image dans l’Explorateur de fichiers ou sur le bureau et appuyez sur Espace pour la voir, puis à nouveau pour la fermer. Démarre avec Windows.
+246|Impossible de modifier le réglage de l’aperçu.
+247|Aperçu dans l’Explorateur de fichiers

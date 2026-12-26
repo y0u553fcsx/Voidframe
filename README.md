@@ -37,6 +37,7 @@ voidframe opens your pictures quickly and stays out of the way. It covers everyd
 ## Features
 
 - **Viewing.** Page through a folder with the arrow keys or the filmstrip, zoom at the pointer, pan by dragging, go fullscreen or run a slideshow. Large pictures open as a preview and load at full resolution as you zoom in.
+- **Preview with Space.** Select a picture in File Explorer or on the desktop and press <kbd>Space</kbd> to see it without opening voidframe. Press it again to close.
 - **Editing.** Crop freely or to a fixed shape, rotate, flip, and adjust brightness, contrast, color and warmth. Nothing is written until you choose **Save** or **Save a copy**, and rotating a JPEG loses no quality.
 - **Library.** Add the folders where you keep pictures, then search, sort and mark favorites across all of them.
 - **Details.** See the camera, lens, exposure and date a picture was taken.
@@ -71,6 +72,12 @@ In voidframe, open **Settings › Viewing** and choose **Make default**. Windows
 > [!NOTE]
 > The files are not code-signed, so Windows SmartScreen may show a warning the first time. Choose **More info › Run anyway** to continue. You can check a download against `SHA256SUMS.txt` in the release with `Get-FileHash <file>`.
 
+### Preview with the Space key
+
+In voidframe, open **Settings › Viewing** and switch on **Preview with Space**. Then select a picture in File Explorer or on the desktop and press <kbd>Space</kbd>. The arrow keys move to other pictures while the preview is open; <kbd>Space</kbd>, <kbd>Esc</kbd> or a click closes it.
+
+This keeps a small voidframe process running in the background, started when you sign in. It listens for keys only while File Explorer or the desktop is in front, stores and sends nothing, and stops when you switch the setting off.
+
 ### Updates
 
 Open **Settings › About** and choose **Check for updates**. If there is a newer release, **Update now** downloads its installer from GitHub, checks it against the published SHA-256, installs it and opens voidframe again. Your settings stay as they are. The portable version opens the download page instead.
@@ -96,6 +103,7 @@ If a format needs an extension, voidframe tells you which one. Copies are saved 
 | Fit to window / actual size / switch | <kbd>0</kbd> / <kbd>1</kbd> / <kbd>Z</kbd> |
 | Fullscreen | <kbd>F</kbd> or <kbd>F11</kbd> |
 | Slideshow / pause | <kbd>F5</kbd> or <kbd>S</kbd> / <kbd>Space</kbd> |
+| Preview in File Explorer, when switched on | <kbd>Space</kbd> |
 | Edit | <kbd>E</kbd> |
 | Rotate right / left | <kbd>R</kbd> / <kbd>Shift</kbd>+<kbd>R</kbd> |
 | Flip horizontally / vertically | <kbd>H</kbd> / <kbd>V</kbd> |
@@ -169,6 +177,7 @@ src/
   win.rs          clipboard, desktop background, always on top
   setup.rs        installer and uninstaller
   defaults.rs     the default photo viewer option
+  preview.rs      the Space key's preview in File Explorer
   update.rs       checking for and fetching updates
   ui.rs, ui/      viewer, editor, library, settings and setup windows
   i18n/, themes.rs  generated translations and themes

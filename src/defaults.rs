@@ -27,6 +27,15 @@ unsafe extern "system" {
         data: *const c_void,
         bytes: u32,
     ) -> u32;
+    fn RegGetValueW(
+        key: *mut c_void,
+        path: *const u16,
+        name: *const u16,
+        kinds: u32,
+        kind: *mut u32,
+        data: *mut c_void,
+        bytes: *mut u32,
+    ) -> u32;
     fn RegDeleteKeyValueW(key: *mut c_void, path: *const u16, name: *const u16) -> u32;
     fn RegDeleteTreeW(key: *mut c_void, path: *const u16) -> u32;
 }
@@ -44,7 +53,7 @@ unsafe extern "system" {
 }
 
 /// Writes one text value for this user, making its key when needed.
-fn set(path: &str, name: &str, value: &str) -> bool {
+pub(crate) fn set(path: &str, name: &str, value: &str) -> bool {
     const TEXT: u32 = 1;
     let (path, name, value) = (wide(path), wide(name), wide(value));
     // SAFETY: the strings end in a zero and outlive the call; `bytes` is the value's whole size.
@@ -58,6 +67,52 @@ fn set(path: &str, name: &str, value: &str) -> bool {
             (value.len() * 2) as u32,
         ) == 0
     }
+}
+
+/// Whether this user has a value called `name` under `path`.
+pub(crate) fn has_value(path: &str, name: &str) -> bool {
+    const ANY: u32 = 0xffff;
+    let (path, name) = (wide(path), wide(name));
+    let none: *mut u32 = std::ptr::null_mut();
+    // SAFETY: the strings end in a zero and outlive the call; nothing is read back.
+    unsafe {
+        RegGetValueW(
+            HKCU,
+            path.as_ptr(),
+            name.as_ptr(),
+            ANY,
+            none,
+            none.cast(),
+            none,
+        ) == 0
+    }
+}
+
+pub(crate) fn delete_value(path: &str, name: &str) {
+    let (path, name) = (wide(path), wide(name));
+    // SAFETY: the strings end in a zero and outlive the call.
+    unsafe { RegDeleteKeyValueW(HKCU, path.as_ptr(), name.as_ptr()) };
+}
+
+/// Whether Windows shows apps in dark colors.
+pub(crate) fn windows_is_dark() -> bool {
+    const NUMBER: u32 = 0x10;
+    let path = wide(r"Software\Microsoft\Windows\CurrentVersion\Themes\Personalize");
+    let name = wide("AppsUseLightTheme");
+    let (mut light, mut bytes) = (1u32, 4u32);
+    // SAFETY: the strings end in a zero, and `light` has the four bytes `bytes` says.
+    unsafe {
+        RegGetValueW(
+            HKCU,
+            path.as_ptr(),
+            name.as_ptr(),
+            NUMBER,
+            std::ptr::null_mut(),
+            (&raw mut light).cast(),
+            &raw mut bytes,
+        );
+    }
+    light == 0
 }
 
 /// Adds the voidframe at `exe` to "Open with" and to Windows' Default apps list.

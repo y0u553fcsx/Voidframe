@@ -241,3 +241,7 @@
 241|System
 242|Hell
 243|Dunkel
+244|Vorschau mit der Leertaste
+245|Wählen Sie ein Bild im Explorer oder auf dem Desktop aus und drücken Sie die Leertaste, um es zu sehen, und noch einmal, um es zu schließen. Startet mit Windows.
+246|Die Vorschau-Einstellung konnte nicht geändert werden.
+247|Vorschau im Explorer

@@ -241,3 +241,7 @@
 241|Sistema
 242|Claro
 243|Escuro
+244|Pré-visualizar com Espaço
+245|Selecione uma imagem no Explorador de Arquivos ou na área de trabalho e pressione Espaço para vê-la; pressione de novo para fechá-la. Inicia com o Windows.
+246|Não foi possível alterar a configuração da pré-visualização.
+247|Pré-visualizar no Explorador de Arquivos

@@ -409,6 +409,16 @@ pub(super) const AR: &[(&str, &str)] = &[
     ("System", "النظام"),
     ("Light", "فاتح"),
     ("Dark", "داكن"),
+    ("Preview with Space", "معاينة بمفتاح المسافة"),
+    (
+        "Select a picture in File Explorer or on the desktop and press Space to see it, then Space again to close it. Starts with Windows.",
+        "حدّد صورة في مستكشف الملفات أو على سطح المكتب واضغط على مفتاح المسافة لرؤيتها، ثم اضغط عليه مرة أخرى لإغلاقها. تبدأ مع Windows.",
+    ),
+    (
+        "Couldn't change the preview setting.",
+        "تعذّر تغيير إعداد المعاينة.",
+    ),
+    ("Preview in File Explorer", "معاينة في مستكشف الملفات"),
 ];
 
 pub(super) const ZH: &[(&str, &str)] = &[
@@ -805,6 +815,13 @@ pub(super) const ZH: &[(&str, &str)] = &[
     ("System", "系统"),
     ("Light", "浅色"),
     ("Dark", "深色"),
+    ("Preview with Space", "按空格键预览"),
+    (
+        "Select a picture in File Explorer or on the desktop and press Space to see it, then Space again to close it. Starts with Windows.",
+        "在文件资源管理器或桌面上选中图片，按空格键查看，再按一次关闭。随 Windows 启动。",
+    ),
+    ("Couldn't change the preview setting.", "无法更改预览设置。"),
+    ("Preview in File Explorer", "在文件资源管理器中预览"),
 ];
 
 pub(super) const ES: &[(&str, &str)] = &[
@@ -1255,6 +1272,19 @@ pub(super) const ES: &[(&str, &str)] = &[
     ("System", "Sistema"),
     ("Light", "Claro"),
     ("Dark", "Oscuro"),
+    ("Preview with Space", "Vista previa con Espacio"),
+    (
+        "Select a picture in File Explorer or on the desktop and press Space to see it, then Space again to close it. Starts with Windows.",
+        "Selecciona una imagen en el Explorador de archivos o en el escritorio y pulsa Espacio para verla; púlsalo otra vez para cerrarla. Se inicia con Windows.",
+    ),
+    (
+        "Couldn't change the preview setting.",
+        "No se pudo cambiar el ajuste de la vista previa.",
+    ),
+    (
+        "Preview in File Explorer",
+        "Vista previa en el Explorador de archivos",
+    ),
 ];
 
 pub(super) const FR: &[(&str, &str)] = &[
@@ -1708,6 +1738,19 @@ pub(super) const FR: &[(&str, &str)] = &[
     ("System", "Système"),
     ("Light", "Clair"),
     ("Dark", "Sombre"),
+    ("Preview with Space", "Aperçu avec Espace"),
+    (
+        "Select a picture in File Explorer or on the desktop and press Space to see it, then Space again to close it. Starts with Windows.",
+        "Sélectionnez une image dans l’Explorateur de fichiers ou sur le bureau et appuyez sur Espace pour la voir, puis à nouveau pour la fermer. Démarre avec Windows.",
+    ),
+    (
+        "Couldn't change the preview setting.",
+        "Impossible de modifier le réglage de l’aperçu.",
+    ),
+    (
+        "Preview in File Explorer",
+        "Aperçu dans l’Explorateur de fichiers",
+    ),
 ];
 
 pub(super) const DE: &[(&str, &str)] = &[
@@ -2173,6 +2216,16 @@ pub(super) const DE: &[(&str, &str)] = &[
     ("System", "System"),
     ("Light", "Hell"),
     ("Dark", "Dunkel"),
+    ("Preview with Space", "Vorschau mit der Leertaste"),
+    (
+        "Select a picture in File Explorer or on the desktop and press Space to see it, then Space again to close it. Starts with Windows.",
+        "Wählen Sie ein Bild im Explorer oder auf dem Desktop aus und drücken Sie die Leertaste, um es zu sehen, und noch einmal, um es zu schließen. Startet mit Windows.",
+    ),
+    (
+        "Couldn't change the preview setting.",
+        "Die Vorschau-Einstellung konnte nicht geändert werden.",
+    ),
+    ("Preview in File Explorer", "Vorschau im Explorer"),
 ];
 
 pub(super) const PT: &[(&str, &str)] = &[
@@ -2629,6 +2682,19 @@ pub(super) const PT: &[(&str, &str)] = &[
     ("System", "Sistema"),
     ("Light", "Claro"),
     ("Dark", "Escuro"),
+    ("Preview with Space", "Pré-visualizar com Espaço"),
+    (
+        "Select a picture in File Explorer or on the desktop and press Space to see it, then Space again to close it. Starts with Windows.",
+        "Selecione uma imagem no Explorador de Arquivos ou na área de trabalho e pressione Espaço para vê-la; pressione de novo para fechá-la. Inicia com o Windows.",
+    ),
+    (
+        "Couldn't change the preview setting.",
+        "Não foi possível alterar a configuração da pré-visualização.",
+    ),
+    (
+        "Preview in File Explorer",
+        "Pré-visualizar no Explorador de Arquivos",
+    ),
 ];
 
 pub(super) const RU: &[(&str, &str)] = &[
@@ -3073,6 +3139,16 @@ pub(super) const RU: &[(&str, &str)] = &[
     ("System", "Системная"),
     ("Light", "Светлая"),
     ("Dark", "Тёмная"),
+    ("Preview with Space", "Просмотр по пробелу"),
+    (
+        "Select a picture in File Explorer or on the desktop and press Space to see it, then Space again to close it. Starts with Windows.",
+        "Выберите изображение в Проводнике или на рабочем столе и нажмите пробел, чтобы увидеть его, и ещё раз, чтобы закрыть. Запускается вместе с Windows.",
+    ),
+    (
+        "Couldn't change the preview setting.",
+        "Не удалось изменить настройку просмотра.",
+    ),
+    ("Preview in File Explorer", "Просмотр в Проводнике"),
 ];
 
 pub(super) const JA: &[(&str, &str)] = &[
@@ -3520,6 +3596,16 @@ pub(super) const JA: &[(&str, &str)] = &[
     ("System", "システム"),
     ("Light", "ライト"),
     ("Dark", "ダーク"),
+    ("Preview with Space", "スペースキーでプレビュー"),
+    (
+        "Select a picture in File Explorer or on the desktop and press Space to see it, then Space again to close it. Starts with Windows.",
+        "エクスプローラーまたはデスクトップで画像を選択し、スペースキーを押すと表示、もう一度押すと閉じます。Windows と同時に起動します。",
+    ),
+    (
+        "Couldn't change the preview setting.",
+        "プレビューの設定を変更できませんでした。",
+    ),
+    ("Preview in File Explorer", "エクスプローラーでプレビュー"),
 ];
 
 pub(super) const TR: &[(&str, &str)] = &[
@@ -3943,4 +4029,14 @@ pub(super) const TR: &[(&str, &str)] = &[
     ("System", "Sistem"),
     ("Light", "Açık"),
     ("Dark", "Koyu"),
+    ("Preview with Space", "Boşluk tuşuyla önizleme"),
+    (
+        "Select a picture in File Explorer or on the desktop and press Space to see it, then Space again to close it. Starts with Windows.",
+        "Dosya Gezgini'nde veya masaüstünde bir resim seçip görmek için Boşluk tuşuna, kapatmak için yeniden Boşluk tuşuna basın. Windows ile başlar.",
+    ),
+    (
+        "Couldn't change the preview setting.",
+        "Önizleme ayarı değiştirilemedi.",
+    ),
+    ("Preview in File Explorer", "Dosya Gezgini'nde önizleme"),
 ];

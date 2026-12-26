@@ -241,3 +241,7 @@
 241|Sistema
 242|Claro
 243|Oscuro
+244|Vista previa con Espacio
+245|Selecciona una imagen en el Explorador de archivos o en el escritorio y pulsa Espacio para verla; púlsalo otra vez para cerrarla. Se inicia con Windows.
+246|No se pudo cambiar el ajuste de la vista previa.
+247|Vista previa en el Explorador de archivos

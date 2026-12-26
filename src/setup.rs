@@ -56,6 +56,8 @@ pub(crate) enum Mode {
     Uninstall(Option<PathBuf>),
     /// Rune's quiet install or uninstall steps (no window).
     Quiet,
+    /// The Space key's preview, waiting in the background.
+    Preview,
 }
 
 /// Works out the mode from the arguments and whether this file carries a setup footer.
@@ -89,6 +91,9 @@ fn mode_of(args: &[String], preview: Option<&str>, is_setup: impl FnOnce() -> bo
             .and_then(|i| args.get(i + 1))
             .map(PathBuf::from);
         return Mode::Uninstall(root);
+    }
+    if has(crate::preview::ARG) {
+        return Mode::Preview;
     }
     match preview {
         Some("install") => return Mode::Install,
@@ -239,6 +244,7 @@ fn install_steps(
     let spec = product(file_types);
     let place = wi::InstallLocation::resolve(&spec, Some(root))?;
     let root = place.root().to_path_buf();
+    crate::preview::stop();
     if place.running() {
         send(Event::Step("Closing voidframe…"));
         if !place.close_running(Duration::from_secs(8), true) {
@@ -262,6 +268,10 @@ fn install_steps(
     if file_types {
         // Not worth failing a finished install over: the settings page can add it later.
         crate::defaults::register(&exe);
+    }
+    if crate::preview::is_on() {
+        // It was closed to be replaced.
+        crate::preview::turn_on(&exe);
     }
     send(Event::Progress(1.0));
     Ok(exe)
@@ -311,6 +321,7 @@ pub(crate) fn uninstall(root: &Path, purge: bool, tx: &Sender<Event>) {
 pub(crate) fn run_quiet() -> ! {
     if std::env::args().any(|a| a == "--uninstall") {
         crate::defaults::unregister();
+        crate::preview::turn_off();
     }
     rune_update::win_install::run_if_asked_with_product(
         || Some(product(true)),
@@ -439,6 +450,10 @@ mod tests {
         assert_eq!(
             mode_of(&args(&["--uninstall", "--quiet"]), None, || false),
             Mode::Quiet
+        );
+        assert_eq!(
+            mode_of(&args(&["--preview"]), None, || false),
+            Mode::Preview
         );
         assert_eq!(
             mode_of(&args(&[]), Some("install"), || false),

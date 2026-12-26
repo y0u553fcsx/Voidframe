@@ -261,6 +261,8 @@ macro_rules! make {
     }};
 }
 
+pub(crate) mod explorer;
+
 /// A failed `HRESULT` (0 when an object was missing without one).
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub(crate) struct Error(i32);

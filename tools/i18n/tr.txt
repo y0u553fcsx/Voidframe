@@ -241,3 +241,7 @@
 241|Sistem
 242|Açık
 243|Koyu
+244|Boşluk tuşuyla önizleme
+245|Dosya Gezgini'nde veya masaüstünde bir resim seçip görmek için Boşluk tuşuna, kapatmak için yeniden Boşluk tuşuna basın. Windows ile başlar.
+246|Önizleme ayarı değiştirilemedi.
+247|Dosya Gezgini'nde önizleme

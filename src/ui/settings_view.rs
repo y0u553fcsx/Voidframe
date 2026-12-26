@@ -46,7 +46,7 @@ fn tab_words(tab: SettingsTab) -> &'static str {
             "theme color colour mode dark light system palette dracula nord catppuccin"
         }
         SettingsTab::Viewing => {
-            "default viewer open with app scroll zoom wheel filmstrip thumbnails slideshow seconds delete recycle confirm top pin"
+            "default viewer open with app scroll zoom wheel filmstrip thumbnails preview space explorer slideshow seconds delete recycle confirm top pin"
         }
         SettingsTab::Library => "folders watch scan rescan pictures photos add remove",
         SettingsTab::Shortcuts => "keys keyboard hotkeys",
@@ -574,6 +574,16 @@ fn viewing(s: &State) -> El {
         .child(group(vec![
             default_viewer(),
             setting(
+                "setting-preview",
+                t("Preview with Space"),
+                t("Select a picture in File Explorer or on the desktop and press Space to see it, then Space again to close it. Starts with Windows."),
+                switch(
+                    "space_preview",
+                    t("Preview with Space"),
+                    crate::preview::is_on(),
+                ),
+            ),
+            setting(
                 "setting-wheel",
                 t("Mouse wheel"),
                 t("What scrolling over a picture does. Ctrl+wheel always zooms."),
@@ -707,6 +717,7 @@ const SHORTCUTS: &[(&str, &[&str])] = &[
     ("Filmstrip", &["T"]),
     ("Slideshow", &["F5"]),
     ("Pause the slideshow", &["Space"]),
+    ("Preview in File Explorer", &["Space"]),
     ("Fullscreen", &["F"]),
     ("Open pictures", &["Ctrl", "O"]),
     ("Start page", &["Ctrl", "H"]),

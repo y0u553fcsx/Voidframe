@@ -241,3 +241,7 @@ Open pictures
 System
 Light
 Dark
+Preview with Space
+Select a picture in File Explorer or on the desktop and press Space to see it, then Space again to close it. Starts with Windows.
+Couldn't change the preview setting.
+Preview in File Explorer
