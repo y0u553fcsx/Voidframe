@@ -1,0 +1,226 @@
+Newest
+Oldest
+Name
+Largest
+Appearance
+Viewing
+Library
+Shortcuts
+About
+Free
+Original
+There are no pictures voidframe can open there.
+Animated and multi-page pictures can't be edited.
+This picture can only be saved as a copy.
+Couldn't save the picture: {why}
+Saved {name}
+Copied
+Couldn't copy the picture
+Windows couldn't delete the picture.
+Moved to the Recycle Bin
+Set as the desktop background
+Windows couldn't use this picture as the background.
+Always on top
+No longer on top
+That folder isn't available
+Watching {name}
+voidframe saves JPEG, PNG, BMP and TIFF pictures.
+Pictures
+All files
+Open picture
+The file picker couldn't open. Drop a picture here instead.
+Open a folder
+Add a folder to the library
+Save a copy
+voidframe closed unexpectedly last time. Settings › About has the crash log.
+Still saving…
+Raw
+Open {name}
+Recent
+Ctrl
+Nothing to show
+Open a picture to start
+Drop files or a folder anywhere in the window, or choose them from your computer.
+Add a folder to your library
+Drop to add
+Folders join the library. Pictures open.
+Drop to open
+Drop pictures, or a folder to look through.
+Delete this picture?
+{name} moves to the Recycle Bin.
+Delete
+Close without saving?
+One picture has changes that aren't saved.
+{n} pictures have changes that aren't saved.
+Close
+Cancel
+Settings
+Start page
+Opening picture
+Opening…
+Previous picture
+Next picture
+It was moved, renamed or deleted.
+Windows opens this type with “{name}” from the Microsoft Store.
+The file is damaged, or not a type Windows can open ({code}).
+Can't open this picture
+Open the Microsoft Store
+Unsaved changes
+Saving…
+Discard
+Save
+Filmstrip
+Remove from favorites
+Add to favorites
+Details
+Zoom out
+Actual size or fit to window
+Zoom in
+Rotate right
+Edit
+Del
+More
+Exit fullscreen
+Fullscreen
+Rotate left
+Flip horizontally
+Flip vertically
+Copy
+Save a copy…
+Show in folder
+Set as background
+Slideshow
+File
+Folder
+Type
+Dimensions
+Frames
+Size
+Modified
+Taken
+Camera
+Lens
+Exposure
+Brightness
+Contrast
+Color
+Warmth
+Crop
+Shape
+Adjust
+Reset
+Search the library
+Search
+Sort by
+1 picture
+{n} pictures
+Only favorites
+Watched folders
+Back to the picture
+Esc
+Stop watching this folder
+Stop watching
+Add folder…
+Scan again
+Add folder
+Build your library
+Add the folders where you keep pictures. voidframe finds every picture inside them each time it starts.
+Looking for pictures…
+No pictures found
+These folders have no pictures voidframe can open. Add another folder or scan again.
+No matches
+Nothing in the library matches “{query}”.
+No favorites yet
+Press L while looking at a picture to add it.
+Choose the color theme and whether it is light or dark
+The mouse wheel, filmstrip, slideshow and deleting
+The folders voidframe watches for pictures
+Every keyboard shortcut
+Version and credits
+Settings sections
+No settings match
+Back to app
+Search settings
+Same as Windows
+Language
+Color scheme
+Mode
+Follow Windows, or always use the light or dark version of the theme.
+Theme
+{name} · {n} themes from OpenCode, each with a light and dark version
+Zoom
+General
+Mouse wheel
+What scrolling over a picture does. Ctrl+wheel always zooms.
+Show the folder's other pictures under the open one.
+How long each picture stays.
+Ask before deleting
+Deleted pictures go to the Recycle Bin either way.
+Keep the window on top
+Stay above other windows. Ctrl+T switches it.
+Remove
+No folders yet. Add the folders where you keep pictures.
+{n} pictures in the library
+Scan the folders again
+Keyboard
+Version {v}
+Made with Rust
+A small, fast photo viewer for Windows, built with Rust and Rune.
+Themes from OpenCode, MIT License, © 2025 opencode
+Interface by Rune, MIT License
+Pictures decoded by Windows
+Typeset in Inter
+Made for looking, not for waiting.
+voidframe on GitHub
+Open the last crash log
+Windows didn't say where programs go.
+Install voidframe in
+Install in
+Change…
+Setup
+Update voidframe
+Update
+Install voidframe
+Install
+A small, fast photo viewer.
+Desktop shortcut
+Put voidframe on your desktop as well as in the Start menu.
+Open pictures with voidframe
+Add voidframe to Open with for JPEG, PNG, WebP, HEIF, raw and other pictures.
+Installs just for you. No admin rights needed.
+Remove voidframe?
+This removes voidframe, its shortcuts and its place in Open with. Your pictures stay where they are.
+Also delete my settings
+Your theme, library folders, favorites and recent pictures.
+Keep it
+Removing voidframe…
+Updating voidframe…
+Installing voidframe…
+This takes a few seconds.
+voidframe is ready
+Find it in the Start menu, or open it now.
+Make voidframe your default photo viewer
+Opens Windows' Default apps, where you choose it.
+Open voidframe
+voidframe was removed
+Thanks for trying it.
+voidframe couldn't be removed
+Setup couldn't finish
+Try again
+Closing voidframe…
+Adding voidframe to the Start menu…
+Copying voidframe…
+voidframe is still open. Close it and try again.
+Windows didn't let voidframe be removed. Close voidframe and try again.
+Previous / next picture
+First / last picture
+Zoom in / out
+Fit to window
+Actual size
+Fit or actual size
+Save changes
+Pause the slideshow
+Open pictures
+System
+Light
+Dark

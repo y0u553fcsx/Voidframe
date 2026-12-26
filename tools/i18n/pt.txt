@@ -1,0 +1,226 @@
+1|Mais recente
+2|Mais antigas
+3|Nome
+4|Maior
+5|Aparência
+6|Visualização
+7|Biblioteca
+8|Atalhos
+9|Sobre
+10|Livre
+11|Original
+12|Não há imagens que o voidframe possa abrir aí.
+13|Imagens animadas ou com várias páginas não podem ser editadas.
+14|Esta imagem só pode ser salva como cópia.
+15|Não foi possível salvar a imagem: {why}
+16|{name} salvo
+17|Copiada
+18|Não foi possível copiar a imagem
+19|O Windows não conseguiu excluir a imagem.
+20|Movida para a Lixeira
+21|Definida como plano de fundo
+22|O Windows não conseguiu usar esta imagem como plano de fundo.
+23|Sempre no topo
+24|Não está mais no topo
+25|Essa pasta não está disponível
+26|Observando {name}
+27|O voidframe salva imagens JPEG, PNG, BMP e TIFF.
+28|Imagens
+29|Todos os arquivos
+30|Abrir imagem
+31|Não foi possível abrir o seletor de arquivos. Solte uma imagem aqui.
+32|Abrir uma pasta
+33|Adicionar uma pasta à biblioteca
+34|Salvar uma cópia
+35|O voidframe fechou inesperadamente da última vez. Configurações › Sobre tem o registro de falha.
+36|Ainda salvando…
+37|RAW
+38|Abrir {name}
+39|Recentes
+40|Ctrl
+41|Nada para mostrar
+42|Abra uma imagem para começar
+43|Solte arquivos ou uma pasta em qualquer lugar da janela, ou escolha-os no seu computador.
+44|Adicione uma pasta à sua biblioteca
+45|Solte para adicionar
+46|As pastas entram na biblioteca. As imagens são abertas.
+47|Solte para abrir
+48|Solte imagens ou uma pasta para percorrer.
+49|Excluir esta imagem?
+50|{name} irá para a Lixeira.
+51|Excluir
+52|Fechar sem salvar?
+53|Uma imagem tem alterações não salvas.
+54|{n} imagens têm alterações não salvas.
+55|Fechar
+56|Cancelar
+57|Configurações
+58|Início
+59|Abrindo imagem
+60|Abrindo…
+61|Imagem anterior
+62|Próxima imagem
+63|Ela foi movida, renomeada ou excluída.
+64|O Windows abre este tipo com “{name}” da Microsoft Store.
+65|O arquivo está danificado ou não é de um tipo que o Windows possa abrir ({code}).
+66|Não é possível abrir esta imagem
+67|Abrir a Microsoft Store
+68|Alterações não salvas
+69|Salvando…
+70|Descartar
+71|Salvar
+72|Tira de imagens
+73|Remover dos favoritos
+74|Adicionar aos favoritos
+75|Detalhes
+76|Reduzir zoom
+77|Tamanho real ou ajustar à janela
+78|Ampliar
+79|Girar para a direita
+80|Editar
+81|Del
+82|Mais
+83|Sair da tela cheia
+84|Tela cheia
+85|Girar para a esquerda
+86|Inverter na horizontal
+87|Inverter na vertical
+88|Copiar
+89|Salvar uma cópia…
+90|Mostrar na pasta
+91|Definir como plano de fundo
+92|Apresentação
+93|Arquivo
+94|Pasta
+95|Tipo
+96|Dimensões
+97|Quadros
+98|Tamanho
+99|Modificada
+100|Tirada em
+101|Câmera
+102|Lente
+103|Exposição
+104|Brilho
+105|Contraste
+106|Cor
+107|Calor
+108|Cortar
+109|Forma
+110|Ajustar
+111|Redefinir
+112|Pesquisar na biblioteca
+113|Pesquisar
+114|Ordenar por
+115|1 imagem
+116|{n} imagens
+117|Só favoritos
+118|Pastas observadas
+119|Voltar à imagem
+120|Esc
+121|Parar de observar esta pasta
+122|Parar de observar
+123|Adicionar pasta…
+124|Verificar de novo
+125|Adicionar pasta
+126|Monte sua biblioteca
+127|Adicione as pastas onde você guarda imagens. O voidframe encontra todas as imagens nelas sempre que inicia.
+128|Procurando imagens…
+129|Nenhuma imagem encontrada
+130|Estas pastas não têm imagens que o voidframe possa abrir. Adicione outra pasta ou procure de novo.
+131|Nenhum resultado
+132|Nada na biblioteca corresponde a “{query}”.
+133|Nenhum favorito ainda
+134|Pressione L ao ver uma imagem para adicioná-la.
+135|Escolha o tema de cores e se ele é claro ou escuro
+136|A roda do mouse, a tira de imagens, a apresentação e a exclusão
+137|As pastas onde o voidframe procura imagens
+138|Todos os atalhos de teclado
+139|Versão e créditos
+140|Seções das configurações
+141|Nenhuma configuração corresponde
+142|Voltar ao app
+143|Pesquisar configurações
+144|Igual ao Windows
+145|Idioma
+146|Esquema de cores
+147|Modo
+148|Seguir o Windows, ou usar sempre a versão clara ou escura do tema.
+149|Tema
+150|{name} · {n} temas do OpenCode, cada um com versão clara e escura
+151|Zoom
+152|Geral
+153|Roda do mouse
+154|O que a roda faz sobre uma imagem. Ctrl+roda sempre aplica zoom.
+155|Mostra as outras imagens da pasta abaixo da aberta.
+156|Quanto tempo cada imagem fica.
+157|Perguntar antes de excluir
+158|De qualquer forma, as imagens excluídas vão para a Lixeira.
+159|Manter a janela no topo
+160|Fica acima das outras janelas. Ctrl+T alterna.
+161|Remover
+162|Nenhuma pasta ainda. Adicione as pastas onde você guarda imagens.
+163|{n} imagens na biblioteca
+164|Verificar as pastas de novo
+165|Teclado
+166|Versão {v}
+167|Feito com Rust
+168|Um visualizador de fotos pequeno e rápido para Windows, feito com Rust e Rune.
+169|Temas do OpenCode, licença MIT, © 2025 opencode
+170|Interface com Rune, licença MIT
+171|Imagens decodificadas pelo Windows
+172|Tipografia Inter
+173|Feito para ver, não para esperar.
+174|voidframe no GitHub
+175|Abrir o último registro de falha
+176|O Windows não informou onde ficam os programas.
+177|Instalar o voidframe em
+178|Instalar em
+179|Alterar…
+180|Instalação
+181|Atualizar o voidframe
+182|Atualizar
+183|Instalar o voidframe
+184|Instalar
+185|Um visualizador de fotos pequeno e rápido.
+186|Atalho na área de trabalho
+187|Coloca o voidframe na área de trabalho, além do menu Iniciar.
+188|Abrir imagens com o voidframe
+189|Adiciona o voidframe a “Abrir com” para JPEG, PNG, WebP, HEIF, RAW e outras imagens.
+190|Instala só para você. Não precisa de permissão de administrador.
+191|Remover o voidframe?
+192|Isto remove o voidframe, seus atalhos e seu lugar em “Abrir com”. Suas imagens ficam onde estão.
+193|Excluir também minhas configurações
+194|Seu tema, pastas da biblioteca, favoritos e imagens recentes.
+195|Manter
+196|Removendo o voidframe…
+197|Atualizando o voidframe…
+198|Instalando o voidframe…
+199|Leva alguns segundos.
+200|O voidframe está pronto
+201|Ele está no menu Iniciar, ou abra agora.
+202|Tornar o voidframe seu visualizador padrão
+203|Abre os Aplicativos padrão do Windows, onde você o escolhe.
+204|Abrir o voidframe
+205|O voidframe foi removido
+206|Obrigado por experimentar.
+207|Não foi possível remover o voidframe
+208|A instalação não pôde terminar
+209|Tentar de novo
+210|Fechando o voidframe…
+211|Adicionando o voidframe ao menu Iniciar…
+212|Copiando o voidframe…
+213|O voidframe ainda está aberto. Feche-o e tente de novo.
+214|O Windows não deixou remover o voidframe. Feche o voidframe e tente de novo.
+215|Imagem anterior / próxima
+216|Primeira / última imagem
+217|Ampliar / reduzir
+218|Ajustar à janela
+219|Tamanho real
+220|Ajustar ou tamanho real
+221|Salvar alterações
+222|Pausar a apresentação
+223|Abrir imagens
+224|Sistema
+225|Claro
+226|Escuro

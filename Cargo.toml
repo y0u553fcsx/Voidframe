@@ -1,0 +1,55 @@
+[package]
+name = "voidframe"
+version = "0.1.0"
+edition = "2024"
+description = "A small, fast photo viewer for Windows, built with Rust and Rune."
+license = "MIT"
+repository = "https://github.com/y0u553fcsx/voidframe"
+publish = false
+
+[features]
+# `cargo build --features tooling` adds Rune's `--snap`, for screenshots without a window.
+tooling = ["rune/tooling"]
+
+[dependencies]
+# Only the parts of Rune voidframe uses. Pictures are decoded by Windows, so none of Rune's
+# codecs, its bundled fonts or its media player are compiled in.
+rune = { git = "https://github.com/anomalyco/rune", rev = "fe9b5cfd5409a32d66958d3ecad4645197ae2c75", default-features = false, features = [
+    "accessibility",
+    "cpu-boot",
+    "full-runtime",
+    "json",
+    "layer-effects",
+    "native-file-dialog",
+    "partial-damage",
+    "retained-paint",
+    "svg",
+    "text-edit",
+    "text-full",
+    "virtual-list",
+] }
+# The installer: per-user install, Start menu shortcut, Apps & features entry, file types, and
+# a clean uninstall (Rune's own, so it matches what Rune apps do).
+rune-update = { git = "https://github.com/anomalyco/rune", rev = "fe9b5cfd5409a32d66958d3ecad4645197ae2c75", default-features = false, features = ["win-install"] }
+
+[build-dependencies]
+winresource = { version = "0.1.34", default-features = false }
+
+[profile.dev]
+debug = 0
+# Decoding results are turned, tinted and copied in Rust: unoptimised, that is slow to try out.
+opt-level = 1
+
+[profile.release]
+strip = "symbols"
+
+# What tools/release.py ships: optimised as a whole, for size.
+[profile.dist]
+inherits = "release"
+opt-level = "s"
+lto = "fat"
+codegen-units = 1
+
+# The libraries draw buttons and text; the loops over pixels are in voidframe itself.
+[profile.dist.package."*"]
+opt-level = "z"
